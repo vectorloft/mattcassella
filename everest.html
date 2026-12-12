@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WPPZ5TRV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0B0B0C">
+<title>Everest Design System — Matthew Cassella</title>
+<meta name="description" content="Everest design system case study: adding Figma branching, a release process and peer review to an inherited system, and documenting its foundations.">
+<link rel="canonical" href="https://www.mattcassella.com/everest.html">
+
+<meta property="og:title" content="Everest Design System — Matthew Cassella">
+<meta property="og:description" content="Everest design system case study: adding Figma branching, a release process and peer review to an inherited system, and documenting its foundations.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.mattcassella.com/everest.html">
+<meta property="og:image" content="https://www.mattcassella.com/assets/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Matthew Cassella, Head of Product Design: 2 to 12+ design team scaled, $17M+ 0 to 1 marketplace, 200% subscription growth">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@500;700&family=Instrument+Sans:wght@400;500;600&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+a:hover{opacity:.8}
+.site-menu{display:none;position:relative}
+.site-menu summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:flex-end;width:44px;height:44px;padding:0;color:inherit;user-select:none;-webkit-tap-highlight-color:transparent}
+.site-menu summary::-webkit-details-marker{display:none}
+.site-menu .ham{margin-right:-3px}
+.site-menu .ham rect{transform-box:fill-box;transform-origin:center;transition:transform .3s cubic-bezier(.2,.7,.2,1),opacity .2s}
+.site-menu[open] .ham .l1{transform:translateY(6px) rotate(45deg)}
+.site-menu[open] .ham .l2{opacity:0}
+.site-menu[open] .ham .l3{transform:translateY(-6px) rotate(-45deg)}
+.site-menu .site-menu-panel{position:absolute;right:0;top:calc(100% + 10px);min-width:220px;background:#101010;border:1px solid #2D2D2D;border-radius:18px;padding:10px;z-index:30;box-shadow:0 24px 48px rgba(0,0,0,.35)}
+.site-menu .site-menu-panel a{display:block;padding:12px 14px;border-radius:10px;font-size:16px;font-weight:500;color:#FFFFFF}
+.site-menu .site-menu-panel a.active{color:#20D1EE}
+.site-menu .site-menu-panel a.cta{margin-top:8px;text-align:center;background:#20D1EE;color:#050505;font-weight:600;border-radius:999px}
+@media (max-width:900px){
+.site-links{display:none !important}
+.site-menu{display:block !important}
+.site-nav{flex-wrap:nowrap !important;padding-left:24px !important;padding-right:24px !important;gap:12px !important}
+.site-nav a.site-mark{white-space:nowrap;font-size:clamp(15px,5vw,20px) !important}
+}
+@media (max-width:600px){
+h1:not(.hero-h1){font-size:clamp(30px,10.4vw,68px) !important;overflow-wrap:anywhere}
+h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
+.cta-box{padding:28px !important}
+}
+</style>
+
+</head>
+<body style="margin:0">
+
+
+<div style="width:100%;box-sizing:border-box;background:#F5F5F5;color:#12222F;font-family:'Instrument Sans',system-ui,sans-serif;font-size:17px;line-height:1.6">
+
+<!-- HERO BAND -->
+<div style="background:#0B0B0C;color:#FFFFFF">
+<div class="site-nav" style="max-width:1200px;margin:0 auto;padding:28px 40px 0;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+<a class="site-mark" href="index.html" style="font-family:'Geologica',sans-serif;font-weight:700;font-size:20px;letter-spacing:-0.01em">Matthew Cassella</a>
+<div class="site-links" style="display:flex;flex-wrap:wrap;gap:28px;align-items:center;font-size:15px;font-weight:500">
+<a href="work.html" style="padding:10px 0">Work</a>
+<a href="leadership.html" style="padding:10px 0">Leadership</a>
+<a href="ai.html" style="padding:10px 0">AI</a>
+<a href="about.html" style="padding:10px 0">About</a>
+<a href="assets/Matthew-Cassella-Head-of-Product-Design.pdf" target="_blank" rel="noopener" style="padding:10px 0">View Resume</a>
+<a href="contact.html" style="padding:12px 22px;background:#FFFFFF;color:#0B0B0C;border-radius:999px">Get in touch</a>
+</div>
+<details class="site-menu">
+<summary aria-label="Menu"><svg class="ham" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><rect class="l1" x="3" y="5" width="18" height="2" rx="1" fill="currentColor"></rect><rect class="l2" x="3" y="11" width="18" height="2" rx="1" fill="currentColor"></rect><rect class="l3" x="3" y="17" width="18" height="2" rx="1" fill="currentColor"></rect></svg></summary>
+<div class="site-menu-panel">
+<a href="work.html">Work</a>
+<a href="leadership.html">Leadership</a>
+<a href="ai.html">AI</a>
+<a href="about.html">About</a>
+<a href="assets/Matthew-Cassella-Head-of-Product-Design.pdf" target="_blank" rel="noopener">View Resume</a>
+<a class="cta" href="contact.html">Get in touch</a>
+</div>
+</details>
+</div>
+<div style="max-width:1200px;margin:0 auto;padding:88px 40px 96px;box-sizing:border-box">
+<div style="font-size:14px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#20D1EE">Case study · MNTN · Design systems</div>
+<h1 style="margin:20px 0 0;font-family:'Geologica',sans-serif;font-weight:700;font-size:88px;line-height:1;letter-spacing:-0.03em">Everest<span style="color:#20D1EE">.</span></h1>
+<p style="margin:32px 0 0;max-width:840px;font-size:22px;line-height:1.5;color:#E8E8E8">Everest is a set of core components based on Ant Design, built to establish a UI system for the existing MNTN platform. Designed to streamline workflows, promote consistency, and foster creativity across teams, Everest is the foundation for creating intuitive, user-focused experiences.</p>
+</div>
+</div>
+
+<!-- SNAPSHOT -->
+<div style="max-width:1200px;margin:0 auto;padding:56px 40px;box-sizing:border-box">
+<div style="display:flex;flex-wrap:wrap;gap:24px 40px">
+<div style="flex:1 1 200px;min-width:0">
+<div style="font-size:13px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#0B7D93">Role</div>
+<div style="margin-top:6px;font-size:18px;font-weight:500">Senior UX Designer</div>
+</div>
+<div style="flex:1 1 200px;min-width:0">
+<div style="font-size:13px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#0B7D93">When</div>
+<div style="margin-top:6px;font-size:18px;font-weight:500">My first project at MNTN</div>
+</div>
+<div style="flex:1 1 200px;min-width:0">
+<div style="font-size:13px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#0B7D93">Built on</div>
+<div style="margin-top:6px;font-size:18px;font-weight:500">Ant Design</div>
+</div>
+<div style="flex:1 1 200px;min-width:0">
+<div style="font-size:13px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#0B7D93">Status</div>
+<div style="margin-top:6px;font-size:18px;font-weight:500">Succeeded by a newer system; Everest is deprecated</div>
+</div>
+</div>
+<div style="margin-top:40px;display:flex;flex-wrap:wrap;gap:16px"><div style="flex:1 1 320px;min-width:0;padding:22px 24px;border:1.5px solid #0B0B0C;border-radius:16px;background:#FFFFFF"><div style="font-size:12px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#0B7D93">Where I led</div><ul style="margin:8px 0 0;padding-left:20px;color:#3A3A3A;font-size:16px;line-height:1.5"><li style="margin-top:8px">The system’s release process and how teams collaborate on it</li><li style="margin-top:8px">Peer review, moving approval from me to a shared team responsibility</li></ul></div><div style="flex:1 1 320px;min-width:0;padding:22px 24px;border:1.5px solid #DEDEDE;border-radius:16px;background:#FFFFFF"><div style="font-size:12px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#0B7D93">What I designed</div><ul style="margin:8px 0 0;padding-left:20px;color:#3A3A3A;font-size:16px;line-height:1.5"><li style="margin-top:8px">The release system and Figma branching model</li><li style="margin-top:8px">The documented foundations: color, type, and shadow with usage rules</li></ul></div></div>
+</div>
+
+<!-- WHAT I DID -->
+<div style="max-width:1200px;margin:0 auto;padding:40px 40px 96px;box-sizing:border-box;display:flex;flex-direction:column;gap:32px">
+<div style="max-width:900px;min-width:0">
+<div style="font-size:14px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#0B7D93">Where it started</div>
+<h2 style="margin:16px 0 0;font-family:'Geologica',sans-serif;font-weight:700;font-size:40px;line-height:1.12;letter-spacing:-0.02em">An established system with a lot of holes<span style="color:#20D1EE">.</span></h2>
+</div>
+<div style="max-width:860px;min-width:0;display:flex;flex-direction:column;gap:24px;color:#3A3A3A;font-size:18px">
+<p style="margin:0">Everest already existed when I joined MNTN, but it had a lot of gaps. As my first project, I focused on how the system was run as much as on what was in it. I created a release system and a way for teams to collaborate and get components approved. The system was organized in three months.</p>
+<div style="display:flex;flex-wrap:wrap;gap:24px">
+<div style="flex:1 1 280px;min-width:0;border-top:1.5px solid #12222F;padding-top:18px">
+<div style="font-family:'Geologica',sans-serif;font-weight:700;font-size:22px">Branching and releases</div>
+<p style="margin:10px 0 0;color:#3A3A3A;font-size:16px">In Everest, a release is the merging of a Figma branch. We branch when a design already in production needs significant changes, such as rethinking a whole section of the UI, and to bring older global files up to date after a feature ships. Most features don't need a branch. Small changes get their own simple file, which keeps files easy for stakeholders to follow.</p>
+</div>
+<div style="flex:1 1 280px;min-width:0;border-top:1.5px solid #12222F;padding-top:18px">
+<div style="font-family:'Geologica',sans-serif;font-weight:700;font-size:22px">Collaboration and approval</div>
+<p style="margin:10px 0 0;color:#3A3A3A;font-size:16px">Every branch merge is reviewed by at least two members of the design team. Early on, reviews came through me. As the team settled, any peer could review, so approval became a shared responsibility.</p>
+</div>
+</div>
+</div>
+</div>
+
+<!-- FOUNDATIONS EXPLORER -->
+<div style="background:#FFFFFF">
+<div style="max-width:1200px;margin:0 auto;padding:96px 40px;box-sizing:border-box">
+<div style="font-size:14px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#4A5C55">The foundations</div>
+<h2 style="margin:16px 0 0;max-width:860px;font-family:'Geologica',sans-serif;font-weight:700;font-size:44px;line-height:1.1;letter-spacing:-0.02em">Every token has a job written next to it<span style="color:#20D1EE">.</span></h2>
+<p style="margin:20px 0 0;max-width:820px;font-size:18px;color:#33463F">Everest's styles page documents color, type, and shadow, with usage rules beside each one. Values below come from the Everest file in Figma.</p>
+<a href="https://www.figma.com/design/1IupZ9GKKwCSfvej6pRxKi/DC---EVEREST?node-id=4276-10417&amp;t=F22z6zqfuzopAOoz-1" style="display:inline-block;margin-top:14px;font-weight:600;font-size:16px">Open the Everest file in Figma ↗</a><span style="display:inline-block;margin:14px 10px 0;color:#9A9A9A">·</span><a href="https://www.styleguide.mountain.com/" target="_blank" rel="noopener" style="display:inline-block;margin-top:14px;font-weight:600;font-size:16px">Browse the components in Storybook ↗</a>
+
+<div style="margin-top:32px;display:flex;flex-wrap:wrap;gap:12px">
+<button type="button" data-tab="colors" aria-pressed="true" style="padding:12px 22px;border-radius:999px;border:1.5px solid #12222F;background:#12222F;color:#FFFFFF;font-weight:600;font-size:15px;font-family:inherit;cursor:pointer;min-height:44px">Color</button>
+<button type="button" data-tab="type" aria-pressed="false" style="padding:12px 22px;border-radius:999px;border:1.5px solid #12222F;background:#FFFFFF;color:#12222F;font-weight:600;font-size:15px;font-family:inherit;cursor:pointer;min-height:44px">Typography</button>
+<button type="button" data-tab="shadows" aria-pressed="false" style="padding:12px 22px;border-radius:999px;border:1.5px solid #12222F;background:#FFFFFF;color:#12222F;font-weight:600;font-size:15px;font-family:inherit;cursor:pointer;min-height:44px">Shadows</button>
+</div>
+
+<!-- COLOR TAB -->
+<div id="tab-colors">
+<div style="margin-top:32px;display:flex;flex-wrap:wrap;gap:40px 32px">
+
+<div style="flex:1 1 260px;min-width:0">
+<div style="font-family:'Geologica',sans-serif;font-weight:700;font-size:20px">Blues<span style="color:#1AC9AA">.</span></div>
+<div style="margin-top:12px;display:flex;flex-direction:column;gap:10px">
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#96A8B9;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">B1</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#96A8B9 · Primary text on dark</div></div>
+</div>
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#5A758B;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">B2</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#5A758B · Secondary text on dark</div></div>
+</div>
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#283E4E;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">B3</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#283E4E · Accents on B4</div></div>
+</div>
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#182B39;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">B4</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#182B39 · Dark background over B5</div></div>
+</div>
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#12222F;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">B5</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#12222F · App background</div></div>
+</div>
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#EDF6FF;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">Table selected row</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#EDF6FF · Selected table rows</div></div>
+</div>
+
+</div>
+<div style="margin-top:28px;font-family:'Geologica',sans-serif;font-weight:700;font-size:20px">States<span style="color:#1AC9AA">.</span></div>
+<div style="margin-top:12px;display:flex;flex-direction:column;gap:10px">
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#F5F5F5;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">Menu item hover</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#F5F5F5</div></div>
+</div>
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#E6F7FF;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">Menu item active</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#E6F7FF</div></div>
+</div>
+
+</div>
+</div>
+
+<div style="flex:1 1 260px;min-width:0">
+<div style="font-family:'Geologica',sans-serif;font-weight:700;font-size:20px">Grays<span style="color:#1AC9AA">.</span></div>
+<div style="margin-top:12px;display:flex;flex-direction:column;gap:10px">
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#FFFFFF;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">White</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#FFFFFF · Card backgrounds</div></div>
+</div>
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#FAFAFA;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">G0</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#FAFAFA · Backgrounds on white</div></div>
+</div>
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#F0F0F0;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">G1</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#F0F0F0 · Borders and accents</div></div>
+</div>
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#BFBFBF;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">G2</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#BFBFBF · Disabled states</div></div>
+</div>
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#595959;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">G3</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#595959 · Secondary text</div></div>
+</div>
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#262626;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">G4</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#262626 · Primary text, titles</div></div>
+</div>
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#000000;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">Black</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#000000 · Hardly used, if ever</div></div>
+</div>
+
+</div>
+</div>
+
+<div style="flex:1 1 260px;min-width:0">
+<div style="font-family:'Geologica',sans-serif;font-weight:700;font-size:20px">Primary colors<span style="color:#1AC9AA">.</span></div>
+<div style="margin-top:12px;display:flex;flex-direction:column;gap:10px">
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#1890FF;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">Primary blue</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#1890FF · Buttons and links</div></div>
+</div>
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#59B52C;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">Success</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#59B52C · Primary green</div></div>
+</div>
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#FAAD14;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">Warning</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#FAAD14 · Primary yellow</div></div>
+</div>
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#E62F38;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">Error</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#E62F38 · Primary red</div></div>
+</div>
+
+</div>
+<div style="margin-top:28px;font-family:'Geologica',sans-serif;font-weight:700;font-size:20px">Hover colors<span style="color:#1AC9AA">.</span></div>
+<div style="margin-top:12px;display:flex;flex-direction:column;gap:10px">
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#E6E6E6;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">Default hover</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#E6E6E6</div></div>
+</div>
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#329CFF;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">Primary hover</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#329CFF</div></div>
+</div>
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#314B5F;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">Secondary hover</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#314B5F</div></div>
+</div>
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#5FC12F;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">Success hover</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#5FC12F</div></div>
+</div>
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#E84149;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">Danger hover</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#E84149</div></div>
+</div>
+
+</div>
+</div>
+
+<div style="flex:1 1 260px;min-width:0">
+<div style="font-family:'Geologica',sans-serif;font-weight:700;font-size:20px">Marketing colors<span style="color:#1AC9AA">.</span></div>
+<div style="margin-top:12px;display:flex;flex-direction:column;gap:10px">
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#0AABC5;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">Cotton Candy</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#0AABC5</div></div>
+</div>
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#1AC9AA;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">Mint</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">Brand headline period</div></div>
+</div>
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#1C5984;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">Berry</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#1C5984</div></div>
+</div>
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#6B34AF;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">Ube</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#6B34AF</div></div>
+</div>
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#D6001C;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">Kimchi Red</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#D6001C</div></div>
+</div>
+
+<div style="display:flex;align-items:center;gap:14px">
+<div style="flex:0 0 36px;width:36px;height:36px;border-radius:6px;background:#FF6D11;border:1px solid #D2DED8"></div>
+<div style="min-width:0"><div style="font-size:15px;font-weight:600;line-height:1.3">Orange Chicken</div><div style="font-size:13px;color:#4A5C55;line-height:1.35">#FF6D11</div></div>
+</div>
+
+</div>
+<div style="margin-top:28px;font-family:'Geologica',sans-serif;font-weight:700;font-size:20px">Reporting colors<span style="color:#1AC9AA">.</span></div>
+<div style="margin-top:6px;font-size:13px;color:#4A5C55">Chart solids, in order of usage</div>
+<div style="margin-top:12px;display:flex;flex-wrap:wrap;gap:8px">
+
+<div style="width:36px;height:36px;border-radius:6px;background:#95DE64;border:1px solid #D2DED8" title="Solid 1 #95DE64"></div>
+
+<div style="width:36px;height:36px;border-radius:6px;background:#5CDBD3;border:1px solid #D2DED8" title="Solid 2 #5CDBD3"></div>
+
+<div style="width:36px;height:36px;border-radius:6px;background:#FFF566;border:1px solid #D2DED8" title="Solid 3 #FFF566"></div>
+
+<div style="width:36px;height:36px;border-radius:6px;background:#FF9C6E;border:1px solid #D2DED8" title="Solid 4 #FF9C6E"></div>
+
+<div style="width:36px;height:36px;border-radius:6px;background:#FF85C0;border:1px solid #D2DED8" title="Solid 5 #FF85C0"></div>
+
+<div style="width:36px;height:36px;border-radius:6px;background:#29FFA9;border:1px solid #D2DED8" title="Solid 6 #29FFA9"></div>
+
+<div style="width:36px;height:36px;border-radius:6px;background:#597EF7;border:1px solid #D2DED8" title="Solid 7 #597EF7"></div>
+
+<div style="width:36px;height:36px;border-radius:6px;background:#D9D9D9;border:1px solid #D2DED8" title="Solid 8 #D9D9D9"></div>
+
+<div style="width:36px;height:36px;border-radius:6px;background:#9254DE;border:1px solid #D2DED8" title="Solid 9 #9254DE"></div>
+
+<div style="width:36px;height:36px;border-radius:6px;background:#FF4D4F;border:1px solid #D2DED8" title="Solid 10 #FF4D4F"></div>
+
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- TYPE TAB -->
+<div id="tab-type" style="display:none">
+<div style="margin-top:32px;display:flex;flex-wrap:wrap;gap:40px">
+<div style="flex:1 1 420px;min-width:0">
+<div style="font-family:'Geologica',sans-serif;font-weight:700;font-size:24px">UI native<span style="color:#1AC9AA">.</span></div>
+<div style="margin-top:6px;font-size:14px;color:#4A5C55">Lato, used for text throughout the product UI</div>
+<div style="margin-top:20px;display:flex;flex-direction:column;border-top:1px solid #D2DED8;font-family:'Lato',sans-serif">
+<div style="padding:16px 0;border-bottom:1px solid #D2DED8"><div style="font-size:20px;color:#262626">Title 1</div><div style="font-size:13px;color:#4A5C55">Regular · 20px · G4</div></div>
+<div style="padding:16px 0;border-bottom:1px solid #D2DED8"><div style="font-size:16px;color:#595959">Title 2</div><div style="font-size:13px;color:#4A5C55">Regular · 16px · G3</div></div>
+<div style="padding:16px 0;border-bottom:1px solid #D2DED8"><div style="font-size:14px;color:#262626">Text</div><div style="font-size:13px;color:#4A5C55">Regular · 14px · G4</div></div>
+<div style="padding:16px 0;border-bottom:1px solid #D2DED8"><div style="font-size:14px;font-weight:700;color:#262626">Bold text</div><div style="font-size:13px;color:#4A5C55">14px · G4</div></div>
+<div style="padding:16px 0;border-bottom:1px solid #D2DED8"><div style="font-size:14px;color:#1890FF">Link text</div><div style="font-size:13px;color:#4A5C55">Regular · 14px · Primary Blue</div></div>
+<div style="padding:16px 0;border-bottom:1px solid #D2DED8"><div style="font-size:14px;color:#595959">Text secondary</div><div style="font-size:13px;color:#4A5C55">Regular · 14px · G3</div></div>
+<div style="padding:16px 0;border-bottom:1px solid #D2DED8"><div style="font-size:12px;color:#262626;letter-spacing:0.08em;text-transform:uppercase">Small caps</div><div style="font-size:13px;color:#4A5C55">Regular · 12px · G4</div></div>
+<div style="padding:16px 0;border-bottom:1px solid #D2DED8"><div style="font-size:12px;color:#262626">Small, and disclaimer</div><div style="font-size:13px;color:#4A5C55">Regular · 12px · G4</div></div>
+</div>
+</div>
+<div style="flex:1 1 420px;min-width:0">
+<div style="font-family:'Geologica',sans-serif;font-weight:700;font-size:24px">Brand styles<span style="color:#1AC9AA">.</span></div>
+<div style="margin-top:6px;font-size:14px;color:#4A5C55">Neue Haas Grotesk Pro 75 Bold. Brand headlines end in a period set in the Mint marketing color. Shown here in a Helvetica-style stand-in, since the typeface is licensed.</div>
+<div style="margin-top:20px;display:flex;flex-direction:column;border-top:1px solid #D2DED8;font-family:'Helvetica Neue',Helvetica,sans-serif">
+<div style="padding:16px 0;border-bottom:1px solid #D2DED8"><div style="font-size:30px;font-weight:700;line-height:1.2;color:#000000">Display headline<span style="color:#1AC9AA">.</span></div><div style="font-family:'Instrument Sans',sans-serif;font-size:13px;color:#4A5C55">30px</div></div>
+<div style="padding:16px 0;border-bottom:1px solid #D2DED8"><div style="font-size:24px;font-weight:700;line-height:1.2;color:#000000">h1: Brand headline<span style="color:#1AC9AA">.</span></div><div style="font-family:'Instrument Sans',sans-serif;font-size:13px;color:#4A5C55">24px</div></div>
+<div style="padding:16px 0;border-bottom:1px solid #D2DED8"><div style="font-size:20px;font-weight:700;line-height:1.2;color:#000000">h2: Brand headline</div><div style="font-family:'Instrument Sans',sans-serif;font-size:13px;color:#4A5C55">20px</div></div>
+<div style="padding:16px 0;border-bottom:1px solid #D2DED8"><div style="font-size:18px;font-weight:700;line-height:1.2;color:#000000">h3: Brand headline</div><div style="font-family:'Instrument Sans',sans-serif;font-size:13px;color:#4A5C55">18px, replaces Title 2</div></div>
+<div style="padding:16px 0;border-bottom:1px solid #D2DED8"><div style="font-size:16px;font-weight:700;line-height:1.2;color:#000000">h4: Brand headline</div><div style="font-family:'Instrument Sans',sans-serif;font-size:13px;color:#4A5C55">16px</div></div>
+<div style="padding:16px 0;border-bottom:1px solid #D2DED8"><div style="font-family:'Instrument Sans',sans-serif;font-size:16px;color:#262626">Brand copy</div><div style="font-family:'Instrument Sans',sans-serif;font-size:13px;color:#4A5C55">Inter Regular · 16px · G4 (shown in a stand-in)</div></div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- SHADOWS TAB -->
+<div id="tab-shadows" style="display:none">
+<div style="margin-top:32px;padding:40px;background:#F0F0F0;border-radius:16px;display:flex;flex-wrap:wrap;gap:32px">
+<div style="flex:1 1 220px;min-width:0">
+<div style="height:140px;border-radius:12px;background:#FFFFFF;box-shadow:0 4px 18px rgba(0,0,0,0.10)"></div>
+<div style="margin-top:16px;font-family:'Geologica',sans-serif;font-weight:700;font-size:18px">Primary shadow</div>
+<div style="font-size:14px;color:#33463F">Less sharp. Used on white panels on dark and on reporting widgets.</div>
+</div>
+<div style="flex:1 1 220px;min-width:0">
+<div style="height:140px;border-radius:12px;background:#FFFFFF;box-shadow:0 1px 4px rgba(0,0,0,0.22)"></div>
+<div style="margin-top:16px;font-family:'Geologica',sans-serif;font-weight:700;font-size:18px">Secondary shadow</div>
+<div style="font-size:14px;color:#33463F">Sharper. Used on cards.</div>
+</div>
+<div style="flex:1 1 220px;min-width:0">
+<div style="height:140px;border-radius:12px;background:#FFFFFF;box-shadow:0 12px 36px rgba(0,0,0,0.25)"></div>
+<div style="margin-top:16px;font-family:'Geologica',sans-serif;font-weight:700;font-size:18px">Modal shadow</div>
+<div style="font-size:14px;color:#33463F">Used on modals.</div>
+</div>
+<div style="flex:1 1 220px;min-width:0">
+<div style="height:140px;border-radius:12px;background:#FFFFFF;box-shadow:0 8px 24px rgba(0,0,0,0.18)"></div>
+<div style="margin-top:16px;font-family:'Geologica',sans-serif;font-weight:700;font-size:18px">Notification shadow</div>
+<div style="font-size:14px;color:#33463F">Used on notifications.</div>
+</div>
+</div>
+<p style="margin:16px 0 0;font-size:14px;color:#4A5C55">Shadow values are illustrative recreations of the four documented styles.</p>
+</div>
+
+</div>
+</div>
+
+<!-- LINEAGE -->
+<div style="max-width:1200px;margin:0 auto;padding:96px 40px 40px;box-sizing:border-box;display:flex;flex-direction:column;gap:32px">
+<div style="max-width:900px;min-width:0">
+<div style="font-size:14px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#4A5C55">What came next</div>
+<h2 style="margin:16px 0 0;font-family:'Geologica',sans-serif;font-weight:700;font-size:40px;line-height:1.12;letter-spacing:-0.02em">The basis for its successor<span style="color:#20D1EE">.</span></h2>
+</div>
+<div style="max-width:860px;min-width:0;display:flex;flex-direction:column;gap:20px;color:#33463F;font-size:18px">
+<p style="margin:0">Everest was the basis for <a href="case-apx.html" style="font-weight:600;text-decoration:underline;text-underline-offset:3px">APX</a>, the design system that now powers MNTN's newest product, and it has since been deprecated. Some of its thinking is still visible in the successor:</p>
+<div style="display:flex;flex-direction:column">
+<div style="display:flex;gap:16px;padding:14px 0;border-top:1px solid #D2DED8"><div style="flex:0 0 12px;width:12px;height:12px;border-radius:999px;background:#0AABC5;margin-top:9px"></div><div>The Cotton Candy teal (#0AABC5) lives on in the successor's palette as Teal.600.</div></div>
+<div style="display:flex;gap:16px;padding:14px 0;border-top:1px solid #D2DED8"><div style="flex:0 0 12px;width:12px;height:12px;border-radius:999px;background:#1AC9AA;margin-top:9px"></div><div>Brand headlines still end in a period set in a signature green.</div></div>
+<div style="display:flex;gap:16px;padding:14px 0;border-top:1px solid #D2DED8;border-bottom:1px solid #D2DED8"><div style="flex:0 0 12px;width:12px;height:12px;border-radius:999px;background:#12222F;margin-top:9px"></div><div>Usage rules are written next to every color, in both systems.</div></div>
+</div>
+</div>
+</div>
+
+<!-- REFLECTION -->
+<div style="max-width:1200px;margin:0 auto;padding:40px 40px 40px;box-sizing:border-box;display:flex;flex-direction:column;gap:32px">
+<div style="max-width:900px;min-width:0">
+<div style="font-size:14px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#0B7D93">Reflection</div>
+</div>
+<div style="max-width:860px;min-width:0;display:flex;flex-direction:column;gap:20px">
+<p style="margin:0;font-family:'Geologica',sans-serif;font-weight:700;font-size:28px;line-height:1.25;letter-spacing:-0.01em">A design system depends on process as much as components. Everest was my first lesson in that at MNTN, and I carried it into the system that replaced it.</p>
+</div>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" style="max-width:1200px;margin:0 auto;padding:72px 40px 64px;box-sizing:border-box">
+<div style="border:1.5px solid #12222F;border-radius:20px;padding:48px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between">
+<div style="flex:1 1 480px;min-width:0">
+<div style="font-family:'Geologica',sans-serif;font-weight:700;font-size:32px;line-height:1.15">Want to talk design systems?</div>
+<p style="margin:12px 0 0;color:#3A3A3A;font-size:16px">I've built six of them, and I'm always up for comparing notes.</p>
+</div>
+<a href="mailto:hello@mattcassella.com" style="padding:16px 28px;background:#20D1EE;color:#050505;border-radius:999px;font-weight:600;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere;text-align:center">hello@mattcassella.com</a>
+</div>
+<div style="margin-top:40px;display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between;font-size:15px">
+<div style="color:#5C5C5C">© Matthew Cassella · Northport, NY · <a data-footer-resume href="assets/Matthew-Cassella-Head-of-Product-Design.pdf" target="_blank" rel="noopener" style="color:#0B0B0C;font-weight:600;text-decoration:underline">View Resume</a></div>
+<a href="https://www.linkedin.com/in/mattcassella" style="padding:10px 0;font-weight:500">LinkedIn</a>
+</div>
+</div>
+
+</div>
+
+<script>
+(function(){var tabs=[].slice.call(document.querySelectorAll('[data-tab]'));
+tabs.forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-tab');
+tabs.forEach(function(x){var on=x===b;x.setAttribute('aria-pressed',on?'true':'false');x.style.background=on?'#0B0B0C':'#FFFFFF';x.style.color=on?'#FFFFFF':'#0B0B0C';});
+['colors','type','shadows'].forEach(function(t){document.getElementById('tab-'+t).style.display=(t===k)?'block':'none';});});});})();
+</script>
+</body>
+</html>

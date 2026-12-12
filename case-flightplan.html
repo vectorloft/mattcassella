@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WPPZ5TRV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0B0B0C">
+<title>FlightPlan — Matthew Cassella</title>
+<meta name="description" content="Case study: FlightPlan, a prompt-based shopping assistant in MNTN Select that turns a campaign description into a media plan.">
+<link rel="canonical" href="https://www.mattcassella.com/case-flightplan.html">
+
+<meta property="og:title" content="FlightPlan — Matthew Cassella">
+<meta property="og:description" content="Case study: FlightPlan, a prompt-based shopping assistant in MNTN Select that turns a campaign description into a media plan.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.mattcassella.com/case-flightplan.html">
+<meta property="og:image" content="https://www.mattcassella.com/assets/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Matthew Cassella, Head of Product Design: 2 to 12+ design team scaled, $17M+ 0 to 1 marketplace, 200% subscription growth">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@700&family=Geologica:wght@500;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+a:hover{opacity:.8}
+.site-menu{display:none;position:relative}
+.site-menu summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:flex-end;width:44px;height:44px;padding:0;color:inherit;user-select:none;-webkit-tap-highlight-color:transparent}
+.site-menu summary::-webkit-details-marker{display:none}
+.site-menu .ham{margin-right:-3px}
+.site-menu .ham rect{transform-box:fill-box;transform-origin:center;transition:transform .3s cubic-bezier(.2,.7,.2,1),opacity .2s}
+.site-menu[open] .ham .l1{transform:translateY(6px) rotate(45deg)}
+.site-menu[open] .ham .l2{opacity:0}
+.site-menu[open] .ham .l3{transform:translateY(-6px) rotate(-45deg)}
+.site-menu .site-menu-panel{position:absolute;right:0;top:calc(100% + 10px);min-width:220px;background:#101010;border:1px solid #2D2D2D;border-radius:18px;padding:10px;z-index:30;box-shadow:0 24px 48px rgba(0,0,0,.35)}
+.site-menu .site-menu-panel a{display:block;padding:12px 14px;border-radius:10px;font-size:16px;font-weight:500;color:#FFFFFF}
+.site-menu .site-menu-panel a.active{color:#20D1EE}
+.site-menu .site-menu-panel a.cta{margin-top:8px;text-align:center;background:#20D1EE;color:#050505;font-weight:600;border-radius:999px}
+@media (max-width:900px){
+.site-links{display:none !important}
+.site-menu{display:block !important}
+.site-nav{flex-wrap:nowrap !important;padding-left:24px !important;padding-right:24px !important;gap:12px !important}
+.site-nav a.site-mark{white-space:nowrap;font-size:clamp(15px,5vw,20px) !important}
+}
+@media (max-width:600px){
+h1:not(.hero-h1){font-size:clamp(30px,10.4vw,68px) !important;overflow-wrap:anywhere}
+h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
+.cta-box{padding:28px !important}
+}
+.mp-wrap{max-width:1200px;margin:0 auto;padding-left:40px;padding-right:40px;box-sizing:border-box}
+.mp-jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.mp-jump a{padding:10px 16px;border:1.5px solid #DEDEDE;border-radius:999px;background:#FFFFFF;font-weight:600;font-size:14px}
+.mp-jump a:hover{border-color:#0B0B0C}
+.mp-proj{padding-top:96px;scroll-margin-top:24px}
+.mp-head{max-width:860px}
+.mp-eyebrow{font-size:14px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#0B7D93}
+.mp-h2{margin:12px 0 0;font-family:'Geologica',sans-serif;font-weight:700;font-size:40px;line-height:1.12;letter-spacing:-0.02em}
+.mp-sum{margin:14px 0 0;font-size:19px;line-height:1.55;color:#3A3A3A}
+.mp-sum a{font-weight:600;color:#0B0B0C;text-decoration:underline;text-underline-offset:3px}
+.mp-role{margin-top:12px;font-size:14px;font-weight:600;color:#5C5C5C}
+.mp-result{margin-top:16px;padding:14px 18px;border-left:3px solid #20D1EE;background:#FFFFFF;border-radius:0 12px 12px 0;font-size:16px;color:#3A3A3A}
+.mp-result strong{color:#0B0B0C}
+.mp-fig{margin:32px 0 0}
+.mp-hero{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:20px;border:1px solid #DEDEDE;background:#FFFFFF;box-shadow:0 24px 60px rgba(11,11,12,0.10)}
+.mp-thumbs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:16px}
+.mp-thumbs figure{margin:0}
+.mp-thumbs img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:14px;border:1px solid #DEDEDE;background:#FFFFFF}
+.mp-thumbs figcaption{margin-top:8px;font-size:14px;font-weight:600;color:#3A3A3A}
+.mp-acc{margin-top:20px;border:1.5px solid #DEDEDE;border-radius:16px;background:#FFFFFF;transition:border-color .15s}
+.mp-acc:hover,.mp-acc[open]{border-color:#0B0B0C}
+.mp-acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;font-family:'Geologica',sans-serif;font-weight:700;font-size:19px;color:#0B0B0C}
+.mp-acc summary::-webkit-details-marker{display:none}
+.mp-acc summary::after{content:'+';flex:0 0 36px;width:36px;height:36px;border-radius:999px;background:#20D1EE;color:#050505;display:flex;align-items:center;justify-content:center;font-family:'Instrument Sans',sans-serif;font-weight:600;font-size:22px;line-height:1;transition:transform .2s ease}
+.mp-acc[open] summary::after{transform:rotate(45deg)}
+.mp-acc summary:focus-visible{outline:3px solid #20D1EE;outline-offset:3px;border-radius:14px}
+.mp-acc ul,.mp-acc p,.mp-acc .mp-chips{max-width:860px}
+.mp-acc ul{margin:0;padding:0 24px 0 44px;color:#3A3A3A;font-size:16px;line-height:1.6}
+.mp-acc li{margin-top:6px}
+.mp-acc p{margin:0;padding:0 24px;color:#3A3A3A;font-size:16px;line-height:1.6}
+.mp-acc .mp-chips{padding:0 24px 24px}
+.mp-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.mp-acc[open] summary{padding-bottom:12px}
+.mp-chips span{padding:6px 12px;border-radius:999px;background:#EAEAEA;font-size:13px;font-weight:600;color:#3A3A3A}
+@media (max-width:900px){.mp-wrap{padding-left:24px;padding-right:24px}.mp-proj{padding-top:72px}}
+@media (max-width:600px){.mp-h2{font-size:30px}.mp-hero{border-radius:14px}}
+.mp-meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px 32px;margin-top:32px;padding-top:24px;border-top:1.5px solid #DEDEDE}
+.mp-meta-k{font-size:13px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#0B7D93}
+.mp-meta-v{margin-top:6px;font-size:16px;font-weight:500;line-height:1.45}
+.mp-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:24px;margin-top:32px}
+.mp-stat-n{font-family:'Geologica',sans-serif;font-weight:700;font-size:56px;line-height:1;letter-spacing:-0.03em;color:#0A7F94}
+.mp-stat-l{margin-top:8px;font-size:16px;color:#3A3A3A;line-height:1.45}
+.fp-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px;margin-top:32px}
+.fp-tile{padding:28px;border-radius:20px;background:#FFFFFF;border:1.5px solid #DEDEDE}
+.fp-tile.dark{background:#0B0B0C;border-color:#0B0B0C;color:#FFFFFF}
+.fp-tile .mp-eyebrow{margin-bottom:10px}
+.fp-tile.dark .mp-eyebrow{color:#20D1EE}
+.fp-tile p{margin:0;font-family:'Geologica',sans-serif;font-weight:700;font-size:24px;line-height:1.3;letter-spacing:-0.01em}
+.nd-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:24px;margin-top:36px}
+.nd-card{display:flex;flex-direction:column;border:1.5px solid #DEDEDE;border-radius:20px;background:#FFFFFF;overflow:hidden}
+.nd-img img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:top;background:#EAEAEA}
+.nd-body{flex:1;display:flex;flex-direction:column;padding:24px 28px 28px}
+.nd-h3{margin:10px 0 0;font-family:'Geologica',sans-serif;font-weight:700;font-size:26px;line-height:1.15;letter-spacing:-0.01em}
+.nd-sum{margin:10px 0 0;font-size:17px;line-height:1.55;color:#3A3A3A}
+.nd-body .mp-acc{margin-top:auto;border:0;border-top:1px solid #E6E6E6;border-radius:0;background:transparent}
+.nd-body .nd-sum{margin-bottom:20px}
+.nd-body .mp-acc:hover,.nd-body .mp-acc[open]{border-color:#E6E6E6}
+.nd-body .mp-acc summary{padding:16px 0 0;font-family:'Instrument Sans',sans-serif;font-weight:600;font-size:15px;color:#5C5C5C}
+.nd-body .mp-acc summary:hover{color:#0B0B0C}
+.nd-body .mp-acc summary::after{flex:0 0 28px;width:28px;height:28px;background:transparent;border:1.5px solid #CFCFCF;color:#0B7D93;font-size:18px;transition:transform .2s ease,background .15s,border-color .15s}
+.nd-body .mp-acc summary:hover::after,.nd-body .mp-acc[open] summary::after{background:#20D1EE;border-color:#20D1EE;color:#050505}
+.nd-body .mp-acc[open] summary{padding-bottom:4px}
+.nd-body .mp-acc p{margin-top:8px;padding:0;font-size:15px}
+.fp-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin:36px 0 0;padding:0;list-style:none}
+.fp-step{padding:24px;border:1.5px solid #DEDEDE;border-radius:20px;background:#FFFFFF}
+.fp-num{width:44px;height:44px;border-radius:999px;background:#0B0B0C;color:#20D1EE;display:flex;align-items:center;justify-content:center;font-family:'Geologica',sans-serif;font-weight:700;font-size:20px;margin-bottom:16px}
+.fp-step h3{margin:0;font-family:'Geologica',sans-serif;font-weight:700;font-size:20px;line-height:1.2}
+.fp-step p{margin:8px 0 0;font-size:16px;line-height:1.5;color:#3A3A3A}
+.fp-dark{border-radius:24px;background:#0B0B0C;color:#FFFFFF;padding:48px}
+.fp-quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px;margin-top:28px}
+.fp-quote{padding:24px;border:1px solid #2D2D2D;border-radius:16px;background:#181818}
+.fp-quote b{display:block;font-family:'Geologica',sans-serif;font-size:26px;line-height:1.15;color:#20D1EE}
+.fp-quote span{display:block;margin-top:10px;font-size:15px;line-height:1.5;color:#D6D6D6}
+.fp-next{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-top:20px}
+.fp-next div{padding:16px 18px;border-radius:14px;background:#FFFFFF;border:1.5px solid #DEDEDE;font-size:15px;line-height:1.45;color:#3A3A3A}
+.fp-next strong{display:block;color:#0B0B0C;font-size:16px;margin-bottom:4px}
+.nd-more{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:24px;margin-top:36px}
+.nd-more-card{display:flex;gap:20px;align-items:center;padding:20px;border:1.5px solid #DEDEDE;border-radius:20px;background:#FFFFFF}
+.nd-more-card:hover{border-color:#0B0B0C}
+.nd-more-card img,.nd-more-card .nd-more-vis{flex:0 0 160px;width:160px;height:160px;object-fit:cover;object-position:top;border-radius:14px;background:#EAEAEA}
+.nd-more-cta{display:inline-block;margin-top:10px;font-weight:600;font-size:15px}
+.fp-mock{margin-top:28px;border:1.5px solid #0B0B0C;border-radius:20px;overflow:hidden;background:#FFFFFF;box-shadow:0 24px 60px rgba(11,11,12,0.10)}
+.fp-mock iframe{display:block;width:100%;height:820px;border:0}
+.fp-fs{margin-top:16px;padding:12px 20px;border:1.5px solid #0B0B0C;border-radius:999px;background:#FFFFFF;font:600 15px 'Instrument Sans',sans-serif;cursor:pointer;color:#0B0B0C}
+.fp-fs:hover{background:#0B0B0C;color:#FFFFFF}
+.fp-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-top:28px;padding:0;list-style:none}
+.fp-list li{padding:18px 20px;border-radius:14px;background:#FFFFFF;border:1.5px solid #DEDEDE;font-size:16px;line-height:1.45;color:#3A3A3A}
+.fp-list strong{display:block;color:#0B0B0C;margin-bottom:4px}
+@media (max-width:900px){.fp-dark{padding:28px}.fp-mock iframe{height:640px}}
+@media (max-width:600px){.nd-more-card{flex-direction:column;align-items:flex-start}.nd-more-card img,.nd-more-card .nd-more-vis{width:100%;height:auto;aspect-ratio:16/10;flex:none}.fp-tile p{font-size:20px}.mp-stat-n{font-size:44px}}
+.fp-sec{padding-top:96px;padding-bottom:96px}
+.fp-h2{margin:16px 0 0;max-width:900px;font-family:'Geologica',sans-serif;font-weight:700;font-size:44px;line-height:1.1;letter-spacing:-0.02em}
+.fp-p{margin:24px 0 0;max-width:860px;font-size:18px;line-height:1.6;color:#3A3A3A}
+.fp-p a{font-weight:600;color:#0B0B0C;text-decoration:underline;text-underline-offset:3px}
+.fp-res{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:40px;margin-top:32px}
+.fp-res>div{border-top:1.5px solid #0B0B0C;padding-top:24px}
+.fp-res-n{font-family:'Geologica',sans-serif;font-weight:700;font-size:72px;line-height:1;letter-spacing:-0.03em;color:#0A7F94}
+.fp-res-l{margin-top:12px;max-width:440px;font-size:17px;line-height:1.5;color:#3A3A3A}
+.fp-screen{margin-top:72px}
+.fp-lab{font-size:13px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#20D1EE}
+.fp-h3{margin:10px 0 0;font-family:'Geologica',sans-serif;font-weight:700;font-size:30px;line-height:1.15}
+.fp-sp{margin:12px 0 0;max-width:780px;font-size:17px;line-height:1.6;color:#D6D6D6}
+.fp-screen img{display:block;width:100%;height:auto;margin-top:28px;border:1px solid #2D2D2D;border-radius:16px;background:#000}
+.fp-q{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:40px;margin-top:48px}
+.fp-q>div{border-top:1px solid #3A3A3A;padding-top:20px}
+.fp-q b{display:block;font-family:'Geologica',sans-serif;font-size:28px;line-height:1.15;color:#20D1EE}
+.fp-q span{display:block;margin-top:10px;font-size:16px;line-height:1.5;color:#D6D6D6}
+@media (max-width:900px){.fp-sec{padding-top:72px;padding-bottom:72px}}
+@media (max-width:600px){.fp-h2{font-size:30px}.fp-res-n{font-size:52px}.fp-h3{font-size:24px}.fp-screen{margin-top:56px}}
+.stat-band{background:linear-gradient(to bottom,#0B0B0C 0,#0B0B0C 90px,#F5F5F5 90px)}
+.stat-grid{max-width:1200px;margin:0 auto;padding:0 40px 24px;box-sizing:border-box;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:22px}
+.stat-card{background:#FFFFFF;border:1.5px solid #DEDEDE;border-radius:16px;padding:22px 22px 24px;min-width:0}
+.stat-tag{display:inline-block;padding:3px 7px;border-radius:4px;background:#C9F5FC;color:#050505;font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;line-height:1.4}
+.stat-num{margin-top:10px;font-family:'Rubik',sans-serif;font-weight:700;font-size:clamp(40px,4.7vw,60px);line-height:1.05;letter-spacing:-0.02em;color:#0B0B0C;white-space:nowrap}
+.stat-desc{margin-top:12px;font-size:16px;line-height:1.6;color:#6B6B6B;max-width:30em}
+@media (max-width:900px){.stat-grid{padding:0 24px 16px}}
+@media (max-width:600px){.stat-grid{grid-template-columns:1fr 1fr;gap:12px}.stat-card{padding:16px 14px 18px}.stat-num{font-size:30px}.stat-desc{font-size:14px;line-height:1.5}.stat-tag{font-size:11px}}
+.dk-top{background:#0B0B0C;color:#FFFFFF}
+.dk-top .site-mark,.dk-top .site-links a{color:#FFFFFF}
+.dk-top .site-menu summary{color:#FFFFFF}
+.dk-top [style*="color:#5C5C5C"]{color:#A6A6A6 !important}
+.dk-top [style*="color:#0B7D93"],.dk-top .mp-eyebrow,.dk-top .mp-meta-k{color:#20D1EE !important}
+.dk-top [style*="color:#3A3A3A"]{color:#C9C9C9 !important}
+.dk-top [style*="border-top:1.5px solid #0B0B0C"],.dk-top .mp-meta{border-top-color:#2D2D2D !important}
+.dk-top [style*="border-bottom:1px solid #DEDEDE"]{border-bottom-color:#2D2D2D !important}
+.dk-top img{border-color:#2D2D2D !important}
+</style>
+
+</head>
+<body style="margin:0">
+
+
+<div style="width:100%;box-sizing:border-box;background:#F5F5F5;color:#0B0B0C;font-family:'Instrument Sans',system-ui,sans-serif;font-size:17px;line-height:1.6">
+
+<div class="dk-top">
+<div class="site-nav" style="max-width:1200px;margin:0 auto;padding:28px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+<a class="site-mark" href="index.html" style="font-family:'Geologica',sans-serif;font-weight:700;font-size:20px;letter-spacing:-0.01em">Matthew Cassella</a>
+<div class="site-links" style="display:flex;flex-wrap:wrap;gap:28px;align-items:center;font-size:15px;font-weight:500">
+<a href="work.html" style="padding:10px 0">Work</a>
+<a href="leadership.html" style="padding:10px 0">Leadership</a>
+<a href="ai.html" style="padding:10px 0">AI</a>
+<a href="about.html" style="padding:10px 0">About</a>
+<a href="assets/Matthew-Cassella-Head-of-Product-Design.pdf" target="_blank" rel="noopener" style="padding:10px 0">View Resume</a>
+<a href="contact.html" style="padding:12px 22px;background:#20D1EE;color:#050505;border-radius:999px">Get in touch</a>
+</div>
+<details class="site-menu">
+<summary aria-label="Menu"><svg class="ham" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><rect class="l1" x="3" y="5" width="18" height="2" rx="1" fill="currentColor"></rect><rect class="l2" x="3" y="11" width="18" height="2" rx="1" fill="currentColor"></rect><rect class="l3" x="3" y="17" width="18" height="2" rx="1" fill="currentColor"></rect></svg></summary>
+<div class="site-menu-panel">
+<a href="work.html">Work</a>
+<a href="leadership.html">Leadership</a>
+<a href="ai.html">AI</a>
+<a href="about.html">About</a>
+<a href="assets/Matthew-Cassella-Head-of-Product-Design.pdf" target="_blank" rel="noopener">View Resume</a>
+<a class="cta" href="contact.html">Get in touch</a>
+</div>
+</details>
+</div>
+
+<div class="mp-wrap" style="padding-top:48px;padding-bottom:48px">
+<div style="font-size:14px;color:#5C5C5C"><a href="work.html" style="font-weight:600;text-decoration:underline">All work</a> / <a href="select/index.html" style="font-weight:600;text-decoration:underline">MNTN Select</a> / FlightPlan</div>
+<div style="margin-top:28px;font-size:14px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#0B7D93">Case study · MNTN Select</div>
+<h1 style="margin:16px 0 0;font-family:'Geologica',sans-serif;font-weight:700;font-size:clamp(44px,13.5vw,80px);line-height:1;letter-spacing:-0.035em;overflow-wrap:anywhere">FlightPlan<span style="color:#20D1EE">.</span></h1>
+<p style="margin:24px 0 0;max-width:820px;font-size:22px;line-height:1.45;color:#3A3A3A">A prompt-based shopping assistant for MNTN Select. Advertisers describe a campaign in their own words and get back a media plan, presented as a clean one-page presentation.</p>
+<div class="mp-meta">
+<div><div class="mp-meta-k">Role</div><div class="mp-meta-v">Design lead, and all of the hands-on design</div></div>
+<div><div class="mp-meta-k">Timeline</div><div class="mp-meta-v">1 week to design, under a month to build</div></div>
+<div><div class="mp-meta-k">Built on</div><div class="mp-meta-v"><a href="case-apx.html" style="text-decoration:underline;text-underline-offset:3px">APX</a>, the Select design system</div></div>
+</div>
+<figure class="mp-fig"><img class="mp-hero" decoding="async" fetchpriority="high" src="assets/flightplan-laptop-v2.jpg" width="1536" height="1024" alt="FlightPlan on a laptop: the chat building a plan on the left and suggested deals on the right, with estimated households and a total budget" data-zoom data-zoom-title="FlightPlan" data-zoom-caption="The chat builds the plan on the left; suggested deals, households and budget update on the right." style="object-position:center 40%"></figure>
+</div>
+
+</div>
+
+<!-- RESULTS -->
+<div class="stat-band">
+<div class="stat-grid">
+<div class="stat-card"><span class="stat-tag">Speed</span><div class="stat-num">1 week</div><div class="stat-desc">To design, and under a month to build.</div></div>
+<div class="stat-card"><span class="stat-tag">Research</span><div class="stat-num">47%</div><div class="stat-desc">Pre-launch evidence: purchase conversion on Select’s recommendations, versus 33% on generic search. This made the case for FlightPlan.</div></div>
+</div>
+</div>
+
+<!-- PROBLEM -->
+<div class="mp-wrap fp-sec">
+<div class="mp-eyebrow">The problem</div>
+<h2 class="fp-h2">Planning a media buy by hand<span style="color:#20D1EE">.</span></h2>
+<p class="fp-p">Advertisers know their goal in plain language, like reaching new sneaker buyers, but turning it into the right mix of deals and a sensible budget was slow, manual work. Buyers sorted the catalog by CPM, judged content fit by instinct, split budgets evenly and rebalanced later.</p>
+</div>
+
+<!-- IDEA -->
+<div class="mp-wrap fp-sec" style="padding-top:0">
+<div class="mp-eyebrow">The idea</div>
+<h2 class="fp-h2">Describe a campaign. Get a plan back<span style="color:#20D1EE">.</span></h2>
+<p class="fp-p">Instead of browsing deal by deal, an advertiser describes what they want and FlightPlan recommends a media plan from their prompt and their advertising profile. I designed it by hand in Figma on <a href="case-apx.html">APX</a>, the Select design system.</p>
+</div>
+
+<!-- SCREENS -->
+<div style="background:#0B0B0C;color:#FFFFFF">
+<div class="mp-wrap fp-sec">
+<div class="mp-eyebrow" style="color:#20D1EE">Key screens</div>
+<h2 class="fp-h2">From a sentence to a shareable plan<span style="color:#20D1EE">.</span></h2>
+
+<div class="fp-screen">
+<div class="fp-lab">01 · Start</div>
+<h3 class="fp-h3">One prompt, not a form<span style="color:#20D1EE">.</span></h3>
+<p class="fp-sp">Buyers already describe goals in plain language, so the first step is one open field. “We’ll have more questions but this will get us going” sets expectations without stalling the start.</p>
+<img loading="lazy" decoding="async" src="assets/flightplan-start.jpg" width="1500" height="1159" alt="FlightPlan start modal with a prompt box, an Upload button and a Start Conversation button over the Select storefront" data-zoom data-zoom-title="01 · Start" data-zoom-caption="One open prompt instead of a form.">
+</div>
+
+<div class="fp-screen">
+<div class="fp-lab">02 · Chat and plan builder</div>
+<h3 class="fp-h3">The plan shows what it still needs<span style="color:#20D1EE">.</span></h3>
+<p class="fp-sp">The chat sits beside a plan that asks for content, demographic, budget and timing, so the two never feel like separate tools. Saved plans let buyers pick up where they left off.</p>
+<img loading="lazy" decoding="async" src="assets/flightplan-chat.jpg" width="1500" height="969" alt="FlightPlan chat on the left and an empty plan on the right asking for content, demographic, budget and timing" data-zoom data-zoom-title="02 · Chat and plan builder" data-zoom-caption="The chat sits beside a plan that shows what it still needs.">
+</div>
+
+<div class="fp-screen">
+<div class="fp-lab">03 · The plan</div>
+<h3 class="fp-h3">AI proposes. The buyer decides<span style="color:#20D1EE">.</span></h3>
+<p class="fp-sp">Recommended deals arrive as cards with network, program count, CPM and budget. Buyers can swap, refresh, remove or re-budget any of them, with households, impressions and total budget always in view.</p>
+<img loading="lazy" decoding="async" src="assets/flightplan-plan.jpg" width="1500" height="1147" alt="FlightPlan suggested purchase with four deal cards, timing, estimated households and total budget" data-zoom data-zoom-title="03 · The plan" data-zoom-caption="AI proposes the deals; the buyer stays in control.">
+</div>
+
+<div class="fp-screen" id="screen-4">
+<div class="fp-lab">04 · The presentation</div>
+<h3 class="fp-h3">A plan you can hand to your boss<span style="color:#20D1EE">.</span></h3>
+<p class="fp-sp">Plans often need explaining to someone else, so the output is a one-page presentation, not a data dump: headline numbers first, then why the plan fits, then the deals and a shareable link.</p>
+<img loading="lazy" decoding="async" src="assets/flightplan-presentation.jpg" width="612" height="872" alt="The FlightPlan one-page presentation with a summary, three match cards and four recommended deals" data-zoom data-zoom-title="04 · The presentation" data-zoom-caption="A one-page plan people can read at a glance and share." style="max-width:612px">
+</div>
+</div>
+</div>
+
+<!-- FEEDBACK -->
+<div style="background:#181818;color:#FFFFFF">
+<div class="mp-wrap fp-sec">
+<div class="mp-eyebrow" style="color:#20D1EE">What early users said</div>
+<h2 class="fp-h2">The concept landed, and so did the presentation<span style="color:#20D1EE">.</span></h2>
+<p class="fp-p" style="color:#B3B3B3">Closed alpha sessions with three customers: a performance marketing agency, an in-house research and strategy team, and an in-house growth team.</p>
+<div class="fp-q">
+<div><b>“Yes, definitely.”</b><span>An in-house growth team, unprompted, on whether they’d use FlightPlan.</span></div>
+<div><b>The concept works.</b><span>Validated in all three sessions as how sophisticated buyers already think about planning.</span></div>
+<div><b>Raving about the presentation.</b><span>Users loved getting the plan back as a presentation.</span></div>
+</div>
+</div>
+</div>
+
+<!-- NEXT -->
+<div class="mp-wrap fp-sec">
+<div class="mp-eyebrow">Shipped, and what’s next</div>
+<h2 class="fp-h2">Making every plan easier to trust<span style="color:#20D1EE">.</span></h2>
+<p class="fp-p"><strong style="color:#0B0B0C">Shipped: trust in AI.</strong> Advertisers now see the raw data behind each plan in a digestible view, so they can see why it was made. It drove quick adoption and more purchases.</p>
+<p class="fp-p" style="margin-top:16px">Next up: a deliverability confidence signal on every plan, plans that extend existing campaigns, richer inputs like document uploads and MCP or API connections, and clarifying questions with multi-month planning.</p>
+<p class="fp-p" style="margin-top:28px;font-size:16px">Related: <a href="case-flightplan-empty-state.html">the Empty State design review</a> · <a href="case-flightdeck.html">FlightDeck</a> · <a href="select/index.html">MNTN Select</a></p>
+</div>
+
+<div class="mp-wrap" style="padding-bottom:64px">
+<div style="display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between;padding-top:40px;border-top:1.5px solid #DEDEDE;font-size:15px">
+<div style="color:#5C5C5C;max-width:620px">Want to talk about FlightPlan or designing for AI products? Get in touch.</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><a href="contact.html" style="padding:14px 24px;background:#20D1EE;color:#050505;border-radius:999px;font-weight:600">Get in touch</a><a data-footer-resume href="assets/Matthew-Cassella-Head-of-Product-Design.pdf" target="_blank" rel="noopener" style="padding:12.5px 22.5px;border:1.5px solid #0B0B0C;border-radius:999px;font-weight:600">View Resume</a></div>
+</div>
+</div>
+
+<div style="max-width:1200px;margin:0 auto;padding:0 40px 64px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between;font-size:15px">
+<div style="color:#5C5C5C">© Matthew Cassella · Northport, NY · <a data-footer-resume href="assets/Matthew-Cassella-Head-of-Product-Design.pdf" target="_blank" rel="noopener" style="color:#0B0B0C;font-weight:600;text-decoration:underline">View Resume</a></div>
+<div style="display:flex;gap:24px;font-weight:500"><a href="work.html" style="padding:10px 0">Back to all work</a><a href="contact.html" style="padding:10px 0">Contact</a></div>
+</div>
+
+</div>
+
+
+<script src="assets/lightbox.js" defer></script>
+</body>
+</html>

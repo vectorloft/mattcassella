@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WPPZ5TRV"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#0B0B0C">
+<title>Flight Plan empty state — Matthew Cassella</title>
+<meta name="description" content="Case study: how I take a feature request from ticket to five concepts to a design review, using the Flight Plan empty state in MNTN Select.">
+<link rel="canonical" href="https://www.mattcassella.com/case-flightplan-empty-state.html">
+
+<meta property="og:title" content="Flight Plan empty state — Matthew Cassella">
+<meta property="og:description" content="Case study: how I take a feature request from ticket to five concepts to a design review, using the Flight Plan empty state in MNTN Select.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.mattcassella.com/case-flightplan-empty-state.html">
+<meta property="og:image" content="https://www.mattcassella.com/assets/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Matthew Cassella, Head of Product Design: 2 to 12+ design team scaled, $17M+ 0 to 1 marketplace, 200% subscription growth">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geologica:wght@500;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+a:hover{opacity:.8}
+.site-menu{display:none;position:relative}
+.site-menu summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:flex-end;width:44px;height:44px;padding:0;color:inherit;user-select:none;-webkit-tap-highlight-color:transparent}
+.site-menu summary::-webkit-details-marker{display:none}
+.site-menu .ham{margin-right:-3px}
+.site-menu .ham rect{transform-box:fill-box;transform-origin:center;transition:transform .3s cubic-bezier(.2,.7,.2,1),opacity .2s}
+.site-menu[open] .ham .l1{transform:translateY(6px) rotate(45deg)}
+.site-menu[open] .ham .l2{opacity:0}
+.site-menu[open] .ham .l3{transform:translateY(-6px) rotate(-45deg)}
+.site-menu .site-menu-panel{position:absolute;right:0;top:calc(100% + 10px);min-width:220px;background:#101010;border:1px solid #2D2D2D;border-radius:18px;padding:10px;z-index:30;box-shadow:0 24px 48px rgba(0,0,0,.35)}
+.site-menu .site-menu-panel a{display:block;padding:12px 14px;border-radius:10px;font-size:16px;font-weight:500;color:#FFFFFF}
+.site-menu .site-menu-panel a.active{color:#20D1EE}
+.site-menu .site-menu-panel a.cta{margin-top:8px;text-align:center;background:#20D1EE;color:#050505;font-weight:600;border-radius:999px}
+@media (max-width:900px){
+.site-links{display:none !important}
+.site-menu{display:block !important}
+.site-nav{flex-wrap:nowrap !important;padding-left:24px !important;padding-right:24px !important;gap:12px !important}
+.site-nav a.site-mark{white-space:nowrap;font-size:clamp(15px,5vw,20px) !important}
+}
+@media (max-width:600px){
+h1:not(.hero-h1){font-size:clamp(30px,10.4vw,68px) !important;overflow-wrap:anywhere}
+h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
+.cta-box{padding:28px !important}
+}
+</style>
+
+</head>
+<body style="margin:0">
+
+
+<div style="width:100%;box-sizing:border-box;background:#F5F5F5;color:#0B0B0C;font-family:'Instrument Sans',system-ui,sans-serif;font-size:17px;line-height:1.6">
+
+<div class="site-nav" style="max-width:1200px;margin:0 auto;padding:28px 40px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+<a class="site-mark" href="index.html" style="font-family:'Geologica',sans-serif;font-weight:700;font-size:20px;letter-spacing:-0.01em">Matthew Cassella</a>
+<div class="site-links" style="display:flex;flex-wrap:wrap;gap:28px;align-items:center;font-size:15px;font-weight:500">
+<a href="work.html" style="padding:10px 0">Work</a>
+<a href="leadership.html" style="padding:10px 0">Leadership</a>
+<a href="ai.html" style="padding:10px 0">AI</a>
+<a href="about.html" style="padding:10px 0">About</a>
+<a href="assets/Matthew-Cassella-Head-of-Product-Design.pdf" target="_blank" rel="noopener" style="padding:10px 0">View Resume</a>
+<a href="contact.html" style="padding:12px 22px;background:#20D1EE;color:#050505;border-radius:999px">Get in touch</a>
+</div>
+<details class="site-menu">
+<summary aria-label="Menu"><svg class="ham" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><rect class="l1" x="3" y="5" width="18" height="2" rx="1" fill="currentColor"></rect><rect class="l2" x="3" y="11" width="18" height="2" rx="1" fill="currentColor"></rect><rect class="l3" x="3" y="17" width="18" height="2" rx="1" fill="currentColor"></rect></svg></summary>
+<div class="site-menu-panel">
+<a href="work.html">Work</a>
+<a href="leadership.html">Leadership</a>
+<a href="ai.html">AI</a>
+<a href="about.html">About</a>
+<a href="assets/Matthew-Cassella-Head-of-Product-Design.pdf" target="_blank" rel="noopener">View Resume</a>
+<a class="cta" href="contact.html">Get in touch</a>
+</div>
+</details>
+</div>
+
+<!-- HERO -->
+<div style="max-width:1200px;margin:0 auto;padding:56px 40px 56px;box-sizing:border-box">
+<div style="font-size:14px;color:#5C5C5C"><a href="work.html" style="font-weight:600;text-decoration:underline">All work</a> / <a href="select/index.html" style="font-weight:600;text-decoration:underline">MNTN Select</a> / <a href="case-flightplan.html" style="font-weight:600;text-decoration:underline">FlightPlan</a> / Empty state</div>
+<div style="margin-top:28px;font-size:14px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#0B7D93">Design review · MNTN Select</div>
+<h1 style="margin:20px 0 0;font-family:'Geologica',sans-serif;font-weight:700;font-size:clamp(40px,11vw,72px);line-height:1;letter-spacing:-0.035em;overflow-wrap:anywhere">Flight Plan empty state<span style="color:#20D1EE">.</span></h1>
+<p style="margin:28px 0 0;max-width:840px;font-size:24px;line-height:1.4;color:#3A3A3A">How I take a feature request from a ticket to five working concepts and a design review the team can act on.</p>
+</div>
+<div style="max-width:1200px;margin:0 auto;padding:0 40px 56px;box-sizing:border-box"><div style="display:flex;flex-wrap:wrap;gap:24px 40px;border-top:1.5px solid #0B0B0C;padding-top:24px">
+<div style="flex:1 1 200px"><div style="font-size:13px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#0B7D93">Role</div><div style="margin-top:6px;font-size:18px;font-weight:500">Design lead and designer</div></div>
+<div style="flex:1 1 200px"><div style="font-size:13px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#0B7D93">Ticket</div><div style="margin-top:6px;font-size:18px;font-weight:500">MSS-4355</div></div>
+<div style="flex:1 1 200px"><div style="font-size:13px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#0B7D93">Output</div><div style="margin-top:6px;font-size:18px;font-weight:500">5 concepts, 1 review page</div></div>
+<div style="flex:1 1 200px"><div style="font-size:13px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#0B7D93">Tools</div><div style="margin-top:6px;font-size:18px;font-weight:500">Figma, Claude, HTML prototypes</div></div>
+</div></div>
+<div style="max-width:1200px;margin:0 auto;padding:0 40px 56px;box-sizing:border-box"><div style="display:flex;flex-wrap:wrap;gap:16px">
+<div style="flex:1 1 320px;min-width:0;padding:22px 24px;border:1.5px solid #0B0B0C;border-radius:16px;background:#FFFFFF"><div style="font-size:12px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#0B7D93">Where I led</div><ul style="margin:8px 0 0;padding-left:20px;color:#3A3A3A;font-size:16px;line-height:1.5"><li style="margin-top:8px">The review format the team now uses for every feature POC</li><li style="margin-top:8px">Getting design, product and engineering to decide against the same criteria</li></ul></div>
+<div style="flex:1 1 320px;min-width:0;padding:22px 24px;border:1.5px solid #DEDEDE;border-radius:16px;background:#FFFFFF"><div style="font-size:12px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#0B7D93">What I designed</div><ul style="margin:8px 0 0;padding-left:20px;color:#3A3A3A;font-size:16px;line-height:1.5"><li style="margin-top:8px">All five empty-state concepts, in Figma and as interactive prototypes</li><li style="margin-top:8px">The review page itself</li><li style="margin-top:8px">All of the hands-on design on MNTN Select, this feature included</li></ul></div>
+</div></div>
+<div style="max-width:1200px;margin:0 auto;padding:72px 40px;box-sizing:border-box;display:flex;flex-direction:column;gap:32px"><div style="max-width:900px;min-width:0"><div style="font-size:14px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#0B7D93">The request</div><h2 style="margin:16px 0 0;font-family:'Geologica',sans-serif;font-weight:700;font-size:44px;line-height:1.1;letter-spacing:-0.02em">A panel that says nothing<span style="color:#20D1EE">.</span></h2></div><div style="max-width:860px;min-width:0;color:#3A3A3A;font-size:18px"><p style="margin:0 0 20px">In the Flight Plan chat, the right panel showed a static message and four inactive pills. It did not reflect what the agent had learned, did not preview the plan, and gave no sense of how close the plan was to being built.</p><p style="margin:0 0 20px">The ask: make it dynamic. Show progress as Content, Demographic, Budget and Timing are learned, say what is still needed, and hand off to the finished plan when all four are known.</p></div></div>
+<div style="background:#FFFFFF"><div style="max-width:1200px;margin:0 auto;padding:72px 40px;box-sizing:border-box;display:flex;flex-direction:column;gap:32px"><div style="max-width:900px;min-width:0"><div style="font-size:14px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#0B7D93">My approach</div><h2 style="margin:16px 0 0;font-family:'Geologica',sans-serif;font-weight:700;font-size:44px;line-height:1.1;letter-spacing:-0.02em">Options first, then a decision<span style="color:#20D1EE">.</span></h2></div><div style="max-width:860px;min-width:0"><div style="display:flex;gap:14px;padding:18px 0;border-top:1.5px solid #0B0B0C"><div style="flex:0 0 28px;font-family:'Geologica',sans-serif;font-weight:700;color:#0A7F94">1</div><div><div style="font-family:'Geologica',sans-serif;font-weight:700;font-size:20px;line-height:1.2">Read the request</div><p style="margin:6px 0 0;font-size:16px">The ticket (MSS-4355) says the right panel is static: four inactive pills, no sense of progress. I restate it as a goal: show what the agent has learned, say what is missing, hand off when done.</p></div></div><div style="display:flex;gap:14px;padding:18px 0;border-top:1px solid #DEDEDE"><div style="flex:0 0 28px;font-family:'Geologica',sans-serif;font-weight:700;color:#0A7F94">2</div><div><div style="font-family:'Geologica',sans-serif;font-weight:700;font-size:20px;line-height:1.2">Open the space wide</div><p style="margin:6px 0 0;font-size:16px">Instead of one answer, I explore five concepts before anyone commits, using my design system and Figma as prompt fuel so the first round is already on-brand.</p></div></div><div style="display:flex;gap:14px;padding:18px 0;border-top:1px solid #DEDEDE"><div style="flex:0 0 28px;font-family:'Geologica',sans-serif;font-weight:700;color:#0A7F94">3</div><div><div style="font-family:'Geologica',sans-serif;font-weight:700;font-size:20px;line-height:1.2">Prototype every option</div><p style="margin:6px 0 0;font-size:16px">Each option is a working HTML prototype where you can toggle Content, Demographic, Budget and Timing in any order and watch the state change.</p></div></div><div style="display:flex;gap:14px;padding:18px 0;border-top:1px solid #DEDEDE"><div style="flex:0 0 28px;font-family:'Geologica',sans-serif;font-weight:700;color:#0A7F94">4</div><div><div style="font-family:'Geologica',sans-serif;font-weight:700;font-size:20px;line-height:1.2">Review against criteria</div><p style="margin:6px 0 0;font-size:16px">I write acceptance criteria up front and mark each one met or partial, honestly, so reviewers see gaps without hunting.</p></div></div><div style="display:flex;gap:14px;padding:18px 0;border-top:1px solid #DEDEDE"><div style="flex:0 0 28px;font-family:'Geologica',sans-serif;font-weight:700;color:#0A7F94">5</div><div><div style="font-family:'Geologica',sans-serif;font-weight:700;font-size:20px;line-height:1.2">Frame the decisions</div><p style="margin:6px 0 0;font-size:16px">I end with the questions the team has to answer, not a single recommendation dressed up as finished.</p></div></div></div></div></div>
+<div style="background:#0B0B0C;color:#FFFFFF"><div style="max-width:1200px;margin:0 auto;padding:96px 40px;box-sizing:border-box">
+<div style="font-size:14px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#20D1EE">Five concepts</div>
+<h2 style="margin:16px 0 0;max-width:900px;font-family:'Geologica',sans-serif;font-weight:700;font-size:44px;line-height:1.1;letter-spacing:-0.02em">One problem, five answers<span style="color:#20D1EE">.</span></h2>
+<p style="margin:20px 0 0;max-width:800px;color:#B3B3B3;font-size:17px">Same four inputs, same finished plan. Each concept answers a different question about how much progress the panel should show and how.</p>
+<div style="margin-top:40px;display:flex;flex-wrap:wrap;gap:20px"><div style="flex:1 1 300px;min-width:0;padding:24px;border:1px solid #2D2D2D;border-radius:20px;background:#181818"><div style="font-family:'Geologica',sans-serif;font-weight:700;font-size:40px;line-height:1;color:#20D1EE">A</div><div style="margin-top:12px;font-family:'Geologica',sans-serif;font-weight:700;font-size:22px">Ghost plan</div><p style="margin:10px 0 0;color:#E8E8E8;font-size:16px">Blurred deal cards sharpen as each answer lands, finishing in real deal cards built from the Reco Card.</p></div><div style="flex:1 1 300px;min-width:0;padding:24px;border:1px solid #2D2D2D;border-radius:20px;background:#181818"><div style="font-family:'Geologica',sans-serif;font-weight:700;font-size:40px;line-height:1;color:#20D1EE">B</div><div style="margin-top:12px;font-family:'Geologica',sans-serif;font-weight:700;font-size:22px">Brief sentence</div><p style="margin:10px 0 0;color:#E8E8E8;font-size:16px">A sentence with blanks that fill in as the agent learns each item.</p></div><div style="flex:1 1 300px;min-width:0;padding:24px;border:1px solid #2D2D2D;border-radius:20px;background:#181818"><div style="font-family:'Geologica',sans-serif;font-weight:700;font-size:40px;line-height:1;color:#20D1EE">C</div><div style="margin-top:12px;font-family:'Geologica',sans-serif;font-weight:700;font-size:22px">Flight path</div><p style="margin:10px 0 0;color:#E8E8E8;font-size:16px">A plane moves to each stop on a route as items are learned.</p></div><div style="flex:1 1 300px;min-width:0;padding:24px;border:1px solid #2D2D2D;border-radius:20px;background:#181818"><div style="font-family:'Geologica',sans-serif;font-weight:700;font-size:40px;line-height:1;color:#20D1EE">D</div><div style="margin-top:12px;font-family:'Geologica',sans-serif;font-weight:700;font-size:22px">Live estimate</div><p style="margin:10px 0 0;color:#E8E8E8;font-size:16px">Households and budget numbers appear as the answers that unlock them arrive.</p></div><div style="flex:1 1 300px;min-width:0;padding:24px;border:1px solid #2D2D2D;border-radius:20px;background:#181818"><div style="font-family:'Geologica',sans-serif;font-weight:700;font-size:40px;line-height:1;color:#20D1EE">E</div><div style="margin-top:12px;font-family:'Geologica',sans-serif;font-weight:700;font-size:22px">Boarding pass</div><p style="margin:10px 0 0;color:#E8E8E8;font-size:16px">A ticket fills in and its barcode prints. Added in the prototype after the Figma round.</p></div></div>
+<div style="margin-top:32px;display:flex;flex-wrap:wrap;gap:12px">
+<a href="https://claude.ai/artifact/4xXG3Bu7Zt9jcpoaiFNUVZ" style="display:inline-block;padding:14px 24px;background:#20D1EE;color:#050505;border-radius:999px;font-weight:600">Open the review page</a>
+<a href="#try" style="display:inline-block;padding:14px 24px;border:1px solid #2D2D2D;border-radius:999px;font-weight:600;color:#FFFFFF">Try the prototype</a>
+</div></div></div>
+<div id="try" style="max-width:1200px;margin:0 auto;padding:72px 40px 24px;box-sizing:border-box">
+<div style="font-size:14px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#0B7D93">Try the prototype</div>
+<h2 style="margin:16px 0 0;font-family:'Geologica',sans-serif;font-weight:700;font-size:44px;line-height:1.1;letter-spacing:-0.02em">The working POC, as the team saw it<span style="color:#20D1EE">.</span></h2>
+<p style="margin:20px 0 0;max-width:800px;color:#3A3A3A;font-size:18px">Pick an option, then use the swapper inside to mark Content, Demographic, Budget and Timing as learned, in any order.</p>
+<div id="opts" style="margin-top:24px;display:flex;flex-wrap:wrap;gap:10px"><button type="button" data-h="a-2" style="padding:10px 16px;border:1.5px solid #0B0B0C;border-radius:999px;background:#0B0B0C;color:#FFFFFF;font:600 14px 'Instrument Sans',sans-serif;cursor:pointer">A · Ghost plan, 2 of 4</button><button type="button" data-h="a-complete" style="padding:10px 16px;border:1.5px solid #DEDEDE;border-radius:999px;background:#FFFFFF;color:#0B0B0C;font:600 14px 'Instrument Sans',sans-serif;cursor:pointer">A · Complete</button><button type="button" data-h="b-2" style="padding:10px 16px;border:1.5px solid #DEDEDE;border-radius:999px;background:#FFFFFF;color:#0B0B0C;font:600 14px 'Instrument Sans',sans-serif;cursor:pointer">B · Brief sentence</button><button type="button" data-h="c-2" style="padding:10px 16px;border:1.5px solid #DEDEDE;border-radius:999px;background:#FFFFFF;color:#0B0B0C;font:600 14px 'Instrument Sans',sans-serif;cursor:pointer">C · Flight path</button><button type="button" data-h="d-4" style="padding:10px 16px;border:1.5px solid #DEDEDE;border-radius:999px;background:#FFFFFF;color:#0B0B0C;font:600 14px 'Instrument Sans',sans-serif;cursor:pointer">D · Live estimate</button><button type="button" data-h="e-2" style="padding:10px 16px;border:1.5px solid #DEDEDE;border-radius:999px;background:#FFFFFF;color:#0B0B0C;font:600 14px 'Instrument Sans',sans-serif;cursor:pointer">E · Boarding pass</button></div>
+<div style="margin-top:20px;border:1.5px solid #0B0B0C;border-radius:16px;overflow:hidden;background:#FFFFFF"><iframe id="poc" title="Flight Plan empty state prototype" src="assets/flightplan-empty-state-poc.html#a-2" loading="lazy" style="display:block;width:100%;height:900px;border:0"></iframe></div>
+<button type="button" data-fs="assets/flightplan-empty-state-poc.html" data-fs-current style="margin-top:16px;padding:0;border:0;background:none;font:600 16px 'Instrument Sans',sans-serif;text-decoration:underline;cursor:pointer;color:inherit">Open the prototype full screen →</button>
+</div>
+<script>
+(function(){var f=document.getElementById('poc'),b=document.querySelectorAll('#opts button');
+b.forEach(function(x){x.addEventListener('click',function(){
+b.forEach(function(y){var on=y===x;y.style.background=on?'#0B0B0C':'#FFFFFF';y.style.color=on?'#FFFFFF':'#0B0B0C';y.style.borderColor=on?'#0B0B0C':'#DEDEDE'});
+f.src='assets/flightplan-empty-state-poc.html?o='+Date.now()+'#'+x.dataset.h})})})();
+</script>
+<div style="max-width:1200px;margin:0 auto;padding:72px 40px;box-sizing:border-box;display:flex;flex-direction:column;gap:32px"><div style="max-width:900px;min-width:0"><div style="font-size:14px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#0B7D93">Review</div><h2 style="margin:16px 0 0;font-family:'Geologica',sans-serif;font-weight:700;font-size:44px;line-height:1.1;letter-spacing:-0.02em">Acceptance criteria, scored honestly<span style="color:#20D1EE">.</span></h2></div><div style="max-width:860px;min-width:0;color:#3A3A3A;font-size:18px"><p style="margin:0 0 20px">Every review page starts with the criteria from the ticket. I mark each one met or partial and say why. Three of six are fully met; two are partial and the page says so.</p><div style="display:flex;gap:14px;padding:14px 0;border-top:1px solid #DEDEDE;font-size:16px"><span style="flex:0 0 64px;font-weight:600;color:#0A7F94">Met</span><span>The empty state updates as each of the four items is learned, in any order.</span></div><div style="display:flex;gap:14px;padding:14px 0;border-top:1px solid #DEDEDE;font-size:16px"><span style="flex:0 0 64px;font-weight:600;color:#0A7F94">Met</span><span>The status line lists what is still needed and stops once everything is known.</span></div><div style="display:flex;gap:14px;padding:14px 0;border-top:1px solid #DEDEDE;font-size:16px"><span style="flex:0 0 64px;font-weight:600;color:#B26A00">Partial</span><span>Progress shows as a count out of four and animates. Option C shows it on the route with no count.</span></div><div style="display:flex;gap:14px;padding:14px 0;border-top:1px solid #DEDEDE;font-size:16px"><span style="flex:0 0 64px;font-weight:600;color:#0A7F94">Met</span><span>At 4 of 4 the panel shows a building state, then the finished deal cards.</span></div><div style="display:flex;gap:14px;padding:14px 0;border-top:1px solid #DEDEDE;font-size:16px"><span style="flex:0 0 64px;font-weight:600;color:#B26A00">Partial</span><span>Finished cards match the Reco Card. Images and program names are placeholders.</span></div><div style="display:flex;gap:14px;padding:14px 0;border-top:1px solid #DEDEDE;font-size:16px"><span style="flex:0 0 64px;font-weight:600;color:#0A7F94">Met</span><span>Numbers use DM Sans per the design system.</span></div></div></div>
+<div style="background:#FFFFFF"><div style="max-width:1200px;margin:0 auto;padding:72px 40px;box-sizing:border-box;display:flex;flex-direction:column;gap:32px"><div style="max-width:900px;min-width:0"><div style="font-size:14px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#0B7D93">Open items</div><h2 style="margin:16px 0 0;font-family:'Geologica',sans-serif;font-weight:700;font-size:44px;line-height:1.1;letter-spacing:-0.02em">What the team has to decide<span style="color:#20D1EE">.</span></h2></div><div style="max-width:860px;min-width:0;color:#3A3A3A;font-size:18px"><p style="margin:0 0 20px">A good review ends with decisions, not a pitch. These went to product and engineering with the prototype.</p><div style="display:flex;gap:14px;padding:14px 0;border-top:1px solid #DEDEDE;font-size:16px"><span style="flex:0 0 80px;font-weight:600;color:#0A7F94">Decision</span><span>Which option do we take forward?</span></div><div style="display:flex;gap:14px;padding:14px 0;border-top:1px solid #DEDEDE;font-size:16px"><span style="flex:0 0 80px;font-weight:600;color:#0A7F94">Decision</span><span>Should the headline keep rotating, or change only when the state changes?</span></div><div style="display:flex;gap:14px;padding:14px 0;border-top:1px solid #DEDEDE;font-size:16px"><span style="flex:0 0 80px;font-weight:600;color:#0A7F94">Question</span><span>Where do real poster art and program data come from for the finished cards?</span></div><div style="display:flex;gap:14px;padding:14px 0;border-top:1px solid #DEDEDE;font-size:16px"><span style="flex:0 0 80px;font-weight:600;color:#0A7F94">Risk</span><span>Option E is in the prototype but not yet in the Figma file, which has A to D.</span></div></div></div></div>
+<div style="max-width:1200px;margin:0 auto;padding:72px 40px;box-sizing:border-box;display:flex;flex-direction:column;gap:32px"><div style="max-width:900px;min-width:0"><div style="font-size:14px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#0B7D93">Why it matters</div><h2 style="margin:16px 0 0;font-family:'Geologica',sans-serif;font-weight:700;font-size:44px;line-height:1.1;letter-spacing:-0.02em">A repeatable way to ship features<span style="color:#20D1EE">.</span></h2></div><div style="max-width:860px;min-width:0;color:#3A3A3A;font-size:18px"><p style="margin:0 0 20px">The same template works for any feature: ticket, Figma, working prototype, criteria, open questions. It keeps reviews short, keeps feedback specific, and lets a team of designers work the same way without me in the room.</p><p style="margin:0 0 20px">See the <a href="ai.html" style="font-weight:600;text-decoration:underline">AI workflow</a> behind it, or the <a href="case-flightplan.html" style="font-weight:600;text-decoration:underline">FlightPlan case study</a> this feature belongs to.</p></div></div>
+<!-- FOOTER -->
+<div style="max-width:1200px;margin:0 auto;padding:0 40px 64px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between;font-size:15px">
+<div style="color:#5C5C5C;max-width:620px">Want to talk about how I run design reviews? Get in touch.</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><a href="contact.html" style="padding:14px 24px;background:#20D1EE;color:#050505;border-radius:999px;font-weight:600">Get in touch</a><a data-footer-resume href="assets/Matthew-Cassella-Head-of-Product-Design.pdf" target="_blank" rel="noopener" style="padding:12.5px 22.5px;border:1.5px solid #0B0B0C;border-radius:999px;font-weight:600">View Resume</a></div>
+</div>
+</div>
+<div id="fs-modal" role="dialog" aria-modal="true" aria-label="Full screen prototype" style="display:none;position:fixed;inset:0;z-index:1000;background:#0B0B0C"><button type="button" id="fs-close" aria-label="Close full screen" style="position:absolute;top:14px;right:14px;z-index:2;padding:10px 18px;border:0;border-radius:999px;background:#20D1EE;color:#050505;font:600 15px 'Instrument Sans',sans-serif;cursor:pointer">Close ✕</button><iframe id="fs-frame" title="Full screen prototype" style="display:block;width:100%;height:100%;border:0;background:#FFFFFF"></iframe></div>
+<script>
+(function(){var m=document.getElementById('fs-modal'),fr=document.getElementById('fs-frame'),prev='';
+function open(src){fr.src=src;m.style.display='block';prev=document.body.style.overflow;document.body.style.overflow='hidden';document.getElementById('fs-close').focus()}
+function close(){m.style.display='none';fr.removeAttribute('src');document.body.style.overflow=prev}
+document.querySelectorAll('[data-fs]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();var src=b.getAttribute('data-fs');var cur=document.getElementById('poc');if(b.hasAttribute('data-fs-current')&&cur){src=cur.getAttribute('src')}open(src)})});
+document.getElementById('fs-close').addEventListener('click',close);
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.style.display==='block')close()});})();
+</script>
+</body>
+</html>

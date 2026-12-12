@@ -1,8 +1,8 @@
-nbproject
-wp-config-sample.php
-.htaccess
+OLD/
+site-private/
+_image-originals/
+_figma-exports/
+.well-known/
+*.zip
 .DS_Store
-license.txt
-readme.html
-upgrades
-uploads
+.htaccess.*

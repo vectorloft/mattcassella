@@ -1,0 +1,88 @@
+# mattcassella.com — static site (replaces the old WordPress rules; old version saved as .htaccess.wordpress-backup)
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<FilesMatch "^\.ht">
+  Require all denied
+</FilesMatch>
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+
+# Canonical host: mattcassella.com -> www (HTTPS is handled by Cloudflare "Always Use HTTPS")
+RewriteCond %{HTTP_HOST} ^mattcassella\.com$ [NC]
+RewriteRule ^(.*)$ https://www.mattcassella.com/$1 [R=301,L]
+
+# Old WordPress addresses -> new pages
+RewriteRule ^career/?$ /about.html [R=301,NE,L]
+RewriteRule ^career\.html$ /about.html [R=301,NE,L]
+RewriteRule ^craft/?$ /work.html [R=301,NE,L]
+RewriteRule ^craft\.html$ /work.html [R=301,NE,L]
+RewriteRule ^about/?$ /about.html [R=301,NE,L]
+RewriteRule ^process/?$ /leadership.html [R=301,L]
+RewriteRule ^contact/?$ /contact.html [R=301,NE,L]
+RewriteRule ^work/?$ /work.html [R=301,NE,L]
+RewriteRule ^work/newsday-redesign/?$ /case-newsday-redesign.html [R=301,NE,L]
+RewriteRule ^work/digital-subscription-optimization/?$ /case-subscriptions.html [R=301,NE,L]
+RewriteRule ^work/enhanced-checkout/?$ /case-subscriptions.html [R=301,NE,L]
+RewriteRule ^work/mntn-ux-workflow/?$ /case-product-design-workflow.html [R=301,NE,L]
+RewriteRule ^work/ai-assisted-onboarding/?$ /case-ai-assisted-onboarding.html [R=301,NE,L]
+RewriteRule ^work/flightplan/?$ /case-flightplan.html [R=301,NE,L]
+RewriteRule ^select/flightplan\.html$ /case-flightplan.html [R=301,NE,L]
+RewriteRule ^work/everest-design-system/?$ /everest.html [R=301,NE,L]
+RewriteRule ^work/reporting-concepts/?$ /mntn-product.html#reporting [R=301,NE,L]
+RewriteRule ^work/performance-operations-center/?$ /mntn-product.html#pop [R=301,NE,L]
+RewriteRule ^work/unified-creative/?$ /mntn-product.html#unified-creative [R=301,NE,L]
+RewriteRule ^work/newsday-about-us-design/?$ /interactives.html#about-newsday [R=301,NE,L]
+RewriteRule ^work/long-island-divided/?$ /interactives.html#li-divided [R=301,NE,L]
+RewriteRule ^work/open-spaces-investigation/?$ /interactives.html#open-spaces [R=301,NE,L]
+RewriteRule ^work/restaurant-inspections/?$ /interactives.html#restaurant-inspections [R=301,NE,L]
+RewriteRule ^work/baby-names/?$ /interactives.html#baby-names [R=301,NE,L]
+RewriteRule ^work/minimonies/?$ /interactives.html#minimonies [R=301,NE,L]
+RewriteRule ^work/haunted-long-island/?$ /interactives.html#haunted-long-island [R=301,NE,L]
+RewriteRule ^work/nextli-generation-report/?$ /case-nextli-booklet.html [R=301,NE,L]
+RewriteRule ^work/rotary-act-logos/?$ /beyond.html#rotary-interact-logos [R=301,NE,L]
+RewriteRule ^work/innovative-home-designs/?$ /beyond.html#innovative-home-designs [R=301,NE,L]
+RewriteRule ^work/havana-central-website/?$ /beyond.html#havana-central [R=301,NE,L]
+RewriteRule ^work/mtv-painting/?$ /beyond.html#mtv-painting [R=301,NE,L]
+RewriteRule ^work/mixjunkies-com/?$ /beyond.html#mixjunkies [R=301,NE,L]
+RewriteRule ^uncategorized/east-end-womans-network/?$ /beyond.html#east-end-womans-network [R=301,NE,L]
+RewriteRule ^leadership/?$ /leadership.html [R=301,L]
+
+# Retired WordPress and private paths: tell search engines they're gone
+RewriteRule ^(OLD|site-private)(/.*)?$ - [G,L]
+RewriteRule ^wp-(admin|content|includes)(/.*)?$ - [G,L]
+RewriteRule ^(wp-login\.php|xmlrpc\.php)$ - [G,L]
+RewriteRule ^feed/?$ - [G,L]
+
+# Never serve working files
+RewriteRule \.(zip|md)$ - [F,L]
+RewriteRule ^(_redirects|redirects\.htaccess\.txt)$ - [F,L]
+RewriteRule ^_image-originals(/.*)?$ - [F,L]
+RewriteRule ^_figma-exports(/.*)?$ - [F,L]
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/javascript application/json image/svg+xml application/xml
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 1 month"
+  ExpiresByType image/png "access plus 1 month"
+  ExpiresByType image/webp "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 1 month"
+  ExpiresByType image/x-icon "access plus 1 month"
+  ExpiresByType text/css "access plus 1 week"
+  ExpiresByType application/javascript "access plus 1 week"
+  ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the “ea-php82” package as the default “PHP” programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php82___lsphp .php .php8 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit
