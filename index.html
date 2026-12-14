@@ -167,6 +167,11 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 .db-s{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#20D1EE}
 .db-t b{margin-top:4px;font-family:'Geologica',sans-serif;font-size:20px}
 @media (max-width:760px){.db-strip{padding:24px 20px}.db-h{font-size:24px}.db-grid{grid-template-columns:1fr}.db-grid a{flex-direction:row;align-items:center}.db-grid img{width:96px;flex:0 0 96px;aspect-ratio:1/1}}
+.rot-sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.rot{display:inline-flex;align-items:center;min-height:1.5em}
+.rot-c{display:inline-block;width:.45em;height:.95em;margin-left:0;background:#20D1EE;animation:rotBlink 1s steps(1) infinite}
+@keyframes rotBlink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.rot-c{display:none}}
 </style>
 
 <style>@media (max-width:900px){.intro-wrap{padding-left:24px !important;padding-right:24px !important}}</style>
@@ -286,7 +291,7 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 <h1 style="position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0">Matthew Cassella, Head of Product Design</h1>
 <div class="hero-line" style="width:56px;height:2px;background:#20D1EE;margin-bottom:22px"></div>
 <div class="hero-name" aria-hidden="true"><span class="hl" style="animation-delay:0.55s">M</span><span class="hl" style="animation-delay:0.64s">A</span><span class="hl" style="animation-delay:0.73s">T</span><span class="hl" style="animation-delay:0.82s">T</span><span class="hl" style="animation-delay:0.91s">H</span><span class="hl" style="animation-delay:1.00s">E</span><span class="hl" style="animation-delay:1.09s">W</span></div>
-<div class="hero-sub" style="margin-top:18px;margin-left:-0.074em;font-size:clamp(11px,1vw,14px);font-weight:500;letter-spacing:0.4em;text-transform:uppercase;color:#20D1EE">Design Leader · Systems Builder · Engineer</div>
+<div class="hero-sub" style="margin-top:18px;margin-left:-0.074em;font-size:clamp(11px,1vw,14px);font-weight:500;letter-spacing:0.4em;text-transform:uppercase;color:#20D1EE"><span class="rot-sr">Design Leader, Head of Product Design, Design Engineer, Systems Builder, AI Product Designer, Team Builder, Prototyper, Performance &amp; SEO Pro, Layout Bug Fixer</span><span class="rot" aria-hidden="true"><span class="rot-w">Design Leader</span><span class="rot-c"></span></span></div>
 </div>
 
 </section>
@@ -663,6 +668,18 @@ window.addEventListener('resize',function(){dots();upd();});dots();upd();})();
     else if(e.key==='Tab'){var f=focusables(),i=f.indexOf(document.activeElement);if(i<0)i=e.shiftKey?0:-1;e.preventDefault();f[(i+(e.shiftKey?-1:1)+f.length)%f.length].focus()}
   });
 })();
+</script>
+<script>
+(function(){var w=document.querySelector('.rot-w');if(!w)return;
+if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){w.textContent='Design Leader · Systems Builder · Engineer';return;}
+var P=["Design Leader", "Head of Product Design", "Design Engineer", "Systems Builder", "AI Product Designer", "Team Builder", "Prototyper", "Performance & SEO Pro", "Layout Bug Fixer"],i=0;
+function sleep(ms){return new Promise(function(r){setTimeout(r,ms)})}
+async function run(){await sleep(3600);
+for(;;){var cur=P[i];for(var n=cur.length;n>=0;n--){w.textContent=cur.slice(0,n);await sleep(28)}
+await sleep(250);i=(i+1)%P.length;var nx=P[i];
+for(var k=1;k<=nx.length;k++){w.textContent=nx.slice(0,k);await sleep(55)}
+await sleep(1900)}}
+run()})();
 </script>
 </body>
 </html>
