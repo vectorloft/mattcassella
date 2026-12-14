@@ -98,6 +98,36 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 .std-rows.dark h3{color:#FFFFFF}
 .std-rows.dark p{color:#C9C9C9}
 .std-rows.dark a{color:#FFFFFF;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.f2c-grid{display:grid;grid-template-columns:minmax(0,0.85fr) minmax(0,1.35fr) minmax(0,1fr);gap:16px;margin-top:36px;align-items:stretch}
+.f2c-pane{min-width:0;border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.f2c-cap{display:flex;justify-content:space-between;gap:12px;padding:14px 18px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.f2c-cap span:last-child{letter-spacing:.04em;text-transform:none;font-weight:500;opacity:.7}
+.f2c-fig{background:#1E1E1E;color:#FFFFFF}
+.f2c-fig .f2c-cap{border-bottom:1px solid #2C2C2C;color:#20D1EE}
+.f2c-fig ul{margin:0;padding:8px 0;list-style:none;font:13px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace}
+.f2c-fig li{display:flex;justify-content:space-between;gap:12px;padding:8px 18px;cursor:default;transition:background .12s}
+.f2c-fig li b{font-weight:500;color:#BDBDBD;white-space:nowrap}
+.f2c-code{background:#0B0B0C;color:#E8E8E8}
+.f2c-code .f2c-cap{border-bottom:1px solid #222;color:#20D1EE}
+.f2c-code pre{margin:0;padding:18px;overflow-x:auto;font:13px/1.75 ui-monospace,SFMono-Regular,Menlo,monospace}
+.f2c-code .c-t{color:#7FB4FF}.f2c-code .c-a{color:#C9A2FF}
+.f2c-code [data-k]{border-radius:4px;transition:background .12s,color .12s}
+.f2c-live{background:#FFFFFF;border:1.5px solid #DEDEDE}
+.f2c-live .f2c-cap{border-bottom:1px solid #EAEAEA;color:#0B7D93}
+.f2c-stage{flex:1;display:flex;align-items:center;justify-content:center;padding:24px 16px;background:#F7F7F7}
+.f2c-modal{width:100%;max-width:360px;border:1px solid #E6E6E6;border-radius:6px;background:#FFFFFF;font-family:Inter,'Instrument Sans',sans-serif;color:#000;box-shadow:0 12px 32px rgba(0,0,0,.08)}
+.f2c-title{padding:24px 32px 0;font-weight:700;font-size:22px;letter-spacing:-.02em}
+.f2c-modal p{margin:6px 0 0;padding:0 32px;font-size:14px;line-height:1.45;color:#4D4D4D}
+.f2c-foot{display:flex;justify-content:flex-end;gap:16px;padding:16px 32px;margin-top:16px;border-top:1px solid #E6E6E6;border-radius:0 0 6px 6px;transition:box-shadow .12s}
+.f2c-foot button{white-space:nowrap;height:56px;padding:0 24px;border-radius:6px;font:600 16px/1 Inter,'Instrument Sans',sans-serif;letter-spacing:-.02em;cursor:pointer;transition:box-shadow .12s}
+.f2c-b2{background:#FFFFFF;border:1px solid #E6E6E6;color:#000}
+.f2c-b1{background:#2EEBC9;border:1px solid #2EEBC9;color:#000}
+.f2c-fig li.on{background:#2A2A2A}
+.f2c-fig li.on span{color:#20D1EE}
+.f2c-code [data-k].on{background:#20D1EE;color:#050505}
+.f2c-live .on{box-shadow:0 0 0 3px #20D1EE}
+@media (max-width:1000px){.f2c-grid{grid-template-columns:1fr 1fr}.f2c-code{grid-column:1/-1;order:3}}
+@media (max-width:640px){.f2c-grid{grid-template-columns:1fr}.f2c-foot{padding:16px 20px;gap:10px}.f2c-foot button{padding:0 16px;font-size:15px}.f2c-title,.f2c-modal p{padding-left:20px;padding-right:20px}}
 </style>
 
 </head>
@@ -191,6 +221,25 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 <div style="flex:1 1 460px;min-width:0"><div style="font-family:'Geologica',sans-serif;font-weight:700;font-size:24px;line-height:1.2">Built on Tailwind</div><p style="margin:8px 0 0;font-size:17px;line-height:1.55;color:#D6D6D6">Every padding, gap and variable in APX is part of the base Tailwind system, so exports from Figma pick up the system one to one. What designers specify is exactly what engineering builds with.</p></div>
 </div>
 <div class="std-rows"><div><h3>Foundations</h3><p>Guidelines, color, iconography, layout, typography and elevation: the rules every other piece builds on.</p></div><div><h3>Core components</h3><p>Loading and empty states, badges, avatars, logos, promos, cards, flash-sale and network elements, images and video.</p></div><div><h3>Actions and forms</h3><p>Buttons and actions, text inputs, radio buttons and the other controls behind every setup flow.</p></div><div><h3>Navigation and tables</h3><p>Navigation patterns and data tables for dense campaign, deal and reporting views.</p></div><div><h3>Organisms and page templates</h3><p>Larger assembled sections and full page templates, so new features start from a working layout, not a blank frame.</p></div><div><h3>Product context</h3><p>Personas, a buyer user journey, image requirements and media artwork guidance, so the system carries the why, not just the parts.</p></div></div>
+</div>
+
+<!-- FIGMA TO CODE -->
+<div style="max-width:1200px;margin:0 auto;padding:0 40px 96px;box-sizing:border-box">
+<div style="font-size:14px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#0B7D93">From Figma to code</div>
+<h2 style="margin:16px 0 0;max-width:900px;font-family:'Geologica',sans-serif;font-weight:700;font-size:40px;line-height:1.12;letter-spacing:-0.02em">Same names on both sides<span style="color:#20D1EE">.</span></h2>
+<p style="margin:20px 0 0;max-width:820px;font-size:19px;line-height:1.55;color:#3A3A3A">The footer of an APX modal, as its variables read in Figma and as the Tailwind classes engineering writes. Nothing gets translated. Hover a token to find it in the code.</p>
+<div class="f2c-grid">
+<div class="f2c-pane f2c-fig"><div class="f2c-cap"><span>In Figma</span><span>APX variables</span></div><ul><li data-k="p8"><span>Padding/p-8</span><b>32</b></li><li data-k="p4"><span>Padding/p-4</span><b>16</b></li><li data-k="gap"><span>Gap/gap-4</span><b>16</b></li><li data-k="px"><span>Padding/p-6</span><b>24</b></li><li data-k="h"><span>Height · CTA</span><b>56</b></li><li data-k="r"><span>Radius/rounded-md</span><b>6</b></li><li data-k="txt"><span>Size/text-base</span><b>16</b></li><li data-k="fw"><span>btn-lg</span><b>Inter Semi Bold</b></li><li data-k="bg"><span>Green/500</span><b>#2EEBC9</b></li><li data-k="bd"><span>Border</span><b>#E6E6E6</b></li></ul></div>
+<div class="f2c-pane f2c-code"><div class="f2c-cap"><span>In code</span><span>Tailwind</span></div><pre><code><span class="c-t">&lt;footer</span> <span class="c-a">class</span>="flex justify-end <span data-k="gap">gap-4</span> <span data-k="p8">px-8</span> <span data-k="p4">py-4</span>"<span class="c-t">&gt;</span>
+  <span class="c-t">&lt;button</span> <span class="c-a">class</span>="<span data-k="h">h-14</span> <span data-k="px">px-6</span> <span data-k="r">rounded-md</span>
+    border <span data-k="bd">border-border</span> <span data-k="txt">text-base</span> <span data-k="fw">font-semibold</span>"<span class="c-t">&gt;</span>Cancel<span class="c-t">&lt;/button&gt;</span>
+  <span class="c-t">&lt;button</span> <span class="c-a">class</span>="<span data-k="h">h-14</span> <span data-k="px">px-6</span> <span data-k="r">rounded-md</span>
+    <span data-k="bg">bg-green-500</span> <span data-k="txt">text-base</span> <span data-k="fw">font-semibold</span>"<span class="c-t">&gt;</span>Submit<span class="c-t">&lt;/button&gt;</span>
+<span class="c-t">&lt;/footer&gt;</span></code></pre></div>
+<div class="f2c-pane f2c-live"><div class="f2c-cap"><span>Live</span><span>Rendered by this page</span></div>
+<div class="f2c-stage"><div class="f2c-modal"><div class="f2c-title">Edit Request</div><p>Quick edit of the deal before it goes back to the publisher.</p>
+<div class="f2c-foot" data-k="gap p8 p4"><button type="button" class="f2c-b2" data-k="h px r bd txt fw">Cancel</button><button type="button" class="f2c-b1" data-k="h px r bg txt fw">Submit</button></div></div></div></div>
+</div>
 </div>
 
 <!-- THEMES (moved from MNTN Select) -->
@@ -574,7 +623,7 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 <a href="mailto:hello@mattcassella.com" style="padding:16px 28px;background:#20D1EE;color:#050505;border-radius:999px;font-weight:600;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere;text-align:center">hello@mattcassella.com</a>
 </div>
 <div style="margin-top:40px;display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between;font-size:15px">
-<div style="color:#5C5C5C">© Matthew Cassella · Northport, NY · <a data-footer-resume href="assets/Matthew-Cassella-Head-of-Product-Design.pdf" target="_blank" rel="noopener" style="color:#0B0B0C;font-weight:600;text-decoration:underline">View Resume</a></div>
+<div style="color:#5C5C5C">© Matthew Cassella · Northport, NY · <a data-footer-resume href="assets/Matthew-Cassella-Head-of-Product-Design.pdf" target="_blank" rel="noopener" style="color:#0B0B0C;font-weight:600;text-decoration:underline">View Resume</a> · Designed &amp; built by me (<a href="case-this-site.html" style="color:#0B0B0C;font-weight:600;text-decoration:underline">see how this site was built</a>)</div>
 <a href="https://www.linkedin.com/in/mattcassella" style="padding:10px 0;font-weight:500">LinkedIn</a>
 </div>
 </div>
@@ -592,6 +641,13 @@ tabs.forEach(function(x){var on=x===b;x.setAttribute('aria-pressed',on?'true':'f
 tabs.forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-theme');
 tabs.forEach(function(x){var on=x===b;x.setAttribute('aria-pressed',on?'true':'false');x.style.background=on?'#0B0B0C':'#FFFFFF';x.style.color=on?'#FFFFFF':'#0B0B0C';});
 panels.forEach(function(p){p.style.display=(p.getAttribute('data-panel')===k)?'block':'none';});});});})();
+</script>
+<script>
+(function(){var root=document.querySelector('.f2c-grid');if(!root)return;
+function set(k,on){[].forEach.call(root.querySelectorAll('[data-k]'),function(el){if((' '+el.getAttribute('data-k')+' ').indexOf(' '+k+' ')>-1)el.classList.toggle('on',on)})}
+[].forEach.call(root.querySelectorAll('.f2c-fig li'),function(li){var k=li.getAttribute('data-k');li.tabIndex=0;
+li.addEventListener('mouseenter',function(){set(k,true)});li.addEventListener('mouseleave',function(){set(k,false)});
+li.addEventListener('focus',function(){set(k,true)});li.addEventListener('blur',function(){set(k,false)})})})();
 </script>
 </body>
 </html>

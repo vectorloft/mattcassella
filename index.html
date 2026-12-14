@@ -151,6 +151,22 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 .tm-dots span{width:8px;height:8px;border-radius:999px;background:#CFCFCF;transition:width .2s,background .2s}
 .tm-dots span.on{width:24px;background:#0B7D93}
 @media (max-width:760px){.tm-card{flex-basis:88%;padding:28px}.tm-card blockquote{font-size:19px}}
+.db-strip{margin-top:56px;padding:32px;border-radius:20px;background:#0B0B0C;color:#FFFFFF}
+.db-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 32px}
+.db-k{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#20D1EE}
+.db-h{margin:10px 0 0;font-family:'Geologica',sans-serif;font-weight:700;font-size:30px;line-height:1.15;letter-spacing:-.01em}
+.db-p{margin:8px 0 0;font-size:16px;color:#BDBDBD}
+.db-all{font-weight:600;font-size:16px;color:#FFFFFF;text-decoration:underline;text-underline-offset:4px;white-space:nowrap}
+.db-all:hover{color:#20D1EE}
+.db-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.db-grid a{display:flex;flex-direction:column;border:1px solid #2A2A2A;border-radius:16px;background:#161616;overflow:hidden;color:#FFFFFF;transition:border-color .15s,transform .15s}
+.db-grid a:hover{border-color:#20D1EE;transform:translateY(-2px)}
+.db-grid a:focus-visible,.db-all:focus-visible{outline:3px solid #20D1EE;outline-offset:3px}
+.db-grid img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;background:#1F1F1F}
+.db-t{display:flex;flex-direction:column;padding:14px 16px 16px;min-width:0}
+.db-s{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#20D1EE}
+.db-t b{margin-top:4px;font-family:'Geologica',sans-serif;font-size:20px}
+@media (max-width:760px){.db-strip{padding:24px 20px}.db-h{font-size:24px}.db-grid{grid-template-columns:1fr}.db-grid a{flex-direction:row;align-items:center}.db-grid img{width:96px;flex:0 0 96px;aspect-ratio:1/1}}
 </style>
 
 <style>@media (max-width:900px){.intro-wrap{padding-left:24px !important;padding-right:24px !important}}</style>
@@ -270,7 +286,7 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 <h1 style="position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0">Matthew Cassella, Head of Product Design</h1>
 <div class="hero-line" style="width:56px;height:2px;background:#20D1EE;margin-bottom:22px"></div>
 <div class="hero-name" aria-hidden="true"><span class="hl" style="animation-delay:0.55s">M</span><span class="hl" style="animation-delay:0.64s">A</span><span class="hl" style="animation-delay:0.73s">T</span><span class="hl" style="animation-delay:0.82s">T</span><span class="hl" style="animation-delay:0.91s">H</span><span class="hl" style="animation-delay:1.00s">E</span><span class="hl" style="animation-delay:1.09s">W</span></div>
-<div class="hero-sub" style="margin-top:18px;margin-left:-0.074em;font-size:clamp(11px,1vw,14px);font-weight:500;letter-spacing:0.4em;text-transform:uppercase;color:#20D1EE">Design Leader · Systems Builder · Maker</div>
+<div class="hero-sub" style="margin-top:18px;margin-left:-0.074em;font-size:clamp(11px,1vw,14px);font-weight:500;letter-spacing:0.4em;text-transform:uppercase;color:#20D1EE">Design Leader · Systems Builder · Engineer</div>
 </div>
 
 </section>
@@ -278,7 +294,7 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 <!-- INTRO BAND -->
 <div style="background:#050505;color:#FFFFFF">
 <div class="intro-wrap" style="max-width:1200px;margin:0 auto;padding:48px 40px 56px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:28px 56px;align-items:center;justify-content:space-between">
-<div class="rv" style="flex:1 1 560px;min-width:0;max-width:720px"><h2 style="margin:0;font-family:'Geologica',sans-serif;font-weight:700;font-size:clamp(28px,2.7vw,36px);line-height:1.12;letter-spacing:-0.02em;color:#FFFFFF">I build products, systems,<br class="ib-br"> and the teams behind them<span style="color:#20D1EE">.</span></h2><p style="margin:14px 0 0;max-width:700px;font-size:19px;line-height:1.55;color:#A6A6A6">From ideas to shipped products. I combine hands-on design, strategic thinking and technical expertise to solve complex problems and drive meaningful business outcomes.</p></div>
+<div class="rv" style="flex:1 1 560px;min-width:0;max-width:720px"><h2 style="margin:0;font-family:'Geologica',sans-serif;font-weight:700;font-size:clamp(28px,2.7vw,36px);line-height:1.12;letter-spacing:-0.02em;color:#FFFFFF">I build products, systems,<br class="ib-br"> and the teams behind them<span style="color:#20D1EE">.</span></h2><p style="margin:14px 0 0;max-width:700px;font-size:19px;line-height:1.55;color:#A6A6A6">From ideas to shipped products. I combine hands-on design, front-end engineering, strategic thinking and technical expertise to solve complex problems and drive meaningful business outcomes.</p></div>
 <div class="rv" style="display:flex;flex-wrap:wrap;gap:14px">
 <a href="#work" style="padding:16px 28px;background:#20D1EE;color:#050505;border-radius:999px;font-weight:600">Explore my work</a>
 </div>
@@ -359,6 +375,14 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 </div>
 </a>
 
+</div>
+<div class="db-strip rv">
+<div class="db-head"><div><div class="db-k">&lt;/&gt; Designed + built</div><h3 class="db-h">I still ship the front end<span style="color:#20D1EE">.</span></h3><p class="db-p">Working prototypes and sites where I wrote the code, not just the spec.</p></div><a class="db-all" href="design-engineer.html">See my design engineering →</a></div>
+<div class="db-grid">
+<a href="case-flightdeck.html"><img loading="lazy" decoding="async" src="assets/flightdeck-card.jpg" alt=""><span class="db-t"><span class="db-s">Working mock · HTML, CSS, JS</span><b>FlightDeck</b></span></a>
+<a href="case-budget-goal.html"><img loading="lazy" decoding="async" src="assets/poc-budget-goal.jpg" alt=""><span class="db-t"><span class="db-s">Working prototype · Light and dark</span><b>Budget &amp; Goal</b></span></a>
+<a href="case-this-site.html"><img loading="lazy" decoding="async" src="assets/og-card.jpg" alt=""><span class="db-t"><span class="db-s">Hand-built · No framework</span><b>This site</b></span></a>
+</div>
 </div>
 <a href="work.html" style="display:inline-block;margin-top:40px;padding:16px 28px;border:1.5px solid #0B0B0C;border-radius:999px;font-weight:600;font-size:16px">See more work →</a>
 </div>
@@ -459,7 +483,7 @@ window.addEventListener('resize',function(){dots();upd();});dots();upd();})();
 
 <!-- CONTACT -->
 <div id="contact" style="max-width:1200px;margin:0 auto;padding:56px 40px 64px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between;font-size:15px">
-<div style="color:#5C5C5C">© Matthew Cassella · Northport, NY · <a data-footer-resume href="assets/Matthew-Cassella-Head-of-Product-Design.pdf" target="_blank" rel="noopener" style="color:#0B0B0C;font-weight:600;text-decoration:underline">View Resume</a></div>
+<div style="color:#5C5C5C">© Matthew Cassella · Northport, NY · <a data-footer-resume href="assets/Matthew-Cassella-Head-of-Product-Design.pdf" target="_blank" rel="noopener" style="color:#0B0B0C;font-weight:600;text-decoration:underline">View Resume</a> · Designed &amp; built by me (<a href="case-this-site.html" style="color:#0B0B0C;font-weight:600;text-decoration:underline">see how this site was built</a>)</div>
 <div style="display:flex;flex-wrap:wrap;gap:24px;font-weight:500">
 <a href="mailto:hello@mattcassella.com" style="padding:10px 0">hello@mattcassella.com</a>
 <a href="https://www.linkedin.com/in/mattcassella" style="padding:10px 0">LinkedIn</a>

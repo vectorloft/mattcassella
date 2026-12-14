@@ -189,6 +189,26 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 .lp-card .lp-stat{color:#20D1EE}
 .lp-card .lp-body p{color:#BDBDBD}
 .lp-card .lp-cta{color:#FFFFFF}
+.tk-demo{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:24px;margin-top:36px;padding:28px;border:1.5px solid #DEDEDE;border-radius:20px;background:#FFFFFF}
+.tk-controls{display:flex;flex-direction:column;gap:22px}
+.tk-lbl{width:100%;margin-bottom:8px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#0B7D93}
+.tk-group{display:flex;flex-wrap:wrap;gap:8px}
+.tk-group button{min-height:44px;padding:8px 16px;border:1.5px solid #DEDEDE;border-radius:999px;background:#FFFFFF;color:#0B0B0C;font:600 14px ui-monospace,SFMono-Regular,Menlo,monospace;cursor:pointer;transition:background .15s,border-color .15s}
+.tk-group button:hover{border-color:#0B0B0C}
+.tk-group button[aria-pressed="true"]{background:#0B0B0C;border-color:#0B0B0C;color:#20D1EE}
+.tk-group button:focus-visible{outline:3px solid #20D1EE;outline-offset:2px}
+.tk-out{display:flex;flex-direction:column;gap:16px;min-width:0}
+.tk-stage{display:flex;align-items:center;justify-content:center;min-height:240px;padding:28px;border-radius:16px;background:#F7F7F7;transition:background .25s}
+.tk-stage[data-thm="dark"]{background:#1A1A1A}
+.tk-card{width:100%;max-width:320px;padding:var(--pad,16px);border:1px solid #E6E6E6;border-radius:var(--rc,6px);background:#FFFFFF;color:#000;font-family:Inter,'Instrument Sans',sans-serif;transition:padding .25s,border-radius .25s,background .25s,color .25s,border-color .25s}
+.tk-stage[data-thm="dark"] .tk-card{background:#000000;border-color:#333333;color:#FFFFFF}
+.tk-k{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#1AC9AA}
+.tk-h{margin-top:6px;font-weight:700;font-size:20px;letter-spacing:-.02em}
+.tk-m{display:flex;gap:16px;margin-top:6px;font-size:14px;color:#808080}
+.tk-btn{width:100%;margin-top:var(--pad,16px);padding:calc(var(--pad,16px) * .75) var(--pad,16px);border:0;border-radius:var(--rb,6px);background:#2EEBC9;color:#000;font:600 16px/1 Inter,'Instrument Sans',sans-serif;letter-spacing:-.02em;transition:padding .25s,border-radius .25s,margin .25s}
+.tk-code{margin:0;padding:16px 18px;border-radius:14px;background:#0B0B0C;color:#E8E8E8;overflow-x:auto;font:13px/1.7 ui-monospace,SFMono-Regular,Menlo,monospace}
+.tk-code b{font-weight:400;color:#20D1EE}
+@media (max-width:800px){.tk-demo{grid-template-columns:1fr;padding:20px}.tk-stage{min-height:200px;padding:20px}}
 </style>
 
 </head>
@@ -246,11 +266,28 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 <h2 class="lp-h2 rv">How I build<span style="color:#20D1EE">.</span></h2>
 <div class="lp-rows"><div class="rv"><h3>HTML &amp; CSS, expert level</h3><p>Semantic, accessible markup and responsive layouts: flexbox, grid, sticky positioning, transitions and animation.</p></div><div class="rv"><h3>Front-end systems</h3><p>At Newsday I coded the front end behind the company’s sites and a custom WordPress theme for its special projects. Its CMS rendered everything in React with the design system I created.</p></div><div class="rv"><h3>The layout bug fixer</h3><p>I was the go-to person for tough layout bugs. Most fixes were HTML and CSS, with some JavaScript.</p></div><div class="rv"><h3>Performance and SEO</h3><p>Inlined CSS and deferred assets made Newsday’s pages load 78% faster, and a cleaner heading structure helped lift organic traffic about 23%.</p></div><div class="rv"><h3>No gap between design and code</h3><p>I managed code and worked in pull requests at Newsday, and I review features as working HTML prototypes, so approved designs ship as designed.</p></div><div class="rv"><h3>AI in my build workflow</h3><p>Claude Code and Cursor are part of my daily workflow for prototypes and front-end work. <a href="ai.html">See how I use AI</a>.</p></div></div>
 </div>
+<div class="mp-wrap lp-sec" style="padding-top:0">
+<div class="lp-eyebrow rv">Try it</div>
+<h2 class="lp-h2 rv">Tokens in, classes out<span style="color:#20D1EE">.</span></h2>
+<p class="lp-p rv">This is how I build systems like <a href="case-apx.html" style="text-decoration:underline;text-underline-offset:3px">APX</a>: a design decision is a named token, and the token is the class. Change one and the component and its code change together.</p>
+<div class="tk-demo rv">
+<div class="tk-controls">
+<div class="tk-group" role="group" aria-label="Padding"><div class="tk-lbl">Padding</div><button type="button" data-g="pad" data-v="p-2" data-px="8">p-2</button><button type="button" data-g="pad" data-v="p-4" data-px="16" aria-pressed="true">p-4</button><button type="button" data-g="pad" data-v="p-6" data-px="24">p-6</button></div>
+<div class="tk-group" role="group" aria-label="Radius"><div class="tk-lbl">Radius</div><button type="button" data-g="rad" data-v="rounded-none" data-px="0">none</button><button type="button" data-g="rad" data-v="rounded-md" data-px="6" aria-pressed="true">md</button><button type="button" data-g="rad" data-v="rounded-full" data-px="9999">full</button></div>
+<div class="tk-group" role="group" aria-label="Theme"><div class="tk-lbl">Theme</div><button type="button" data-g="thm" data-v="light" aria-pressed="true">Light</button><button type="button" data-g="thm" data-v="dark">Dark</button></div>
+</div>
+<div class="tk-out">
+<div class="tk-stage" data-thm="light"><div class="tk-card"><div class="tk-k">Recommended deal</div><div class="tk-h">Live Sports Network</div><div class="tk-m"><span>12 programs</span><span>$24 CPM</span></div><button type="button" class="tk-btn" tabindex="-1">Add to plan</button></div></div>
+<pre class="tk-code" aria-live="polite"><code></code></pre>
+</div>
+</div>
+</div>
+
 <div style="background:#0B0B0C;color:#FFFFFF"><div class="mp-wrap lp-sec">
 <div class="lp-eyebrow" style="color:#20D1EE">The work</div>
 <h2 class="lp-h2 rv" style="color:#FFFFFF">Front end I designed and built<span style="color:#20D1EE">.</span></h2>
 <p class="lp-p" style="color:#B3B3B3">Sites, interactives and working mocks where I wrote the code, not just the spec.</p>
-<div class="lp-grid"><a class="lp-card rv-scale" href="case-newsday-redesign.html"><div class="lp-img"><img loading="lazy" decoding="async" src="assets/newsday-site-mock-square.jpg" alt="" style="object-position:center"></div><div class="lp-body"><div class="lp-tag">Front-end rebuild · Newsday</div><h3>Newsday Redesign</h3><div class="lp-stat">78% faster page loads</div><p>I led the design and the front-end engineering of a full rebuild, from semantic HTML to performance.</p><span class="lp-cta">See the work →</span></div></a><a class="lp-card rv-scale" href="interactives.html#li-divided"><div class="lp-img"><img loading="lazy" decoding="async" src="assets/work-li-divided-feature.jpg" alt="" style="object-position:center"></div><div class="lp-body"><div class="lp-tag">Interactive build · Newsday</div><h3>Long Island Divided</h3><div class="lp-stat">George Polk Award</div><p>I led design and front-end development on a three-year investigation built on real estate data.</p><span class="lp-cta">See the work →</span></div></a><a class="lp-card rv-scale" href="interactives.html#minimonies"><div class="lp-img"><img loading="lazy" decoding="async" src="assets/minimony-feature.jpg" alt="" style="object-position:center"></div><div class="lp-body"><div class="lp-tag">Scroll storytelling · Newsday</div><h3>Minimonies</h3><div class="lp-stat">Custom CSS and JavaScript</div><p>A wedding cake whose layers reveal the story as you scroll, built with CSS transitions and Intersection Observer.</p><span class="lp-cta">See the work →</span></div></a><a class="lp-card rv-scale" href="case-flightdeck.html"><div class="lp-img"><img loading="lazy" decoding="async" src="assets/flightdeck-desk.jpg" alt="" style="object-position:center"></div><div class="lp-body"><div class="lp-tag">Working mock · MNTN Select</div><h3>FlightDeck</h3><div class="lp-stat">Built in working code</div><p>A feature mocked up in HTML, CSS and JavaScript, so you can click through it in the browser.</p><span class="lp-cta">See the work →</span></div></a><a class="lp-card rv-scale" href="case-apx.html"><div class="lp-img"><img loading="lazy" decoding="async" src="assets/apx-laptop-v2.jpg" alt="" style="object-position:center 25%"></div><div class="lp-body"><div class="lp-tag">Design system · MNTN</div><h3>APX Design System</h3><div class="lp-stat">Documented in Storybook</div><p>Three themes on one set of components, designed to WCAG 2.1 AA, shared by design and engineering.</p><span class="lp-cta">See the work →</span></div></a><a class="lp-card rv-scale" href="beyond.html#innovative-home-designs"><div class="lp-img"><img loading="lazy" decoding="async" src="assets/ihdli-feature-lrg.jpg" alt="" style="object-position:center"></div><div class="lp-body"><div class="lp-tag">Hand-coded site</div><h3>Innovative Home Designs</h3><div class="lp-stat">Pure HTML and CSS</div><p>Designed and built with no backend: inlined, minified CSS and a pure-CSS photo gallery.</p><span class="lp-cta">See the work →</span></div></a></div>
+<div class="lp-grid"><a class="lp-card rv-scale" href="case-newsday-redesign.html"><div class="lp-img"><img loading="lazy" decoding="async" src="assets/newsday-site-mock-square.jpg" alt="" style="object-position:center"></div><div class="lp-body"><div class="lp-tag">Front-end rebuild · Newsday</div><h3>Newsday Redesign</h3><div class="lp-stat">78% faster page loads</div><p>I led the design and the front-end engineering of a full rebuild, from semantic HTML to performance.</p><span class="lp-cta">See the work →</span></div></a><a class="lp-card rv-scale" href="interactives.html#li-divided"><div class="lp-img"><img loading="lazy" decoding="async" src="assets/work-li-divided-feature.jpg" alt="" style="object-position:center"></div><div class="lp-body"><div class="lp-tag">Interactive build · Newsday</div><h3>Long Island Divided</h3><div class="lp-stat">George Polk Award</div><p>I led design and front-end development on a three-year investigation built on real estate data.</p><span class="lp-cta">See the work →</span></div></a><a class="lp-card rv-scale" href="interactives.html#minimonies"><div class="lp-img"><img loading="lazy" decoding="async" src="assets/minimony-feature.jpg" alt="" style="object-position:center"></div><div class="lp-body"><div class="lp-tag">Scroll storytelling · Newsday</div><h3>Minimonies</h3><div class="lp-stat">Custom CSS and JavaScript</div><p>A wedding cake whose layers reveal the story as you scroll, built with CSS transitions and Intersection Observer.</p><span class="lp-cta">See the work →</span></div></a><a class="lp-card rv-scale" href="case-flightdeck.html"><div class="lp-img"><img loading="lazy" decoding="async" src="assets/flightdeck-desk.jpg" alt="" style="object-position:center"></div><div class="lp-body"><div class="lp-tag">Working mock · MNTN Select</div><h3>FlightDeck</h3><div class="lp-stat">Built in working code</div><p>A feature mocked up in HTML, CSS and JavaScript, so you can click through it in the browser.</p><span class="lp-cta">See the work →</span></div></a><a class="lp-card rv-scale" href="case-apx.html"><div class="lp-img"><img loading="lazy" decoding="async" src="assets/apx-laptop-v2.jpg" alt="" style="object-position:center 25%"></div><div class="lp-body"><div class="lp-tag">Design system · MNTN</div><h3>APX Design System</h3><div class="lp-stat">Documented in Storybook</div><p>Three themes on one set of components, designed to WCAG 2.1 AA, shared by design and engineering.</p><span class="lp-cta">See the work →</span></div></a><a class="lp-card rv-scale" href="beyond.html#innovative-home-designs"><div class="lp-img"><img loading="lazy" decoding="async" src="assets/ihdli-feature-lrg.jpg" alt="" style="object-position:center"></div><div class="lp-body"><div class="lp-tag">Hand-coded site</div><h3>Innovative Home Designs</h3><div class="lp-stat">Pure HTML and CSS</div><p>Designed and built with no backend: inlined, minified CSS and a pure-CSS photo gallery.</p><span class="lp-cta">See the work →</span></div></a><a class="lp-card rv-scale" href="case-this-site.html"><div class="lp-img"><img loading="lazy" decoding="async" src="assets/og-card.jpg" alt="" style="object-position:center"></div><div class="lp-body"><div class="lp-tag">Hand-built site</div><h3>This site</h3><div class="lp-stat">No framework, no build step</div><p>27 pages of plain HTML and CSS on a small shared system, built with Claude Code and Git.</p><span class="lp-cta">See how it’s built →</span></div></a></div>
 <div style="margin-top:36px"><a href="work.html" class="lp-link" style="color:#FFFFFF">See all work →</a></div>
 </div></div>
 <div class="mp-wrap" style="padding-top:88px;padding-bottom:96px">
@@ -261,7 +298,7 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 </div>
 
 <div style="max-width:1200px;margin:0 auto;padding:0 40px 64px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center;justify-content:space-between;font-size:15px">
-<div style="color:#5C5C5C">© Matthew Cassella · Northport, NY · <a data-footer-resume href="assets/Matthew-Cassella-Head-of-Product-Design.pdf" target="_blank" rel="noopener" style="color:#0B0B0C;font-weight:600;text-decoration:underline">View Resume</a></div>
+<div style="color:#5C5C5C">© Matthew Cassella · Northport, NY · <a data-footer-resume href="assets/Matthew-Cassella-Head-of-Product-Design.pdf" target="_blank" rel="noopener" style="color:#0B0B0C;font-weight:600;text-decoration:underline">View Resume</a> · Designed &amp; built by me (<a href="case-this-site.html" style="color:#0B0B0C;font-weight:600;text-decoration:underline">see how this site was built</a>)</div>
 <div style="display:flex;gap:24px;font-weight:500"><a href="work.html" style="padding:10px 0">Back to all work</a><a href="contact.html" style="padding:10px 0">Contact</a></div>
 </div>
 
@@ -337,6 +374,21 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
   }, { passive: true });
   frame();
 })();
+</script>
+<script>
+(function(){var d=document.querySelector('.tk-demo');if(!d)return;
+var st=d.querySelector('.tk-stage'),card=d.querySelector('.tk-card'),code=d.querySelector('.tk-code code');
+var s={pad:['p-4',16],rad:['rounded-md',6],thm:['light']};
+function render(){card.style.setProperty('--pad',s.pad[1]+'px');
+var r=s.rad[1];card.style.setProperty('--rc',(r>24?24:r)+'px');card.style.setProperty('--rb',r+'px');st.setAttribute('data-thm',s.thm[0]);
+var bg=s.thm[0]==='dark'?'bg-black text-white':'bg-white text-black';
+var rc=s.rad[0]==='rounded-full'?'rounded-3xl':s.rad[0];
+code.innerHTML='&lt;div class="<b>'+s.pad[0]+'</b> <b>'+rc+'</b> border <b>'+bg+'</b>"&gt;\n  &hellip;\n  &lt;button class="w-full <b>'+s.rad[0]+'</b> bg-green-500 font-semibold"&gt;Add to plan&lt;/button&gt;\n&lt;/div&gt;'}
+[].forEach.call(d.querySelectorAll('.tk-group button'),function(b){b.addEventListener('click',function(){var g=b.getAttribute('data-g');
+[].forEach.call(d.querySelectorAll('[data-g="'+g+'"]'),function(o){o.setAttribute('aria-pressed',o===b?'true':'false')});
+s[g]=[b.getAttribute('data-v'),+b.getAttribute('data-px')];render()})});
+[].forEach.call(d.querySelectorAll('.tk-group button:not([aria-pressed])'),function(b){b.setAttribute('aria-pressed','false')});
+render()})();
 </script>
 </body>
 </html>
