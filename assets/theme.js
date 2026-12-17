@@ -61,7 +61,7 @@ function swapPhoto(r){[].forEach.call(document.querySelectorAll('img[src$="portr
  if(img.getAttribute('src')===want)return;
  if(want===base){img.src=base;return}
  var c=cache[want];if(c&&c.complete&&c.naturalWidth){img.src=want;return}
- var test=new Image();test.onload=function(){img.src=want};test.src=want})}
+ var test=new Image();test.onload=function(){if(root.getAttribute('data-role')===r&&!img.closest('[data-egg]'))img.src=want};test.src=want})}
 function reduced(){return window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches}
 function transition(run){
  if(reduced()){run();return}
