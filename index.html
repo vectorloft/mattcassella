@@ -601,10 +601,11 @@ window.addEventListener('resize',function(){dots();upd();});dots();upd();})();
       { src: 'assets/portrait-anime-3.webp', alt: 'Illustrated portrait of Matthew smiling and looking up, in a dark button-up shirt', name: 'High Seas' },
       { src: 'assets/portrait-anime-4.webp', alt: 'Illustrated portrait of Matthew flexing his bicep and grinning, in a dark button-up shirt', name: 'Power Pose' }
     ];
-    var step = 0, timer;
+    var step = 0, timer, interacted = false;
     function preload() { looks.slice(1).forEach(function (l) { new Image().src = l.src; }); }
     if ('requestIdleCallback' in window) requestIdleCallback(preload); else setTimeout(preload, 1500);
     function go() {
+      interacted = true;
       step = (step + 1) % looks.length;
       var l = looks[step];
       photo.classList.remove('egg-pop');
@@ -619,6 +620,35 @@ window.addEventListener('resize',function(){dots();upd();});dots();upd();})();
     }
     window.__eggReset = function () { step = 0; hero.removeAttribute('data-egg'); };
     window.__eggTo = function (n) { if (step !== n) { step = (n - 1 + looks.length) % looks.length; go(); } };
+    /* Keep the first impression professional; surprise returning visitors. */
+    var visitKey = 'mc_portrait_visited', lastKey = 'mc_portrait_last_random';
+    var randomStep = 0;
+    try {
+      if (localStorage.getItem(visitKey) && !/[?&]for=(head|principal|engineer)(?:&|$)/.test(location.search)) {
+        var last = Number(localStorage.getItem(lastKey));
+        var choices = [1,2,3,4].filter(function(n){return n !== last;});
+        randomStep = choices[Math.floor(Math.random()*choices.length)];
+      }
+      localStorage.setItem(visitKey,'1');
+    } catch(e) {}
+    document.addEventListener('click',function(e){
+      if(e.target.closest && e.target.closest('.hf [data-role]')) interacted = true;
+    },true);
+    document.addEventListener('mc:role',function(){interacted = true;});
+    function returnPose(){
+      if(!randomStep || interacted) return;
+      var next = looks[randomStep], img = new Image();
+      img.onload = function(){
+        if(interacted || step !== 0) return;
+        step = randomStep;
+        photo.src = next.src; photo.alt = next.alt;
+        hero.setAttribute('data-egg',step);
+        try{localStorage.setItem(lastKey,String(step));}catch(e){}
+      };
+      img.src = next.src;
+    }
+    if(document.readyState === 'complete') returnPose();
+    else window.addEventListener('load',returnPose,{once:true});
     photo.addEventListener('click', go);
     photo.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } });
   }
