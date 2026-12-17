@@ -230,12 +230,20 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 .hero .hf button[aria-pressed="false"]:hover{border-color:#20D1EE}
 @media (max-width:700px){.pf{padding:48px 24px 64px}.pf p:not(.pf-lead){font-size:18px}.hero .hf{margin-top:22px}}
 /* Role picker falls back to a native dropdown only when the pills cannot fit. */
-.hero .hf-select{display:none;width:100%;min-height:44px;padding:10px 40px 10px 16px;border:1.5px solid rgba(255,255,255,.35);border-radius:999px;background:#101820;color:#fff;font:600 16px 'Instrument Sans',system-ui,sans-serif;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='white' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}
-.hero .hf-select:focus-visible{outline:3px solid #20D1EE;outline-offset:3px}
+.hf .hf-select{display:none;width:100%;min-height:44px;padding:10px 40px 10px 16px;border:1.5px solid rgba(255,255,255,.35);border-radius:999px;background:#101820;color:#fff;font:600 16px 'Instrument Sans',system-ui,sans-serif;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='white' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}
+.hf .hf-select:focus-visible{outline:3px solid #20D1EE;outline-offset:3px}
 .hero .hf.is-overflow button{display:none}
 .hero .hf.is-overflow .hf-select{display:block}
 .hero .hf.is-measuring button{display:block;position:absolute;visibility:hidden;width:max-content;white-space:nowrap}
 .hero .hf{position:relative}
+.hf-mobile-slot{display:none}
+@media(max-width:900px){
+ .hf-mobile-slot{display:block;padding:16px 24px 0;box-sizing:border-box}
+ .hf-mobile-slot .hf{display:block;margin:0;width:100%}
+ .hf-mobile-slot .hf button{display:none}
+ .hf-mobile-slot .hf-select{display:block;width:100%;box-sizing:border-box}
+}
+
 
 .pf p:not(.pf-lead){font-family:'Instrument Sans',system-ui,sans-serif;font-size:16px;font-weight:400;line-height:1.75;letter-spacing:0;color:#BDBDBD;max-width:760px}
 .pf p:not(.pf-lead) a{white-space:normal;font-weight:500;font-size:1em;padding:0;color:#FFFFFF;text-decoration-thickness:1px;text-underline-offset:4px}
@@ -389,6 +397,7 @@ html[data-role="head"] .hero:not([data-egg]) .scene-head{opacity:1}
 
 <!-- PROOF -->
 <div class="pf-band">
+<div class="hf-mobile-slot"></div>
 <div class="pf rv" id="hf-stats"><div class="pf-in"><p class="pf-lead">I design digital products<br class="ib-br"> end to end and lead teams with impact.</p><p>Most recently made <a href="select/index.html" data-tip="select">$17M+ in its first year</a> by turning a conversation with my CEO into a <a href="select/index.html" data-tip="select">95% self serve</a> media marketplace. I&nbsp;re-crafted an onboarding UX that <a href="case-ai-assisted-onboarding.html" data-tip="onb">increased completion by 15%</a>. My AI workflows digest a <span style="white-space:nowrap">hand-crafted,</span> <a href="case-apx.html" data-tip="apx">522-component design system</a> to complete new features and enhancements <a href="case-flightplan.html" data-tip="fp">in one week</a>.</p></div></div>
 <div class="pf-tip" id="pf-tip" hidden aria-hidden="true"><img alt="" id="pf-tip-img"><div class="pf-tip-b"><div class="pf-tip-k" id="pf-tip-k"></div><div class="pf-tip-t" id="pf-tip-t"></div><div class="pf-tip-d" id="pf-tip-d"></div></div></div>
 </div>
@@ -842,8 +851,11 @@ var R={
 var h=document.getElementById('hf-h'),p=document.getElementById('hf-p'),st=document.getElementById('hf-stats'),wh=document.getElementById('hf-wh'),grid=document.getElementById('hf-grid'),more=document.getElementById('hf-more');
 if(!st||!grid)return;
 var picker=document.querySelector('.hero .hf'), dropdown=picker&&picker.querySelector('.hf-select');
+var desktopSlot=picker&&picker.parentNode,mobileSlot=document.querySelector('.hf-mobile-slot'),mobileQuery=matchMedia('(max-width:900px)');
+function placePicker(){if(!picker||!mobileSlot)return;var target=mobileQuery.matches?mobileSlot:desktopSlot;if(picker.parentNode!==target)target.appendChild(picker);fitPicker();}
 function fitPicker(){
  if(!picker||!dropdown)return;
+ if(mobileQuery.matches){picker.classList.add('is-overflow');return;}
  picker.classList.add('is-measuring');
  var buttons=[].slice.call(picker.querySelectorAll('button[data-role]'));
  var gap=parseFloat(getComputedStyle(picker).columnGap)||0;
@@ -853,10 +865,10 @@ function fitPicker(){
 }
 if(picker&&dropdown){
  if(window.ResizeObserver)new ResizeObserver(fitPicker).observe(picker);
- window.addEventListener('resize',fitPicker);
+ window.addEventListener('resize',placePicker);
  document.addEventListener('mc:role',fitPicker);
  if(document.fonts){document.fonts.ready.then(fitPicker);if(document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',fitPicker)}
- fitPicker();
+ placePicker();
 }
 var base={p:p?p.innerHTML:'',stats:st.innerHTML};
 var cards={};[].forEach.call(grid.querySelectorAll('[data-k]'),function(a){cards[a.getAttribute('data-k')]=a});
