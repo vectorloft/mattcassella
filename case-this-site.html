@@ -164,7 +164,7 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 .stat-tag{align-self:flex-start;display:inline-block;padding:3px 7px;border-radius:4px;background:#C9F5FC;color:#050505;font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;line-height:1.4}
 .stat-num{margin-top:10px;font-family:'Rubik',sans-serif;font-weight:700;font-size:clamp(40px,4.7vw,60px);line-height:1.05;letter-spacing:-0.02em;color:#0B0B0C;white-space:nowrap}
 .stat-desc{margin-top:12px;font-size:16px;line-height:1.6;color:#6B6B6B}
-</style>
+.dsf-feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 48px;margin:36px 0 0;max-width:1000px}.dsf-feature{display:grid;grid-template-columns:36px minmax(0,1fr);gap:18px;align-items:start}.dsf-feature svg{width:32px;height:32px;color:#0B7D93;margin-top:-3.5px}.dsf-feature dt{font-family:'Geologica',sans-serif;font-size:20px;font-weight:700;line-height:1.25}.dsf-feature dd{margin:8px 0 0;color:#3A3A3A;font-size:17px;line-height:1.6}@media(max-width:640px){.dsf-feature-grid{grid-template-columns:1fr;gap:28px}.dsf-feature{gap:14px}}</style>
 
 </head>
 <body style="margin:0">
@@ -236,12 +236,12 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 <section class="mp-wrap mp-proj">
 <div class="mp-eyebrow">The system</div>
 <h2 class="mp-h2">A few patterns, used everywhere<span style="color:#20D1EE">.</span></h2>
-<dl class="fd-rows">
-<div><dt>Stat cards</dt><dd>One style for every result on the site, with numbers that count up as they scroll into view.</dd></div>
-<div><dt>Teal-bar rows</dt><dd>The standard layout for beliefs, principles and workflows, in light and dark versions.</dd></div>
-<div><dt>Lightbox</dt><dd>A shared script that opens any screenshot bigger, with a scrolling stage for very tall pages.</dd></div>
-<div><dt>Skills graphic</dt><dd>An SVG chart drawn in JavaScript, reused on the role pages with a different skill set for each role.</dd></div>
-<div><dt>Modals and carousels</dt><dd>The skill breakdown modal, the recommendations carousel and the exit prompt, all keyboard friendly and returning focus when they close.</dd></div>
+<dl class="dsf-feature-grid">
+<div class="dsf-feature"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d='M3 20h18M6 16v-5m6 5V4m6 12V8'/></svg><div><dt>Stat cards</dt><dd>One style for every result on the site, with numbers that count up as they scroll into view.</dd></div></div>
+<div class="dsf-feature"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x='4' y='3' width='16' height='18' rx='2'/><path d='M8 8h8M8 12h8M8 16h5'/></svg><div><dt>Teal-bar rows</dt><dd>The standard layout for beliefs, principles and workflows, in light and dark versions.</dd></div></div>
+<div class="dsf-feature"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d='M3 8V3h5m8 0h5v5m0 8v5h-5m-8 0H3v-5'/></svg><div><dt>Lightbox</dt><dd>A shared script that opens any screenshot bigger, with a scrolling stage for very tall pages.</dd></div></div>
+<div class="dsf-feature"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d='M3 20h18M6 16v-5m6 5V4m6 12V8'/></svg><div><dt>Skills graphic</dt><dd>An SVG chart drawn in JavaScript, reused on the role pages with a different skill set for each role.</dd></div></div>
+<div class="dsf-feature"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d='M4 4h16v16H4zM4 9h16M9 9v11'/></svg><div><dt>Modals and carousels</dt><dd>The skill breakdown modal, the recommendations carousel and the exit prompt, all keyboard friendly and returning focus when they close.</dd></div></div>
 </dl>
 </section>
 
