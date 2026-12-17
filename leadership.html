@@ -42,7 +42,7 @@ a:hover{opacity:.8}
 .site-menu[open] .ham .l1{transform:translateY(6px) rotate(45deg)}
 .site-menu[open] .ham .l2{opacity:0}
 .site-menu[open] .ham .l3{transform:translateY(-6px) rotate(-45deg)}
-.site-menu .site-menu-panel{position:absolute;right:0;top:calc(100% + 10px);min-width:220px;background:#101010;border:1px solid #2D2D2D;border-radius:18px;padding:10px;z-index:30;box-shadow:0 24px 48px rgba(0,0,0,.35)}
+.site-menu .site-menu-panel{position:absolute;right:0;top:calc(100% + 10px);min-width:220px;background:#101010;border:1px solid #2D2D2D;border-radius:8px;padding:10px;z-index:30;box-shadow:0 24px 48px rgba(0,0,0,.35)}
 .site-menu .site-menu-panel a{display:block;padding:12px 14px;border-radius:10px;font-size:16px;font-weight:500;color:#FFFFFF}
 .site-menu .site-menu-panel a.active{color:#20D1EE}
 .site-menu .site-menu-panel a.cta{margin-top:8px;text-align:center;background:#20D1EE;color:#050505;font-weight:600;border-radius:999px}
@@ -71,18 +71,18 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 .mp-result{margin-top:16px;padding:14px 18px;border-left:3px solid #20D1EE;background:#FFFFFF;border-radius:0 12px 12px 0;font-size:16px;color:#3A3A3A}
 .mp-result strong{color:#0B0B0C}
 .mp-fig{margin:32px 0 0}
-.mp-hero{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:20px;border:1px solid #DEDEDE;background:#FFFFFF;box-shadow:0 24px 60px rgba(11,11,12,0.10)}
+.mp-hero{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:8px;border:1px solid #DEDEDE;background:#FFFFFF;box-shadow:0 24px 60px rgba(11,11,12,0.10)}
 .mp-thumbs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:16px}
 .mp-thumbs figure{margin:0}
-.mp-thumbs img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:14px;border:1px solid #DEDEDE;background:#FFFFFF}
+.mp-thumbs img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:8px;border:1px solid #DEDEDE;background:#FFFFFF}
 .mp-thumbs figcaption{margin-top:8px;font-size:14px;font-weight:600;color:#3A3A3A}
-.mp-acc{margin-top:20px;border:1.5px solid #DEDEDE;border-radius:16px;background:#FFFFFF;transition:border-color .15s}
+.mp-acc{margin-top:20px;border:1.5px solid #DEDEDE;border-radius:8px;background:#FFFFFF;transition:border-color .15s}
 .mp-acc:hover,.mp-acc[open]{border-color:#0B0B0C}
 .mp-acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;font-family:'Geologica',sans-serif;font-weight:700;font-size:19px;color:#0B0B0C}
 .mp-acc summary::-webkit-details-marker{display:none}
 .mp-acc summary::after{content:'+';flex:0 0 36px;width:36px;height:36px;border-radius:999px;background:#20D1EE;color:#050505;display:flex;align-items:center;justify-content:center;font-family:'Instrument Sans',sans-serif;font-weight:600;font-size:22px;line-height:1;transition:transform .2s ease}
 .mp-acc[open] summary::after{transform:rotate(45deg)}
-.mp-acc summary:focus-visible{outline:3px solid #20D1EE;outline-offset:3px;border-radius:14px}
+.mp-acc summary:focus-visible{outline:3px solid #20D1EE;outline-offset:3px;border-radius:8px}
 .mp-acc ul,.mp-acc p,.mp-acc .mp-chips{max-width:860px}
 .mp-acc ul{margin:0;padding:0 24px 0 44px;color:#3A3A3A;font-size:16px;line-height:1.6}
 .mp-acc li{margin-top:6px}
@@ -92,7 +92,7 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 .mp-acc[open] summary{padding-bottom:12px}
 .mp-chips span{padding:6px 12px;border-radius:999px;background:#EAEAEA;font-size:13px;font-weight:600;color:#3A3A3A}
 @media (max-width:900px){.mp-wrap{padding-left:24px;padding-right:24px}.mp-proj{padding-top:72px}}
-@media (max-width:600px){.mp-h2{font-size:30px}.mp-hero{border-radius:14px}}
+@media (max-width:600px){.mp-h2{font-size:30px}.mp-hero{border-radius:8px}}
 .lp-eyebrow{font-size:14px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#0B7D93}
 .lp-h1{margin:16px 0 0;max-width:1000px;font-family:'Geologica',sans-serif;font-weight:700;font-size:clamp(38px,6vw,68px);line-height:1.04;letter-spacing:-0.03em}
 .lp-intro{margin:24px 0 0;max-width:780px;font-size:21px;line-height:1.5;color:#3A3A3A}
@@ -115,7 +115,7 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 .lp-rows p{margin:10px 0 0;font-size:18px;line-height:1.55;color:#2A2A2A;max-width:46ch}
 .lp-rows a{font-weight:600;color:#0B0B0C;text-decoration:underline;text-underline-offset:3px}
 .lp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:24px;margin-top:40px}
-.lp-card{display:flex;flex-direction:column;border-radius:20px;background:#FFFFFF;color:#0B0B0C;overflow:hidden;transition:transform .15s}
+.lp-card{display:flex;flex-direction:column;border-radius:8px;background:#FFFFFF;color:#0B0B0C;overflow:hidden;transition:transform .15s}
 .lp-card:hover{transform:translateY(-3px)}
 .lp-img img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#EAEAEA}
 .lp-body{flex:1;display:flex;flex-direction:column;padding:24px 28px 28px}
@@ -153,7 +153,7 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 @media (max-width:600px){.ab-h2{font-size:30px}.ab-n{font-size:36px}.ab-stats>div{flex-basis:50%;box-sizing:border-box;padding:20px 16px 20px 0}.ab-l{font-size:14px}.ab-quote{font-size:24px}}
 .lp-hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px 56px;align-items:center}
 .lp-hero .lp-h1{font-size:clamp(38px,5vw,58px)}
-.lp-rose{background:#141414;border:1px solid #262626;border-radius:20px;padding:20px 22px 22px}
+.lp-rose{background:#141414;border:1px solid #262626;border-radius:8px;padding:20px 22px 22px}
 .lp-rose-head{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;justify-content:space-between}
 .lp-rose-head .t{font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#20D1EE}
 .lp-rose-head .h{font-size:13px;color:#8F8F8F}
@@ -199,7 +199,7 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 @media (max-width:600px){.lp-h2{font-size:30px}.lp-n{font-size:42px}.lp-sn{font-size:36px}.lp-statbar>div{flex-basis:50% !important;box-sizing:border-box;padding:20px 16px 20px 0}.lp-sd{font-size:14px}.lp-quote{font-size:24px}.cta-box{padding:28px !important}}
 .stat-band{background:linear-gradient(to bottom,#0B0B0C 0,#0B0B0C 90px,#F5F5F5 90px)}
 .stat-grid{max-width:1200px;margin:0 auto;padding:0 40px 24px;box-sizing:border-box;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:22px}
-.stat-card{background:#FFFFFF;border:1.5px solid #DEDEDE;border-radius:16px;padding:22px 22px 24px;min-width:0}
+.stat-card{background:#FFFFFF;border:1.5px solid #DEDEDE;border-radius:8px;padding:22px 22px 24px;min-width:0}
 .stat-tag{display:inline-block;padding:3px 7px;border-radius:4px;background:#C9F5FC;color:#050505;font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;line-height:1.4}
 .stat-num{margin-top:10px;font-family:'Rubik',sans-serif;font-weight:700;font-size:clamp(40px,4.7vw,60px);line-height:1.05;letter-spacing:-0.02em;color:#0B0B0C;white-space:nowrap}
 .stat-desc{margin-top:12px;font-size:16px;line-height:1.6;color:#6B6B6B;max-width:30em}
@@ -230,7 +230,7 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 .ed-stats dd{font-size:14px;line-height:1.45;margin:8px 0 0}
 .ed-pull{border-left:4px solid #20D1EE;padding:8px 0 8px 28px;margin:56px 0;font-family:Geologica,sans-serif;font-size:29px;font-weight:700;line-height:1.4;letter-spacing:-.02em}
 .ed-article figure{margin:32px 0}
-.ed-article figure img{display:block;width:100%;height:auto;border-radius:12px}
+.ed-article figure img{display:block;width:100%;height:auto;border-radius:8px}
 .ed-article figcaption{font-size:15px;line-height:1.5;margin-top:12px}
 .ed-article .ed-testimonial{border-block:1px solid #8886;padding:36px 0;margin:64px 0}
 .ed-testimonial blockquote{font-family:Geologica,sans-serif;font-size:25px;line-height:1.5;margin:0}
@@ -284,7 +284,7 @@ body>div{background:#F5F5F5!important;color:#242424!important}
 .ed-main+ .mp-wrap .cta-box a:last-child{border-color:#0B0B0C!important;color:#0B0B0C}
 body>div>div:last-child,body>div>div:last-child a{color:#5C5C5C!important}
 /* Closing CTA: match the portfolio card treatment */
-.ed-main + .mp-wrap .cta-box{background:#FFFFFF!important;border:1.5px solid #DEDEDE!important;border-radius:20px!important;padding:32px!important;box-sizing:border-box}
+.ed-main + .mp-wrap .cta-box{background:#FFFFFF!important;border:1.5px solid #DEDEDE!important;border-radius:8px!important;padding:32px!important;box-sizing:border-box}
 @media(max-width:600px){.ed-main + .mp-wrap .cta-box{padding:24px!important}}
 </style>
 
@@ -333,7 +333,7 @@ body>div>div:last-child,body>div>div:last-child a{color:#5C5C5C!important}
 <section><h2>Establishing a design culture</h2><p>I wrote this manifesto with my team when I joined MNTN: 25 statements on how we work, grouped by theme.</p><details class="ab-acc"><summary><span class="ab-closed">Read the manifesto</span><span class="ab-opened">Hide the manifesto</span></summary><div class="ab-man"><div class="ab-man-g"><div class="ab-man-t">Craft</div><ul><li>I take pride in my craft.</li><li>I’m innovative with my UI solutions.</li><li>I push the boundaries of the design.</li><li>I believe that simplicity is the ultimate sophistication.</li><li>My designs evoke emotion and leave a lasting impression.</li><li>I use creativity to solve problems.</li></ul></div><div class="ab-man-g"><div class="ab-man-t">Users &amp; data</div><ul><li>I use data to inform my design decisions.</li><li>I am user-centric and prioritize the needs of the user above all else.</li><li>I approach problem-solving with a human-centered mindset.</li><li>I empathize with our users.</li><li>I advocate for inclusive and accessible design.</li></ul></div><div class="ab-man-g"><div class="ab-man-t">Collaboration</div><ul><li>I communicate efficiently and often with my squad.</li><li>I am the go to person for UX within my squad.</li><li>I never block the engineers on my squad.</li><li>I work with other designers in my chapter to maintain brand/platform aesthetic.</li></ul></div><div class="ab-man-g"><div class="ab-man-t">Ownership</div><ul><li>I insert myself into complex UX challenges and offer solutions.</li><li>I focus on solutions rather than problems.</li><li>I can take care of any challenge that’s thrown my way.</li><li>I come up with solutions quickly and efficiently.</li><li>I question inefficiencies and propose solutions.</li><li>I know when to work within constraints.</li></ul></div><div class="ab-man-g"><div class="ab-man-t">Change &amp; growth</div><ul><li>I embrace and facilitate change.</li><li>I’m able to pivot and adjust to product direction.</li><li>I ensure my designs remain relevant and future-proof.</li><li>I continually evolve and adopt emerging technologies.</li></ul></div></div></details></section>
 </article></main>
 <div class="mp-wrap" style="padding-top:88px;padding-bottom:96px">
-<div class="cta-box rv" style="display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;justify-content:space-between;padding:40px 48px;border-radius:20px;background:#0B0B0C;color:#FFFFFF">
+<div class="cta-box rv" style="display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;justify-content:space-between;padding:40px 48px;border-radius:8px;background:#0B0B0C;color:#FFFFFF">
 <div style="flex:1 1 420px;min-width:0"><div style="font-family:'Geologica',sans-serif;font-weight:700;font-size:28px;line-height:1.2">Building or growing a design team?</div><p style="margin:8px 0 0;color:#D6D6D6;font-size:16px">I’d love to talk about your team, your product and where design fits.</p></div>
 <div style="display:flex;flex-wrap:wrap;gap:12px"><a href="contact.html" style="padding:14px 24px;background:#20D1EE;color:#050505;border-radius:999px;font-weight:600">Get in touch</a><a href="assets/Matthew-Cassella-Head-of-Product-Design.pdf" target="_blank" rel="noopener" style="padding:12.5px 22.5px;border:1.5px solid #FFFFFF;border-radius:999px;font-weight:600">View Resume</a></div>
 </div>
