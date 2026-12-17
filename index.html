@@ -652,4 +652,11 @@ if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){w.
 var P=["Design Leader", "Head of Product Design", "Design Engineer", "Systems Builder", "0→1 Product Builder", "AI Product Designer", "UX Director", "Team Builder", "Growth Designer", "Prototyper", "Interactive Storyteller", "Performance & SEO Pro", "Creative Director", "Layout Bug Fixer"],i=0;
 function sleep(ms){return new Promise(function(r){setTimeout(r,ms)})}
 async function run(){await sleep(3600);
-for(;;){var cur=P[i];for(var n=cur.length;n>=0;n--){w.textContent=cur.slice(0,n)||'
+for(;;){var cur=P[i];for(var n=cur.length;n>=0;n--){w.textContent=cur.slice(0,n)||String.fromCharCode(8203);await sleep(28)}
+await sleep(250);i=(i+1)%P.length;var nx=P[i];
+for(var k=1;k<=nx.length;k++){w.textContent=nx.slice(0,k);await sleep(55)}
+await sleep(1900)}}
+run()})();
+</script>
+</body>
+</html>
