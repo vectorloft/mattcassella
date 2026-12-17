@@ -229,10 +229,14 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 .hero .hf button[aria-pressed="false"]{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.28)}
 .hero .hf button[aria-pressed="false"]:hover{border-color:#20D1EE}
 @media (max-width:700px){.pf{padding:48px 24px 64px}.pf p:not(.pf-lead){font-size:18px}.hero .hf{margin-top:22px}}
-/* Mobile role picker: retain natural pill widths with smaller type. */
-@media (max-width:700px){
- .hero .hf button{font-size:11px}
-}
+/* Role picker falls back to a native dropdown only when the pills cannot fit. */
+.hero .hf-select{display:none;width:100%;min-height:44px;padding:10px 40px 10px 16px;border:1.5px solid rgba(255,255,255,.35);border-radius:999px;background:#101820;color:#fff;font:600 16px 'Instrument Sans',system-ui,sans-serif;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='white' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}
+.hero .hf-select:focus-visible{outline:3px solid #20D1EE;outline-offset:3px}
+.hero .hf.is-overflow button{display:none}
+.hero .hf.is-overflow .hf-select{display:block}
+.hero .hf.is-measuring button{display:block;position:absolute;visibility:hidden;width:max-content;white-space:nowrap}
+.hero .hf{position:relative}
+
 .pf p:not(.pf-lead){font-family:'Instrument Sans',system-ui,sans-serif;font-size:16px;font-weight:400;line-height:1.75;letter-spacing:0;color:#BDBDBD;max-width:760px}
 .pf p:not(.pf-lead) a{white-space:normal;font-weight:500;font-size:1em;padding:0;color:#FFFFFF;text-decoration-thickness:1px;text-underline-offset:4px}
 .pf p:not(.pf-lead) a:hover{color:#20D1EE}
@@ -378,7 +382,7 @@ html[data-role="head"] .hero:not([data-egg]) .scene-head{opacity:1}
 <div class="hero-line" style="width:56px;height:2px;background:#20D1EE;margin-bottom:22px"></div>
 <div class="hero-name" aria-hidden="true"><span class="hl" style="animation-delay:0.55s">M</span><span class="hl" style="animation-delay:0.64s">A</span><span class="hl" style="animation-delay:0.73s">T</span><span class="hl" style="animation-delay:0.82s">T</span><span class="hl" style="animation-delay:0.91s">H</span><span class="hl" style="animation-delay:1.00s">E</span><span class="hl" style="animation-delay:1.09s">W</span></div>
 <div class="hero-sub" style="margin-top:18px;margin-left:-0.074em;font-size:clamp(13px,1.25vw,18px);font-weight:500;letter-spacing:0.4em;text-transform:uppercase;color:#20D1EE"><span class="rot-sr">Design Leader, Head of Product Design, Design Engineer, Systems Builder, 0→1 Product Builder, AI Product Designer, UX Director, Team Builder, Growth Designer, Prototyper, Interactive Storyteller, Performance &amp; SEO Pro, Creative Director, Layout Bug Fixer</span><span class="rot" aria-hidden="true"><span class="rot-w">Design Leader</span><span class="rot-c"></span></span></div>
-<div class="hf" role="group" aria-label="What are you hiring for?"><button type="button" data-role="head" aria-pressed="true">Head of Design</button><button type="button" data-role="principal" aria-pressed="false">Principal Designer</button><button type="button" data-role="engineer" aria-pressed="false">Design Engineer</button></div>
+<div class="hf" role="group" aria-label="What are you hiring for?"><button type="button" data-role="head" aria-pressed="true">Head of Design</button><button type="button" data-role="principal" aria-pressed="false">Principal Designer</button><button type="button" data-role="engineer" aria-pressed="false">Design Engineer</button><select class="hf-select" aria-label="What are you hiring for?"><option value="head">Head of Design</option><option value="principal">Principal Designer</option><option value="engineer">Design Engineer</option></select></div>
 </div>
 
 </section>
@@ -837,10 +841,28 @@ var R={
 };
 var h=document.getElementById('hf-h'),p=document.getElementById('hf-p'),st=document.getElementById('hf-stats'),wh=document.getElementById('hf-wh'),grid=document.getElementById('hf-grid'),more=document.getElementById('hf-more');
 if(!st||!grid)return;
+var picker=document.querySelector('.hero .hf'), dropdown=picker&&picker.querySelector('.hf-select');
+function fitPicker(){
+ if(!picker||!dropdown)return;
+ picker.classList.add('is-measuring');
+ var buttons=[].slice.call(picker.querySelectorAll('button[data-role]'));
+ var gap=parseFloat(getComputedStyle(picker).columnGap)||0;
+ var needed=buttons.reduce(function(sum,b){return sum+b.getBoundingClientRect().width},0)+gap*Math.max(0,buttons.length-1);
+ picker.classList.remove('is-measuring');
+ picker.classList.toggle('is-overflow',needed>picker.clientWidth+0.5);
+}
+if(picker&&dropdown){
+ if(window.ResizeObserver)new ResizeObserver(fitPicker).observe(picker);
+ window.addEventListener('resize',fitPicker);
+ document.addEventListener('mc:role',fitPicker);
+ if(document.fonts){document.fonts.ready.then(fitPicker);if(document.fonts.addEventListener)document.fonts.addEventListener('loadingdone',fitPicker)}
+ fitPicker();
+}
 var base={p:p?p.innerHTML:'',stats:st.innerHTML};
 var cards={};[].forEach.call(grid.querySelectorAll('[data-k]'),function(a){cards[a.getAttribute('data-k')]=a});
 function statHTML(s){return s.map(function(x){return '<div class="stat-card in"><span class="stat-tag">'+x[0]+'</span><div class="stat-num">'+x[1]+'</div><div class="stat-desc">'+x[2]+'</div><a class="stat-more" href="'+x[3]+'" aria-label="Read more: '+x[4]+'">Read more…</a></div>'}).join('')}
 function apply(role,instant){var r=R[role]||R.head;
+ if(dropdown)dropdown.value=role;
  [].forEach.call(document.querySelectorAll('.hf [data-role]'),function(b){b.setAttribute('aria-pressed',b.getAttribute('data-role')===role?'true':'false')});
  var els=[h,p,st,wh,grid].filter(Boolean);
  function swap(){
@@ -858,6 +880,7 @@ var KEY='mc_hiring_for',q=(location.search.match(/[?&]for=(head|principal|engine
 try{saved=localStorage.getItem(KEY)}catch(e){}
 var start=q||saved||'head';
 if(start!=='head')apply(start,true);
+if(dropdown)dropdown.addEventListener('change',function(){var role=dropdown.value;apply(role,false);try{localStorage.setItem(KEY,role)}catch(e){} try{(window.dataLayer=window.dataLayer||[]).push({event:'hiring_for',role:role})}catch(e){}});
 [].forEach.call(document.querySelectorAll('.hf [data-role]'),function(b){b.addEventListener('click',function(){var role=b.getAttribute('data-role');apply(role,false);try{localStorage.setItem(KEY,role)}catch(e){}
  try{(window.dataLayer=window.dataLayer||[]).push({event:'hiring_for',role:role})}catch(e){}})});
 })();
