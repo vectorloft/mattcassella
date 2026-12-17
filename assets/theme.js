@@ -49,11 +49,12 @@ function apply(r){
  each(function(el,a){var v=a==='text'?el.textContent:el.getAttribute(a);if(v==null)return;var k=key(el,a);if(!orig.has(k))orig.set(k,v);var nv=tx(orig.get(k),t);if(nv!==v){if(a==='text')el.textContent=nv;else el.setAttribute(a,nv)}});
  reveal()}
 function rolePhoto(r){var img=document.querySelector('img.hero-photo,img[data-th-src]');var base=img?(img.getAttribute('data-th-src')||img.getAttribute('src')):'assets/portrait-cutout.webp';
+ if(img&&img.hasAttribute('data-th-head'))return T[r]&&T[r].photo?T[r].photo:img.getAttribute('data-th-head');
  if(!/portrait-cutout\.webp$/.test(base))base='assets/portrait-cutout.webp';
  return T[r]&&T[r].photo?base.replace(/portrait-cutout\.webp$/,T[r].photo.replace('assets/','')):base}
 var cache={};
 function preload(){Object.keys(T).forEach(function(r){var s=rolePhoto(r);if(!cache[s]){var i=new Image();i.src=s;cache[s]=i}})}
-function swapPhoto(r){[].forEach.call(document.querySelectorAll('img[src$="portrait-cutout.webp"],img[data-th-src]'),function(img){
+function swapPhoto(r){[].forEach.call(document.querySelectorAll('img[src$="portrait-cutout.webp"],img[data-th-src],img[data-th-head]'),function(img){
  if(!img.getAttribute('data-th-src'))img.setAttribute('data-th-src',img.getAttribute('src'));
  var base=img.getAttribute('data-th-src'),want=rolePhoto(r);
  if(window.__eggReset)window.__eggReset();
