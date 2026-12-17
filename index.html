@@ -229,6 +229,11 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 .hero .hf button[aria-pressed="false"]{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.28)}
 .hero .hf button[aria-pressed="false"]:hover{border-color:#20D1EE}
 @media (max-width:700px){.pf{padding:48px 24px 64px}.pf p:not(.pf-lead){font-size:18px}.hero .hf{margin-top:22px}}
+/* Mobile role picker: three equal, accessible options without orphaned pills. */
+@media (max-width:700px){
+ .hero .hf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;width:100%;margin-top:22px}
+ .hero .hf button{width:100%;min-width:0;min-height:48px;padding:8px 4px;font-size:clamp(11px,3.3vw,14px);line-height:1.2;text-align:center;white-space:normal;overflow-wrap:normal}
+}
 .pf p:not(.pf-lead){font-family:'Instrument Sans',system-ui,sans-serif;font-size:16px;font-weight:400;line-height:1.75;letter-spacing:0;color:#BDBDBD;max-width:760px}
 .pf p:not(.pf-lead) a{white-space:normal;font-weight:500;font-size:1em;padding:0;color:#FFFFFF;text-decoration-thickness:1px;text-underline-offset:4px}
 .pf p:not(.pf-lead) a:hover{color:#20D1EE}
