@@ -81,7 +81,7 @@ a:hover{opacity:.85}
 .hero-menu[open] .ham .l1{transform:translateY(6px) rotate(45deg)}
 .hero-menu[open] .ham .l2{opacity:0}
 .hero-menu[open] .ham .l3{transform:translateY(-6px) rotate(-45deg)}
-.hero-menu .hero-menu-panel{position:absolute;right:0;top:calc(100% + 10px);min-width:220px;background:#101010;border:1px solid #2D2D2D;border-radius:12px;padding:10px;z-index:30;box-shadow:0 24px 48px rgba(0,0,0,.5)}
+.hero-menu .hero-menu-panel{position:absolute;right:0;top:calc(100% + 10px);min-width:220px;background:#101010;border:1px solid #2D2D2D;border-radius:8px;padding:10px;z-index:30;box-shadow:0 24px 48px rgba(0,0,0,.5)}
 .hero-menu .hero-menu-panel a{display:block;padding:12px 14px;border-radius:10px;font-size:16px;font-weight:500;color:#FFFFFF}
 .hero-menu .hero-menu-panel a.cta{margin-top:8px;text-align:center;background:#20D1EE;color:#050505;font-weight:600;border-radius:999px}
 .hero-nav{animation:fadeDown .9s .1s cubic-bezier(.2,.7,.2,1) both}
@@ -117,7 +117,7 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 @media (max-width:600px){.ib-br{display:none}}
 .stat-band{background:linear-gradient(to bottom,#050505 0,#050505 90px,#FFFFFF 90px)}
 .stat-grid{max-width:1200px;margin:0 auto;padding:0 40px 24px;box-sizing:border-box;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px}
-.stat-card{background:#FFFFFF;border:1.5px solid #DEDEDE;border-radius:12px;padding:22px 22px 24px;min-width:0}
+.stat-card{background:#FFFFFF;border:1.5px solid #DEDEDE;border-radius:8px;padding:22px 22px 24px;min-width:0}
 .stat-tag{display:inline-block;padding:3px 7px;border-radius:4px;background:#C9F5FC;color:#050505;font-size:13px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;line-height:1.4}
 .stat-num{margin-top:10px;font-family:'Rubik',sans-serif;font-weight:700;font-size:clamp(40px,4.7vw,60px);line-height:1.05;letter-spacing:-0.02em;color:#0B0B0C;white-space:nowrap}
 .stat-desc{margin-top:12px;font-size:16px;line-height:1.6;color:#6B6B6B;max-width:30em}
@@ -136,8 +136,8 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 .std-rows a{font-weight:600;color:#0B0B0C;text-decoration:underline;text-underline-offset:3px}
 .tm-track{margin-top:28px;display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:4px}
 .tm-track::-webkit-scrollbar{display:none}
-.tm-track:focus-visible{outline:3px solid #20D1EE;outline-offset:4px;border-radius:12px}
-.tm-card{flex:0 0 calc((100% - 20px) / 2);scroll-snap-align:start;box-sizing:border-box;margin:0;padding:36px;border:1.5px solid #DEDEDE;border-radius:12px;background:#FFFFFF;color:#0B0B0C;display:flex;flex-direction:column;gap:20px}
+.tm-track:focus-visible{outline:3px solid #20D1EE;outline-offset:4px;border-radius:8px}
+.tm-card{flex:0 0 calc((100% - 20px) / 2);scroll-snap-align:start;box-sizing:border-box;margin:0;padding:36px;border:1.5px solid #DEDEDE;border-radius:8px;background:#FFFFFF;color:#0B0B0C;display:flex;flex-direction:column;gap:20px}
 .tm-card blockquote{margin:0;font-family:'Geologica',sans-serif;font-weight:700;font-size:22px;line-height:1.35;letter-spacing:-0.01em}
 .tm-card .tm-sub{margin:0;font-size:17px;line-height:1.55;color:#3A3A3A}
 .tm-card figcaption{margin-top:auto;font-size:14px;color:#5C5C5C}
@@ -189,7 +189,7 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 .insp-on,.insp-on *{cursor:crosshair !important}
 .insp-box{position:fixed;z-index:2050;pointer-events:none;outline:1.5px solid #20D1EE;background:rgba(32,209,238,.06);transition:all .08s ease-out}
 .insp-pad{position:absolute;inset:0;border-style:solid;border-color:rgba(147,196,125,.35);box-sizing:border-box}
-.insp-tip{position:fixed;z-index:2101;pointer-events:none;width:280px;max-width:calc(100vw - 24px);padding:14px 16px;border-radius:12px;background:#0B0B0C;color:#E8E8E8;border:1px solid #2A2A2A;box-shadow:0 16px 40px rgba(0,0,0,.35);font:12px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+.insp-tip{position:fixed;z-index:2101;pointer-events:none;width:280px;max-width:calc(100vw - 24px);padding:14px 16px;border-radius:8px;background:#0B0B0C;color:#E8E8E8;border:1px solid #2A2A2A;box-shadow:0 16px 40px rgba(0,0,0,.35);font:12px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
 .insp-tip .h{display:flex;justify-content:space-between;gap:8px;margin-bottom:8px;padding-bottom:8px;border-bottom:1px solid #2A2A2A}
 .insp-tip .h b{color:#20D1EE;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .insp-tip .h span{color:#8F8F8F;white-space:nowrap}
@@ -214,7 +214,7 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 .pf .pf-lead{margin-bottom:20px;font-weight:700;font-size:1.25em;line-height:1.3;color:#FFFFFF}
 .pf a{padding:0 2px;white-space:nowrap}
 @media (max-width:700px){.pf{padding:0 24px 64px;font-size:19px;line-height:1.75}.pf a{white-space:normal}}
-.pf-tip{position:fixed;z-index:2090;width:300px;border:1px solid #2A2A2A;border-radius:12px;background:#161616;color:#FFFFFF;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.45);pointer-events:none;opacity:0;transform:translateY(6px);transition:opacity .15s,transform .15s}
+.pf-tip{position:fixed;z-index:2090;width:300px;border:1px solid #2A2A2A;border-radius:8px;background:#161616;color:#FFFFFF;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.45);pointer-events:none;opacity:0;transform:translateY(6px);transition:opacity .15s,transform .15s}
 .pf-tip.on{opacity:1;transform:none}
 .pf-tip[hidden]{display:none}
 .pf-tip img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;background:#1F1F1F}
@@ -411,7 +411,7 @@ html[data-role="head"] .hero:not([data-egg]) .scene-head{opacity:1}
 <div id="hf-grid" style="margin-top:56px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:32px">
 
 <!-- SELECT FEATURE -->
-<a data-k="select" class="rv-scale sel-feature" href="select/index.html" style="grid-column:1/-1;min-width:0;display:flex;flex-direction:column;border:1.5px solid #0B0B0C;border-radius:12px;overflow:hidden;background:#0B0B0C;color:#FFFFFF">
+<a data-k="select" class="rv-scale sel-feature" href="select/index.html" style="grid-column:1/-1;min-width:0;display:flex;flex-direction:column;border:1.5px solid #0B0B0C;border-radius:8px;overflow:hidden;background:#0B0B0C;color:#FFFFFF">
 <div class="sel-img" style="aspect-ratio:16/9;background:#0A0A0A;overflow:hidden">
 <img src="assets/select-home-card-1600.jpg" alt="The MNTN Select storefront on a laptop" width="1600" height="736" decoding="async" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center">
 </div>
@@ -424,7 +424,7 @@ html[data-role="head"] .hero:not([data-egg]) .scene-head{opacity:1}
 </a>
 
 <!-- APX -->
-<a data-k="apx" class="rv-scale" href="case-apx.html" style="min-width:0;display:flex;flex-direction:column;border:1.5px solid #DEDEDE;border-radius:12px;overflow:hidden;background:#F5F5F5">
+<a data-k="apx" class="rv-scale" href="case-apx.html" style="min-width:0;display:flex;flex-direction:column;border:1.5px solid #DEDEDE;border-radius:8px;overflow:hidden;background:#F5F5F5">
 <div style="aspect-ratio:16/9;background:#EAEAEA;overflow:hidden"><img loading="lazy" decoding="async" src="assets/apx-laptop-v2.jpg" alt="The APX color page on a laptop, showing primitive color ramps beside the core palette" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center 25%"></div>
 <div style="padding:28px 28px 32px;display:flex;flex-direction:column;gap:12px;flex:1">
 <div style="font-size:13px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#0B7D93">Design systems · MNTN</div>
@@ -435,7 +435,7 @@ html[data-role="head"] .hero:not([data-egg]) .scene-head{opacity:1}
 </a>
 
 <!-- Onboarding -->
-<a data-k="onb" class="rv-scale" href="case-ai-assisted-onboarding.html" style="min-width:0;display:flex;flex-direction:column;border:1.5px solid #DEDEDE;border-radius:12px;overflow:hidden;background:#F5F5F5">
+<a data-k="onb" class="rv-scale" href="case-ai-assisted-onboarding.html" style="min-width:0;display:flex;flex-direction:column;border:1.5px solid #DEDEDE;border-radius:8px;overflow:hidden;background:#F5F5F5">
 <div style="aspect-ratio:16/9;background:#EAEAEA;overflow:hidden"><img loading="lazy" decoding="async" src="assets/onboard-sign-on-feat.jpg" alt="The redesigned MNTN onboarding sign-on screen" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center"></div>
 <div style="padding:28px 28px 32px;display:flex;flex-direction:column;gap:12px;flex:1">
 <div style="font-size:13px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#0B7D93">Onboarding · AI · MNTN</div>
@@ -446,7 +446,7 @@ html[data-role="head"] .hero:not([data-egg]) .scene-head{opacity:1}
 </a>
 
 <!-- FlightPlan -->
-<a data-k="fp" class="rv-scale" href="case-flightplan.html" style="min-width:0;display:flex;flex-direction:column;border:1.5px solid #DEDEDE;border-radius:12px;overflow:hidden;background:#F5F5F5">
+<a data-k="fp" class="rv-scale" href="case-flightplan.html" style="min-width:0;display:flex;flex-direction:column;border:1.5px solid #DEDEDE;border-radius:8px;overflow:hidden;background:#F5F5F5">
 <div style="aspect-ratio:16/9;background:#EAEAEA;overflow:hidden"><img loading="lazy" decoding="async" src="assets/flightplan-laptop-v2.jpg" alt="FlightPlan on a laptop: the chat building a plan on the left and suggested deals on the right, with estimated households and a total budget" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center 40%"></div>
 <div style="padding:28px 28px 32px;display:flex;flex-direction:column;gap:12px;flex:1">
 <div style="font-size:13px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#0B7D93">AI product · MNTN Select</div>
@@ -457,7 +457,7 @@ html[data-role="head"] .hero:not([data-egg]) .scene-head{opacity:1}
 </a>
 
 <!-- Brand Kit -->
-<a data-k="kit" class="rv-scale" href="ai.html#brand-kit" style="min-width:0;display:flex;flex-direction:column;border:1.5px solid #DEDEDE;border-radius:12px;overflow:hidden;background:#F5F5F5">
+<a data-k="kit" class="rv-scale" href="ai.html#brand-kit" style="min-width:0;display:flex;flex-direction:column;border:1.5px solid #DEDEDE;border-radius:8px;overflow:hidden;background:#F5F5F5">
 <div style="aspect-ratio:16/9;background:#EAEAEA;overflow:hidden"><img loading="lazy" decoding="async" src="assets/brand-kit-laptop.jpg" alt="The MNTN Brand Kit open on a laptop" style="display:block;width:100%;height:100%;object-fit:cover;object-position:center 20%"></div>
 <div style="padding:28px 28px 32px;display:flex;flex-direction:column;gap:12px;flex:1">
 <div style="font-size:13px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#0B7D93">Brand · AI · MNTN</div>
@@ -467,7 +467,7 @@ html[data-role="head"] .hero:not([data-egg]) .scene-head{opacity:1}
 </div>
 </a>
 
-<a data-k="fd" hidden class="rv-scale" href="case-flightdeck.html" style="min-width:0;display:flex;flex-direction:column;border:1.5px solid #DEDEDE;border-radius:12px;overflow:hidden;background:#F5F5F5">
+<a data-k="fd" hidden class="rv-scale" href="case-flightdeck.html" style="min-width:0;display:flex;flex-direction:column;border:1.5px solid #DEDEDE;border-radius:8px;overflow:hidden;background:#F5F5F5">
 <div style="aspect-ratio:16/9;background:#EAEAEA;overflow:hidden"><img loading="lazy" decoding="async" src="assets/flightdeck-card.jpg" alt="FlightDeck, a working HTML mock" style="display:block;width:100%;height:100%;object-fit:cover;object-position:top"></div>
 <div style="padding:28px 28px 32px;display:flex;flex-direction:column;gap:12px;flex:1">
 <div style="font-size:13px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#0B7D93">Working mock · MNTN Select</div>
@@ -477,7 +477,7 @@ html[data-role="head"] .hero:not([data-egg]) .scene-head{opacity:1}
 </div>
 </a>
 
-<a data-k="bg" hidden class="rv-scale" href="case-budget-goal.html" style="min-width:0;display:flex;flex-direction:column;border:1.5px solid #DEDEDE;border-radius:12px;overflow:hidden;background:#F5F5F5">
+<a data-k="bg" hidden class="rv-scale" href="case-budget-goal.html" style="min-width:0;display:flex;flex-direction:column;border:1.5px solid #DEDEDE;border-radius:8px;overflow:hidden;background:#F5F5F5">
 <div style="aspect-ratio:16/9;background:#EAEAEA;overflow:hidden"><img loading="lazy" decoding="async" src="assets/poc-budget-goal.jpg" alt="The Budget and Goal working prototype" style="display:block;width:100%;height:100%;object-fit:cover;object-position:top"></div>
 <div style="padding:28px 28px 32px;display:flex;flex-direction:column;gap:12px;flex:1">
 <div style="font-size:13px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#0B7D93">Working prototype · MNTN Select</div>
@@ -487,7 +487,7 @@ html[data-role="head"] .hero:not([data-egg]) .scene-head{opacity:1}
 </div>
 </a>
 
-<a data-k="site" hidden class="rv-scale" href="case-this-site.html" style="min-width:0;display:flex;flex-direction:column;border:1.5px solid #DEDEDE;border-radius:12px;overflow:hidden;background:#F5F5F5">
+<a data-k="site" hidden class="rv-scale" href="case-this-site.html" style="min-width:0;display:flex;flex-direction:column;border:1.5px solid #DEDEDE;border-radius:8px;overflow:hidden;background:#F5F5F5">
 <div style="aspect-ratio:16/9;background:#EAEAEA;overflow:hidden"><img loading="lazy" decoding="async" src="assets/site-thumb.jpg" alt="The mattcassella.com home page in a browser window" style="display:block;width:100%;height:100%;object-fit:cover;object-position:top"></div>
 <div style="padding:28px 28px 32px;display:flex;flex-direction:column;gap:12px;flex:1">
 <div style="font-size:13px;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:#0B7D93">Hand-built · No framework</div>
@@ -586,7 +586,7 @@ window.addEventListener('resize',function(){dots();upd();});dots();upd();})();
 
 <!-- SELECT CTA -->
 <div id="access" style="max-width:1200px;margin:0 auto;padding:96px 40px 40px;box-sizing:border-box">
-<div class="rv-scale" style="border:1.5px solid #0B0B0C;border-radius:12px;padding:48px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between">
+<div class="rv-scale" style="border:1.5px solid #0B0B0C;border-radius:8px;padding:48px;display:flex;flex-wrap:wrap;gap:32px;align-items:center;justify-content:space-between">
 <div style="flex:1 1 480px;min-width:0">
 <div style="font-family:'Geologica',sans-serif;font-weight:700;font-size:32px;line-height:1.15">See the biggest thing I've led and designed.</div>
 <p style="margin:12px 0 0;color:#3A3A3A;font-size:16px">MNTN Select went from a conversation with the CEO to a live marketplace. The case study covers the product, the design system, and how I led it.</p>
@@ -757,7 +757,7 @@ window.addEventListener('resize',function(){dots();upd();});dots();upd();})();
 #xi{position:fixed;inset:0;z-index:2000;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(5,5,5,.72);font-family:'Instrument Sans',system-ui,sans-serif}
 #xi[hidden]{display:none}
 .xi-card:focus{outline:none}
-.xi-card{position:relative;width:100%;max-width:880px;max-height:calc(100vh - 40px);overflow:auto;padding:40px;border-radius:12px;background:#F5F5F5;color:#0B0B0C;box-shadow:0 40px 100px rgba(0,0,0,.45)}
+.xi-card{position:relative;width:100%;max-width:880px;max-height:calc(100vh - 40px);overflow:auto;padding:40px;border-radius:8px;background:#F5F5F5;color:#0B0B0C;box-shadow:0 40px 100px rgba(0,0,0,.45)}
 @media (prefers-reduced-motion:no-preference){#xi:not([hidden]) .xi-card{animation:xiIn .28s ease-out}}
 @keyframes xiIn{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:none}}
 .xi-x{position:absolute;top:16px;right:16px;width:40px;height:40px;border:0;border-radius:999px;background:#EAEAEA;font-size:16px;cursor:pointer;color:#0B0B0C}
@@ -766,7 +766,7 @@ window.addEventListener('resize',function(){dots();upd();});dots();upd();})();
 .xi-h{margin:12px 0 0;padding-right:40px;font-family:'Geologica',sans-serif;font-weight:700;font-size:36px;line-height:1.1;letter-spacing:-.02em}
 .xi-p{margin:12px 0 0;font-size:18px;color:#3A3A3A}
 .xi-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
-.xi-grid a{display:flex;flex-direction:column;border:1.5px solid #DEDEDE;border-radius:12px;background:#FFF;overflow:hidden;color:#0B0B0C;text-decoration:none;transition:border-color .15s,transform .15s}
+.xi-grid a{display:flex;flex-direction:column;border:1.5px solid #DEDEDE;border-radius:8px;background:#FFF;overflow:hidden;color:#0B0B0C;text-decoration:none;transition:border-color .15s,transform .15s}
 .xi-grid a:hover{border-color:#0B0B0C;transform:translateY(-2px)}
 .xi-grid img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#EAEAEA}
 .xi-t{display:flex;flex-direction:column;padding:14px 16px 16px;min-width:0}
