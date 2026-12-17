@@ -83,7 +83,7 @@ a:hover{opacity:.85}
 .hero-menu[open] .ham .l3{transform:translateY(-6px) rotate(-45deg)}
 .hero-menu .hero-menu-panel{position:absolute;right:0;top:calc(100% + 10px);min-width:220px;background:#101010;border:1px solid #2D2D2D;border-radius:8px;padding:10px;z-index:30;box-shadow:0 24px 48px rgba(0,0,0,.5)}
 .hero-menu .hero-menu-panel a{display:block;padding:12px 14px;border-radius:10px;font-size:16px;font-weight:500;color:#FFFFFF}
-.hero-menu .hero-menu-panel a.cta{margin-top:8px;text-align:center;background:#20D1EE;color:#050505;font-weight:600;border-radius:8px}
+.hero-menu .hero-menu-panel a.cta{margin-top:8px;text-align:center;background:#20D1EE;color:#050505;font-weight:600;border-radius:999px}
 .hero-nav{animation:fadeDown .9s .1s cubic-bezier(.2,.7,.2,1) both}
 .hero-beam.b1{animation:drift 14s ease-in-out infinite}
 .hero-beam.b2{animation:drift 18s ease-in-out -6s infinite}
@@ -100,8 +100,8 @@ a:hover{opacity:.85}
 .motion .rv-scale{opacity:0;transform:translateY(40px) scale(.95);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
 .motion .rv.in,.motion .rv-left.in,.motion .rv-scale.in{opacity:1;transform:none}
 .motion .rv-scale.in:hover{transform:translateY(-8px);transition-delay:0ms !important;transition-duration:.35s}
-a[style*="border-radius:8px"]{transition:transform .25s cubic-bezier(.2,.7,.2,1),opacity .2s}
-a[style*="border-radius:8px"]:hover{transform:translateY(-3px)}
+a[style*="border-radius:999px"]{transition:transform .25s cubic-bezier(.2,.7,.2,1),opacity .2s}
+a[style*="border-radius:999px"]:hover{transform:translateY(-3px)}
 @media (prefers-reduced-motion: reduce){
 .hero-nav,.hero-beam,.hero-word,.hero-photo,.hero-line,.hero-label,.hero-h1,.hero-name .hl,.hero-sub,.hero::after{animation:none !important}
 .scroll-progress{display:none}
@@ -166,7 +166,7 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 #hf-grid [data-k][hidden]{display:none !important}
 .hf{flex:1 1 100%;display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:6px}
 .hf-q{font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#8F8F8F;margin-right:6px}
-.hf button{min-height:44px;padding:10px 18px;border:1.5px solid #333;border-radius:8px;background:transparent;color:#FFFFFF;font:600 15px 'Instrument Sans',system-ui,sans-serif;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.hf button{min-height:44px;padding:10px 18px;border:1.5px solid #333;border-radius:999px;background:transparent;color:#FFFFFF;font:600 15px 'Instrument Sans',system-ui,sans-serif;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
 .hf button:hover{border-color:#20D1EE}
 .hf button[aria-pressed="true"]{background:#20D1EE;border-color:#20D1EE;color:#050505}
 .hf button:focus-visible,.hf-more:focus-visible{outline:3px solid #20D1EE;outline-offset:3px}
@@ -177,15 +177,15 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 /* inspect toggle */
 #insp-bar[hidden],#insp-box[hidden],#insp-tip[hidden],#spd[hidden]{display:none !important}
 .ib-m{display:none}
-.insp-tog{position:fixed;left:20px;bottom:20px;z-index:2100;display:flex;align-items:center;gap:10px;padding:10px 14px 10px 16px;border:1.5px solid #2A2A2A;border-radius:8px;background:#0B0B0C;color:#FFFFFF;font:600 14px 'Instrument Sans',system-ui,sans-serif;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.insp-tog{position:fixed;left:20px;bottom:20px;z-index:2100;display:flex;align-items:center;gap:10px;padding:10px 14px 10px 16px;border:1.5px solid #2A2A2A;border-radius:999px;background:#0B0B0C;color:#FFFFFF;font:600 14px 'Instrument Sans',system-ui,sans-serif;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 .insp-tog .it-ic{font:700 13px ui-monospace,SFMono-Regular,Menlo,monospace;color:#20D1EE}
 .it-sw{position:relative;width:34px;height:20px;border-radius:999px;background:#333;transition:background .2s}
 .it-sw i{position:absolute;top:3px;left:3px;width:14px;height:14px;border-radius:50%;background:#FFFFFF;transition:transform .2s}
 .insp-tog[aria-pressed="true"] .it-sw{background:#20D1EE}
 .insp-tog[aria-pressed="true"] .it-sw i{transform:translateX(14px)}
 .insp-tog:focus-visible{outline:3px solid #20D1EE;outline-offset:3px}
-.insp-bar{position:fixed;left:50%;top:14px;transform:translateX(-50%);z-index:2100;display:flex;align-items:center;gap:12px;max-width:calc(100% - 32px);padding:10px 12px 10px 18px;border-radius:8px;background:#20D1EE;color:#050505;font:500 14px 'Instrument Sans',system-ui,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.25)}
-.insp-bar button{padding:6px 14px;border:0;border-radius:8px;background:#050505;color:#FFFFFF;font:600 13px 'Instrument Sans',sans-serif;cursor:pointer}
+.insp-bar{position:fixed;left:50%;top:14px;transform:translateX(-50%);z-index:2100;display:flex;align-items:center;gap:12px;max-width:calc(100% - 32px);padding:10px 12px 10px 18px;border-radius:999px;background:#20D1EE;color:#050505;font:500 14px 'Instrument Sans',system-ui,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.insp-bar button{padding:6px 14px;border:0;border-radius:999px;background:#050505;color:#FFFFFF;font:600 13px 'Instrument Sans',sans-serif;cursor:pointer}
 .insp-on,.insp-on *{cursor:crosshair !important}
 .insp-box{position:fixed;z-index:2050;pointer-events:none;outline:1.5px solid #20D1EE;background:rgba(32,209,238,.06);transition:all .08s ease-out}
 .insp-pad{position:absolute;inset:0;border-style:solid;border-color:rgba(147,196,125,.35);box-sizing:border-box}
@@ -198,7 +198,7 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 .insp-tip .r em{font-style:normal;text-align:right;color:#FFFFFF;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .insp-tip .sw{display:inline-block;width:10px;height:10px;margin-right:6px;border-radius:3px;border:1px solid #444;vertical-align:-1px}
 /* speed badge */
-.spd{position:fixed;right:20px;bottom:20px;z-index:2100;display:flex;align-items:center;gap:8px;padding:10px 14px;border:1.5px solid #2A2A2A;border-radius:8px;background:#0B0B0C;color:#FFFFFF;font:600 13px 'Instrument Sans',system-ui,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.spd{position:fixed;right:20px;bottom:20px;z-index:2100;display:flex;align-items:center;gap:8px;padding:10px 14px;border:1.5px solid #2A2A2A;border-radius:999px;background:#0B0B0C;color:#FFFFFF;font:600 13px 'Instrument Sans',system-ui,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 .spd:hover{border-color:#20D1EE;opacity:1}
 .spd-dot{width:8px;height:8px;border-radius:50%;background:#2EEB8A;box-shadow:0 0 0 4px rgba(46,235,138,.18)}
 @media (max-width:600px){.insp-tog{left:12px;bottom:12px;padding:8px 12px}.insp-tog .it-lb{display:none}.spd{right:12px;bottom:12px;padding:8px 12px;font-size:12px}.insp-bar{font-size:13px;white-space:nowrap}.ib-d{display:none}.ib-m{display:inline}}
@@ -230,7 +230,7 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 .hero .hf button[aria-pressed="false"]:hover{border-color:#20D1EE}
 @media (max-width:700px){.pf{padding:48px 24px 64px}.pf p:not(.pf-lead){font-size:18px}.hero .hf{margin-top:22px}}
 /* Role picker falls back to a native dropdown only when the pills cannot fit. */
-.hf .hf-select{display:none;width:100%;min-height:44px;padding:10px 40px 10px 16px;border:1.5px solid rgba(255,255,255,.35);border-radius:8px;background:#101820;color:#fff;font:600 16px 'Instrument Sans',system-ui,sans-serif;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='white' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}
+.hf .hf-select{display:none;width:100%;min-height:44px;padding:10px 40px 10px 16px;border:1.5px solid rgba(255,255,255,.35);border-radius:999px;background:#101820;color:#fff;font:600 16px 'Instrument Sans',system-ui,sans-serif;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='white' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center}
 .hf .hf-select:focus-visible{outline:3px solid #20D1EE;outline-offset:3px}
 .hero .hf.is-overflow button{display:none}
 .hero .hf.is-overflow .hf-select{display:block}
@@ -344,7 +344,7 @@ html[data-role="principal"] .hero:not([data-egg]) .scene-principal,html[data-rol
 .hero-photo:focus-visible{outline:2px solid #20D1EE;outline-offset:6px}
 .hero-photo.egg-pop{animation:eggPop .45s cubic-bezier(.2,.9,.3,1.2) !important}
 @keyframes eggPop{0%{scale:.96}60%{scale:1.03}100%{scale:1}}
-.hero-egg-label{position:absolute;right:max(24px,4%);bottom:22px;z-index:7;padding:8px 16px;border:1.5px solid rgba(255,255,255,.7);border-radius:8px;background:rgba(5,5,5,.72);color:#fff;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;pointer-events:none;opacity:0;transform:translateY(6px);transition:opacity .25s,transform .25s}
+.hero-egg-label{position:absolute;right:max(24px,4%);bottom:22px;z-index:7;padding:8px 16px;border:1.5px solid rgba(255,255,255,.7);border-radius:999px;background:rgba(5,5,5,.72);color:#fff;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;pointer-events:none;opacity:0;transform:translateY(6px);transition:opacity .25s,transform .25s}
 .hero-egg-label.show{opacity:1;transform:none}
 @media (max-width:900px){.hero-egg-label{bottom:14px}}
 @media (prefers-reduced-motion:reduce){.hero-photo.egg-pop{animation:none !important}.hero-egg-label{transition:none}}
@@ -369,7 +369,7 @@ html[data-role="head"] .hero:not([data-egg]) .scene-head{opacity:1}
 <a href="ai.html" style="padding:8px 0">AI</a>
 <a href="about.html" style="padding:8px 0">About</a>
 <a href="assets/Matthew-Cassella-Head-of-Product-Design.pdf" target="_blank" rel="noopener" style="padding:8px 0">View Resume</a>
-<a href="contact.html" style="padding:12px 24px;background:#FFFFFF;color:#0B0B0C;border-radius:8px;font-weight:600">Get in touch</a>
+<a href="contact.html" style="padding:12px 24px;background:#FFFFFF;color:#0B0B0C;border-radius:999px;font-weight:600">Get in touch</a>
 </div>
 <details class="hero-menu">
 <summary aria-label="Menu"><svg class="ham" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><rect class="l1" x="3" y="5" width="18" height="2" rx="1" fill="#FFFFFF"></rect><rect class="l2" x="3" y="11" width="18" height="2" rx="1" fill="#FFFFFF"></rect><rect class="l3" x="3" y="17" width="18" height="2" rx="1" fill="#FFFFFF"></rect></svg></summary>
@@ -498,7 +498,7 @@ html[data-role="head"] .hero:not([data-egg]) .scene-head{opacity:1}
 </a>
 
 </div>
-<a href="work.html" style="display:inline-block;margin-top:40px;padding:16px 28px;border:1.5px solid #0B0B0C;border-radius:8px;font-weight:600;font-size:16px">See more work →</a>
+<a href="work.html" style="display:inline-block;margin-top:40px;padding:16px 28px;border:1.5px solid #0B0B0C;border-radius:999px;font-weight:600;font-size:16px">See more work →</a>
 </div>
 </div>
 
@@ -507,7 +507,7 @@ html[data-role="head"] .hero:not([data-egg]) .scene-head{opacity:1}
 <div class="rv" style="font-size:14px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:#0B7D93">How I lead</div>
 <h2 class="rv" style="margin:16px 0 0;max-width:900px;font-family:'Geologica',sans-serif;font-weight:700;font-size:44px;line-height:1.1;letter-spacing:-0.02em">A leader who still creates<span style="color:#20D1EE">.</span></h2>
 <div class="std-rows" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))"><div class="rv"><h3>I lead through craft, clarity and trust</h3><p>I stay hands-on in Figma, in code and with AI, turning ambiguous ideas into product direction people can react to.</p></div><div class="rv"><h3>Build the team</h3><p>Hire, mentor, and grow designers into leaders. Scaled MNTN's design org from 2 to 12+.</p></div><div class="rv"><h3>Lead with evidence</h3><p>UX research, analytics, and experimentation shape the roadmap, so design decisions tie to outcomes.</p></div><div class="rv"><h3>Partner at the top</h3><p>Work alongside Product, Engineering and GTM executives so design shapes strategy, not just delivery.</p></div></div>
-<a class="rv" href="leadership.html" style="display:inline-block;margin-top:40px;padding:16px 28px;border:1.5px solid #0B0B0C;border-radius:8px;font-weight:600;font-size:16px">See how I lead →</a>
+<a class="rv" href="leadership.html" style="display:inline-block;margin-top:40px;padding:16px 28px;border:1.5px solid #0B0B0C;border-radius:999px;font-weight:600;font-size:16px">See how I lead →</a>
 </div>
 
 <!-- AI x DESIGN -->
@@ -518,7 +518,7 @@ html[data-role="head"] .hero:not([data-egg]) .scene-head{opacity:1}
 <h2 style="margin:16px 0 0;font-family:'Geologica',sans-serif;font-weight:700;font-size:clamp(28px,3.4vw,40px);line-height:1.12;letter-spacing:-0.02em">AI accelerates execution. Experience provides direction<span style="color:#20D1EE">.</span></h2>
 <p style="margin:16px 0 0;max-width:720px;font-size:18px;line-height:1.55;color:#D6D6D6">Judgment and craft set the direction. AI helps me explore more options, validate ideas faster and close the gap between design and engineering.</p>
 </div>
-<a href="ai.html" style="padding:16px 28px;background:#20D1EE;color:#050505;border-radius:8px;font-weight:600;white-space:nowrap">See how I use AI →</a>
+<a href="ai.html" style="padding:16px 28px;background:#20D1EE;color:#050505;border-radius:999px;font-weight:600;white-space:nowrap">See how I use AI →</a>
 </div>
 </div>
 
@@ -580,7 +580,7 @@ window.addEventListener('resize',function(){dots();upd();});dots();upd();})();
 </div>
 
 </div>
-<a class="rv" href="about.html#experience" style="display:inline-block;margin-top:32px;padding:14px 24px;background:#20D1EE;color:#050505;border-radius:8px;font-weight:600;font-size:16px">See the full career →</a>
+<a class="rv" href="about.html#experience" style="display:inline-block;margin-top:32px;padding:14px 24px;background:#20D1EE;color:#050505;border-radius:999px;font-weight:600;font-size:16px">See the full career →</a>
 </div>
 </div>
 
@@ -591,7 +591,7 @@ window.addEventListener('resize',function(){dots();upd();});dots();upd();})();
 <div style="font-family:'Geologica',sans-serif;font-weight:700;font-size:32px;line-height:1.15">See the biggest thing I've led and designed.</div>
 <p style="margin:12px 0 0;color:#3A3A3A;font-size:16px">MNTN Select went from a conversation with the CEO to a live marketplace. The case study covers the product, the design system, and how I led it.</p>
 </div>
-<a href="select/index.html" style="padding:16px 28px;background:#20D1EE;color:#050505;border-radius:8px;font-weight:600">Read the MNTN Select case study</a>
+<a href="select/index.html" style="padding:16px 28px;background:#20D1EE;color:#050505;border-radius:999px;font-weight:600">Read the MNTN Select case study</a>
 </div>
 </div>
 
