@@ -213,6 +213,79 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 .lp-card .lp-body p{color:#BDBDBD}
 .lp-card .lp-cta{color:#FFFFFF}
 @media (min-width:900px){.lp-card.lp-wide{grid-column:1/-1;flex-direction:row}.lp-card.lp-wide .lp-img{flex:1 1 55%}.lp-card.lp-wide .lp-img img{height:100%;aspect-ratio:auto;min-height:320px}.lp-card.lp-wide .lp-body{flex:1 1 45%;justify-content:center;padding:36px 40px}}
+/* Editorial leadership layout */
+.ed-head,.ed-article{max-width:820px;margin:0 auto;box-sizing:border-box;padding-left:32px;padding-right:32px}
+.ed-head{padding-top:80px;padding-bottom:88px}
+.ed-head .lp-h1{font-size:clamp(38px,5.5vw,68px);line-height:1.08}
+.ed-by{margin-top:28px;font-size:15px;color:#BDBDBD}
+.ed-main{padding:72px 0 0}
+.ed-article{font-size:20px;line-height:1.75}
+.ed-article p{margin:0 0 24px}
+.ed-article .ed-lede{font-size:27px;line-height:1.5;font-weight:600;letter-spacing:-.02em}
+.ed-article section{margin-top:64px}
+.ed-article h2{font-family:Geologica,sans-serif;font-size:34px;line-height:1.2;letter-spacing:-.025em;margin:0 0 22px}
+.ed-article a{text-decoration:underline;text-underline-offset:4px;font-weight:600}
+.ed-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;border-block:1px solid #8886;padding:26px 0;margin:40px 0 0}
+.ed-stats dt{font-family:Geologica,sans-serif;font-size:clamp(25px,3vw,36px);font-weight:700;line-height:1.2;letter-spacing:-.04em}
+.ed-stats dd{font-size:14px;line-height:1.45;margin:8px 0 0}
+.ed-pull{border-left:4px solid #20D1EE;padding:8px 0 8px 28px;margin:56px 0;font-family:Geologica,sans-serif;font-size:29px;font-weight:700;line-height:1.4;letter-spacing:-.02em}
+.ed-article figure{margin:32px 0}
+.ed-article figure img{display:block;width:100%;height:auto;border-radius:12px}
+.ed-article figcaption{font-size:15px;line-height:1.5;margin-top:12px}
+.ed-article .ed-testimonial{border-block:1px solid #8886;padding:36px 0;margin:64px 0}
+.ed-testimonial blockquote{font-family:Geologica,sans-serif;font-size:25px;line-height:1.5;margin:0}
+.ed-article .ab-man{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+@media(max-width:600px){.ed-head,.ed-article{padding-inline:24px}.ed-head{padding-block:48px 56px}.ed-main{padding-top:44px}.ed-article{font-size:18px}.ed-article .ed-lede{font-size:23px}.ed-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.ed-article section{margin-top:48px}.ed-pull{font-size:24px;padding-left:20px}.ed-testimonial blockquote{font-size:21px}}
+/* Editorial reference: quiet, asymmetric reading layout */
+body{background:#0B0B0C}
+body>div{background:#0B0B0C!important;color:#E8E8E8!important}
+.ed-head,.ed-article{max-width:1200px;padding-left:clamp(260px,32%,410px);padding-right:40px;position:relative}
+.ed-head{padding-top:64px;padding-bottom:24px}
+.ed-head .lp-h1{font-size:clamp(38px,4.5vw,56px);max-width:650px}
+.ed-head .lp-intro{font-size:19px;line-height:1.55}
+.ed-head .lp-eyebrow{font-size:11px;letter-spacing:.1em}
+.ed-meta{position:absolute;left:40px;top:70px;color:#A8A8A8;font-size:13px;line-height:1.5}
+.ed-main{padding-top:20px}
+.ed-article{font-size:17px;line-height:1.75}
+.ed-article p{margin-bottom:20px}
+.ed-article .ed-lede{font-size:19px;font-weight:400;letter-spacing:0}
+.ed-article section{margin-top:40px}
+.ed-article h2{font-size:27px;letter-spacing:-.025em;margin-bottom:14px;color:#F5F5F5}
+.ed-article figure{margin:24px 0}
+.ed-article figure img{border-radius:2px}
+.ed-article figcaption{font-size:13px;color:#A8A8A8}
+.ed-article a{color:#D5F8FF}
+.ed-stats[hidden]{display:none}
+.ed-article .ed-testimonial{margin:40px 0;padding:24px 0}
+.ed-testimonial blockquote{font-family:'Instrument Sans',sans-serif;font-size:19px}
+.ed-article .ab-man ul{color:#D0D0D0}
+.ed-article .ab-man-t{color:#20D1EE}
+.ed-article .ab-acc summary{background:transparent;color:#20D1EE;padding:8px 0;border-radius:0}
+.ed-main+ .mp-wrap{max-width:1200px;padding-left:clamp(260px,32%,410px);padding-right:40px;padding-top:40px!important;padding-bottom:56px!important}
+.ed-main+ .mp-wrap .cta-box{background:transparent!important;border-top:1px solid #444;border-radius:0;padding:24px 0!important}
+.ed-main+ .mp-wrap .cta-box>div:first-child>div{font-size:26px!important}
+body>div>div:last-child,body>div>div:last-child a{color:#BDBDBD!important}
+@media(max-width:900px){.ed-head,.ed-article,.ed-main+ .mp-wrap{max-width:760px;padding-inline:24px}.ed-meta{display:none}.ed-head{padding-top:48px}}
+@media(max-width:600px){.ed-head .lp-h1{font-size:40px!important}.ed-article h2{font-size:25px!important}.ed-article{font-size:17px}}
+/* Light editorial palette; retain the asymmetric layout */
+body{background:#F5F5F5}
+body>div{background:#F5F5F5!important;color:#242424!important}
+.lp-top{background:#F5F5F5;color:#0B0B0C}
+.lp-top .site-mark,.lp-top .site-links a,.lp-top .site-menu summary{color:#0B0B0C}
+.lp-top .lp-eyebrow{color:#0B7D93}
+.lp-top .lp-intro,.ed-by,.ed-meta{color:#5C5C5C}
+.ed-article h2{color:#0B0B0C}
+.ed-article a{color:#086C80}
+.ed-article figcaption{color:#5C5C5C}
+.ed-article .ab-man ul{color:#3A3A3A}
+.ed-article .ab-man-t,.ed-article .ab-acc summary{color:#0B7D93}
+.ed-main+ .mp-wrap .cta-box{color:#0B0B0C!important;border-color:#DEDEDE}
+.ed-main+ .mp-wrap .cta-box p{color:#5C5C5C!important}
+.ed-main+ .mp-wrap .cta-box a:last-child{border-color:#0B0B0C!important;color:#0B0B0C}
+body>div>div:last-child,body>div>div:last-child a{color:#5C5C5C!important}
+/* Closing CTA: match the portfolio card treatment */
+.ed-main + .mp-wrap .cta-box{background:#FFFFFF!important;border:1.5px solid #DEDEDE!important;border-radius:20px!important;padding:32px!important;box-sizing:border-box}
+@media(max-width:600px){.ed-main + .mp-wrap .cta-box{padding:24px!important}}
 </style>
 
 </head>
@@ -245,51 +318,20 @@ h2{font-size:clamp(26px,8vw,48px) !important;overflow-wrap:anywhere}
 </details>
 </div>
 
-<div class="mp-wrap" style="padding-top:56px;padding-bottom:48px">
-<div><div>
-<div class="lp-eyebrow rv">Leadership</div>
-<h1 class="lp-h1 rv">Build great products. Grow great designers<span style="color:#20D1EE">.</span></h1>
-<p class="lp-intro rv">My approach to leadership is rooted in craft, trust, accountability and giving talented people the environment they need to do their best work. I stay hands-on where I create the most value, not because I need to design everything myself.</p>
-<div class="lp-btns rv"><a href="assets/Matthew-Cassella-Head-of-Product-Design.pdf" target="_blank" rel="noopener" class="lp-btn">View Resume</a><a href="contact.html" class="lp-link">Get in touch →</a></div>
-</div></div>
-</div>
-</div>
-
-<div class="stat-band">
-<div class="stat-grid">
-<div class="rv stat-card"><span class="stat-tag">Team</span><div class="stat-num" data-count="12" data-prefix="2 → " data-suffix="+">2 → 12+</div><div class="stat-desc">Designers in the product design org I scaled at MNTN.</div></div>
-<div class="rv stat-card"><span class="stat-tag">Leadership</span><div class="stat-num" data-count="20" data-prefix="" data-suffix="+">20+</div><div class="stat-desc">People led across design, engineering and QA at Newsday.</div></div>
-<div class="rv stat-card"><span class="stat-tag">Systems</span><div class="stat-num" data-count="6" data-prefix="" data-suffix="">6</div><div class="stat-desc">Design systems built over my career.</div></div>
-<div class="rv stat-card"><span class="stat-tag">Speed</span><div class="stat-num" data-count="23" data-prefix="" data-suffix="%">23%</div><div class="stat-desc">Shorter iteration cycles through cross-functional partnership.</div></div>
-</div>
-</div>
-
-<div class="mp-wrap lp-sec">
-<div class="lp-eyebrow rv">The approach</div>
-<h2 class="lp-h2 rv">How I lead<span style="color:#20D1EE">.</span></h2>
-<div class="lp-rows" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:56px 80px;max-width:1040px"><div class="rv"><h3>Building the organization</h3><p>I’ve scaled the design org at every company I’ve worked for, design managers included. Along the way I keep optimizing the structure, so the experts closest to the work lead the conversation and the team executes quickly and efficiently.</p></div><div class="rv"><h3>Developing talent</h3><p>I coach one-on-one and solve problems alongside my team. I’ve managed managers, and I champion my people to get promoted and grow, even past me.</p></div><div class="rv"><h3>Scaling design</h3><p>Hand-crafted design systems built on technologies like Tailwind, Ant Design and shadcn/ui, plus the process around them: a collaborative contribution model, Figma branching, release reviews, design sign-off on deploys, and automated AI design guardrails for front-end features and enhancements.</p></div><div class="rv"><h3>Influencing the business</h3><p>I partner with Product, Engineering and GTM executives. MNTN’s CEO used my Select designs to win buy-in from investors and networks like Warner Bros., NBC and Disney.</p></div><div class="rv"><h3>Evidence over opinion</h3><p>A feedback loop with Pendo, Hotjar and UserTesting checks customer requests against real usage. That means fewer one-off requests and more enhancements that benefit the whole user base.</p></div><div class="rv"><h3>Emotional intelligence</h3><p>EQ helps feedback land, keeps hard conversations productive, and builds the trust a team needs to do its best work.</p></div></div>
-</div>
-<div style="background:#0B0B0C;color:#FFFFFF"><div class="mp-wrap lp-sec">
-<div class="lp-eyebrow" style="color:#20D1EE">The work</div>
-<h2 class="lp-h2 rv" style="color:#FFFFFF">Work where I led the team<span style="color:#20D1EE">.</span></h2>
-<p class="lp-p" style="color:#B3B3B3">Products, systems and processes I led, and the outcomes they drove.</p>
-<div class="lp-grid"><a class="lp-card rv-scale" href="select/index.html"><div class="lp-img"><img loading="lazy" decoding="async" src="assets/select-home-card-1600.jpg" alt="" style="object-position:center"></div><div class="lp-body"><div class="lp-tag">0→1 product · MNTN</div><h3>MNTN Select</h3><div class="lp-stat">$17M+ within months of launch</div><p>Led design from a single conversation with the CEO, then scaled engineering from one to about 12.</p><span class="lp-cta">Read the case study →</span></div></a><a class="lp-card rv-scale" href="case-apx.html"><div class="lp-img"><img loading="lazy" decoding="async" src="assets/apx-laptop-v2.jpg" alt="" style="object-position:center 25%"></div><div class="lp-body"><div class="lp-tag">Design system · MNTN</div><h3>APX Design System</h3><div class="lp-stat">Adopted by every design squad</div><p>Built it hands-on and led its adoption, with a review process that keeps shipped work on spec.</p><span class="lp-cta">Read the case study →</span></div></a><a class="lp-card rv-scale" href="case-newsday-redesign.html"><div class="lp-img"><img loading="lazy" decoding="async" src="assets/newsday-site-mock-square.jpg" alt="" style="object-position:center"></div><div class="lp-body"><div class="lp-tag">Platform · Newsday</div><h3>Newsday Redesign</h3><div class="lp-stat">78% faster page loads</div><p>Led a 20+ person team, with ad viewability up from 15% to nearly 70%.</p><span class="lp-cta">Read the case study →</span></div></a><a class="lp-card rv-scale" href="case-subscriptions.html"><div class="lp-img"><img loading="lazy" decoding="async" src="assets/subscriptions-feature.jpg" alt="" style="object-position:center"></div><div class="lp-body"><div class="lp-tag">Growth · Newsday</div><h3>Digital Subscriptions</h3><div class="lp-stat">200% revenue growth</div><p>Paywall timing, content gating, tiers and a two-step checkout, with completions up 22.4%.</p><span class="lp-cta">Read the case study →</span></div></a><a class="lp-card rv-scale" href="case-product-design-workflow.html"><div class="lp-img"><img loading="lazy" decoding="async" src="assets/ux-structure-feat.jpg" alt="" style="object-position:center"></div><div class="lp-body"><div class="lp-tag">Process · MNTN</div><h3>Building a Design-Led Product Organization</h3><div class="lp-stat">A repeatable way to ship</div><p>A unified design workflow for an engineering-led culture, now with AI and review in working code.</p><span class="lp-cta">Read the case study →</span></div></a><a class="lp-card rv-scale" href="everest.html"><div class="lp-img"><img loading="lazy" decoding="async" src="assets/everest-ds.jpg" alt="" style="object-position:center"></div><div class="lp-body"><div class="lp-tag">Design system · MNTN</div><h3>Everest Design System</h3><div class="lp-stat">Organized in 3 months</div><p>The inherited system I fixed with a release and approval process.</p><span class="lp-cta">Read the case study →</span></div></a><a class="lp-card lp-wide rv-scale" href="ai.html#brand-kit"><div class="lp-img"><img loading="lazy" decoding="async" src="assets/brand-kit-laptop.jpg" alt="" style="object-position:center 20%"></div><div class="lp-body"><div class="lp-tag">Mentorship · Delegation · MNTN</div><h3>MNTN Brand Kit</h3><div class="lp-stat">Hired as senior designer, now Creative Director</div><p>I brought Ron Griffo to MNTN as a senior designer. When he needed a brand kit, we built a working concept with Claude in 30 minutes, then I handed it off. Ron designed and built the kit MNTN now shares with its partners, and has since been promoted to Creative Director.</p><span class="lp-cta">Read the story →</span></div></a></div>
-<div style="margin-top:36px"><a href="work.html" class="lp-link" style="color:#FFFFFF">See all work →</a></div>
-</div></div>
-<div class="mp-wrap lp-sec">
-<div class="lp-eyebrow">From my manager</div>
-<blockquote class="lp-quote rv">“What I appreciated just as much was how he led. He built a great design team, brought a clear point of view, and gave his designers room to challenge his ideas and bring their own.”</blockquote>
-<div class="lp-by"><strong>Marwan Soghaier</strong> · Chief Product Officer, MNTN · managed Matthew directly</div>
-</div>
-<div style="background:#FFFFFF">
-<div class="ab-wrap ab-sec">
-<div class="ab-eyebrow">The designer manifesto</div>
-<h2 class="ab-h2">What I asked my team to stand for<span style="color:#20D1EE">.</span></h2>
-<p class="ab-p">I wrote this manifesto with my team when I joined MNTN: 25 statements on how we work, grouped here by theme.</p>
-<details class="ab-acc"><summary><span class="ab-closed">Read the manifesto</span><span class="ab-opened">Hide the manifesto</span></summary><div class="ab-man"><div class="ab-man-g"><div class="ab-man-t">Craft</div><ul><li>I take pride in my craft.</li><li>I’m innovative with my UI solutions.</li><li>I push the boundaries of the design.</li><li>I believe that simplicity is the ultimate sophistication.</li><li>My designs evoke emotion and leave a lasting impression.</li><li>I use creativity to solve problems.</li></ul></div><div class="ab-man-g"><div class="ab-man-t">Users &amp; data</div><ul><li>I use data to inform my design decisions.</li><li>I am user-centric and prioritize the needs of the user above all else.</li><li>I approach problem-solving with a human-centered mindset.</li><li>I empathize with our users.</li><li>I advocate for inclusive and accessible design.</li></ul></div><div class="ab-man-g"><div class="ab-man-t">Collaboration</div><ul><li>I communicate efficiently and often with my squad.</li><li>I am the go to person for UX within my squad.</li><li>I never block the engineers on my squad.</li><li>I work with other designers in my chapter to maintain brand/platform aesthetic.</li></ul></div><div class="ab-man-g"><div class="ab-man-t">Ownership</div><ul><li>I insert myself into complex UX challenges and offer solutions.</li><li>I focus on solutions rather than problems.</li><li>I can take care of any challenge that’s thrown my way.</li><li>I come up with solutions quickly and efficiently.</li><li>I question inefficiencies and propose solutions.</li><li>I know when to work within constraints.</li></ul></div><div class="ab-man-g"><div class="ab-man-t">Change &amp; growth</div><ul><li>I embrace and facilitate change.</li><li>I’m able to pivot and adjust to product direction.</li><li>I ensure my designs remain relevant and future-proof.</li><li>I continually evolve and adopt emerging technologies.</li></ul></div></div></details>
-</div>
-</div>
-
+<header class="ed-head"><aside class="ed-meta">Leadership<br>Matthew Cassella</aside><div class="lp-eyebrow">Perspectives / Design leadership</div><h1 class="lp-h1">Leading design at MNTN<span style="color:#20D1EE">.</span></h1><p class="lp-intro">Building a team, evolving a design culture and scaling the way we work.</p><div class="ed-by">By Matthew Cassella · Design Leadership</div></header></div>
+<main class="ed-main"><article class="ed-article">
+<p class="ed-lede">Leadership isn't about being the best designer in the room. It's about creating an environment where talented people can do their best work.</p>
+<p>My approach is rooted in craft, trust and accountability. I stay hands-on where I create the most value, not because I need to design everything myself.</p>
+<dl class="ed-stats" hidden><div><dt>2 → 12+</dt><dd>Design team growth at MNTN</dd></div><div><dt>20+</dt><dd>People led at Newsday</dd></div><div><dt>6</dt><dd>Design systems built</dd></div><div><dt>23%</dt><dd>Shorter iteration cycles</dd></div></dl>
+<section><h2>A little bit about me</h2><p>My background spans product design and front-end engineering. At Newsday, I led teams across design, engineering and QA. At MNTN, I brought that same cross-functional perspective to building and scaling the product design organization.</p><p>Over my career, I’ve built six design systems. For me, the connection between design and implementation is central to how I lead.</p></section><section><h2>Building the team</h2><p>I’ve scaled design organizations, including design managers, while continually optimizing how teams work. The experts closest to the work should lead the conversation. My role is to give them the structure and autonomy to execute effectively.</p><p>At MNTN, I grew the product design organization from two designers to more than twelve. At Newsday, I led more than twenty people across design, engineering and QA.</p><p>Read more about <a href="case-product-design-workflow.html">building a design-led product organization</a> and the <a href="case-newsday-redesign.html">Newsday redesign</a>, which delivered 78% faster page loads.</p></section>
+<p>Design shouldn’t be a service organization. It should be a partner in building the product.</p>
+<section><h2>How I lead</h2><p>Being a leader doesn't mean stepping away from design. It means knowing when to step in and when to get out of the way.</p><p>I build design systems hands-on, using technologies like Tailwind, Ant Design and shadcn/ui. The system is only part of the solution. Collaborative contributions, Figma branching, release reviews, design sign-off and AI guardrails help keep the work consistent as teams scale.</p><figure><a href="case-apx.html"><img src="assets/apx-laptop-v2.jpg" alt="APX design system displayed on a laptop" loading="lazy"></a><figcaption><a href="case-apx.html">APX Design System</a> — adopted by every design squad at MNTN.</figcaption></figure><p>That same approach helped me organize the inherited <a href="everest.html">Everest Design System</a> in three months.</p></section>
+<section><h2>Giving people room to grow</h2><p>I coach one-on-one, solve problems alongside my team and champion people for promotions, even past me. Emotional intelligence matters: it helps feedback land, keeps difficult conversations productive and builds trust.</p><p>I hired Ron Griffo as a senior designer at MNTN. When he needed a brand kit, we built a working concept with Claude in thirty minutes, then I handed it off. Ron designed and built the kit MNTN now shares with partners and has since been promoted to Creative Director.</p><figure><a href="ai.html#brand-kit"><img src="assets/brand-kit-laptop.jpg" alt="MNTN Brand Kit displayed on a laptop" loading="lazy"></a><figcaption><a href="ai.html#brand-kit">MNTN Brand Kit</a> — mentorship, delegation and ownership.</figcaption></figure></section>
+<section><h2>Design as a business partner</h2><p>I partner with Product, Engineering and GTM executives. Design has a role in shaping business direction, not just executing it. MNTN’s CEO used my Select designs to win buy-in from investors and networks including Warner Bros., NBC and Disney.</p><figure><a href="select/index.html"><img src="assets/select-home-card-1600.jpg" alt="MNTN Select product interface" loading="lazy"></a><figcaption><a href="select/index.html">MNTN Select</a> — $17M+ within months of launch.</figcaption></figure><p>At Newsday, our work on <a href="case-subscriptions.html">digital subscriptions</a> drove 200% revenue growth, with checkout completions up 22.4%.</p></section>
+<section><h2>Evidence over opinion</h2><p>I use Pendo, Hotjar and UserTesting to check customer requests against real usage. The goal is fewer one-off requests and more enhancements that benefit the whole user base. Good design leadership means making room for different perspectives while grounding decisions in evidence.</p></section>
+<figure class="ed-testimonial"><blockquote>“What I appreciated just as much was how he led. He built a great design team, brought a clear point of view, and gave his designers room to challenge his ideas and bring their own.”</blockquote><figcaption><strong>Marwan Soghaier</strong> · Chief Product Officer, MNTN · managed Matthew directly</figcaption></figure>
+<section><h2>Establishing a design culture</h2><p>I wrote this manifesto with my team when I joined MNTN: 25 statements on how we work, grouped by theme.</p><details class="ab-acc"><summary><span class="ab-closed">Read the manifesto</span><span class="ab-opened">Hide the manifesto</span></summary><div class="ab-man"><div class="ab-man-g"><div class="ab-man-t">Craft</div><ul><li>I take pride in my craft.</li><li>I’m innovative with my UI solutions.</li><li>I push the boundaries of the design.</li><li>I believe that simplicity is the ultimate sophistication.</li><li>My designs evoke emotion and leave a lasting impression.</li><li>I use creativity to solve problems.</li></ul></div><div class="ab-man-g"><div class="ab-man-t">Users &amp; data</div><ul><li>I use data to inform my design decisions.</li><li>I am user-centric and prioritize the needs of the user above all else.</li><li>I approach problem-solving with a human-centered mindset.</li><li>I empathize with our users.</li><li>I advocate for inclusive and accessible design.</li></ul></div><div class="ab-man-g"><div class="ab-man-t">Collaboration</div><ul><li>I communicate efficiently and often with my squad.</li><li>I am the go to person for UX within my squad.</li><li>I never block the engineers on my squad.</li><li>I work with other designers in my chapter to maintain brand/platform aesthetic.</li></ul></div><div class="ab-man-g"><div class="ab-man-t">Ownership</div><ul><li>I insert myself into complex UX challenges and offer solutions.</li><li>I focus on solutions rather than problems.</li><li>I can take care of any challenge that’s thrown my way.</li><li>I come up with solutions quickly and efficiently.</li><li>I question inefficiencies and propose solutions.</li><li>I know when to work within constraints.</li></ul></div><div class="ab-man-g"><div class="ab-man-t">Change &amp; growth</div><ul><li>I embrace and facilitate change.</li><li>I’m able to pivot and adjust to product direction.</li><li>I ensure my designs remain relevant and future-proof.</li><li>I continually evolve and adopt emerging technologies.</li></ul></div></div></details></section>
+</article></main>
 <div class="mp-wrap" style="padding-top:88px;padding-bottom:96px">
 <div class="cta-box rv" style="display:flex;flex-wrap:wrap;gap:20px 32px;align-items:center;justify-content:space-between;padding:40px 48px;border-radius:20px;background:#0B0B0C;color:#FFFFFF">
 <div style="flex:1 1 420px;min-width:0"><div style="font-family:'Geologica',sans-serif;font-weight:700;font-size:28px;line-height:1.2">Building or growing a design team?</div><p style="margin:8px 0 0;color:#D6D6D6;font-size:16px">I’d love to talk about your team, your product and where design fits.</p></div>
