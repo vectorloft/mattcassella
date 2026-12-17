@@ -6,3 +6,23 @@ _figma-exports/
 *.zip
 .DS_Store
 .htaccess.*
+
+# macOS
+.DS_Store
+
+# Server backups
+.htaccess.bak.*
+.htaccess.ea4bak
+.htaccess.lock-*
+.htaccess.phpupgrader.*
+.htaccess.wordpress-backup
+
+# Local archives and source files
+/OLD/
+/_figma-exports/
+/_image-originals/
+/*.zip
+
+# Private content
+/site-private/
+/assets/epoch-impact-dashboard.html
