@@ -332,8 +332,16 @@ html[data-role="principal"] .hero:not([data-egg]) .scene-principal,html[data-rol
 .hero-egg-label.show{opacity:1;transform:none}
 @media (max-width:900px){.hero-egg-label{bottom:14px}}
 @media (prefers-reduced-motion:reduce){.hero-photo.egg-pop{animation:none !important}.hero-egg-label{transition:none}}
+/* Head of Design — visionary scene */
+html[data-role="head"] .hero:not([data-egg]) .scene-head{opacity:1}
+.scene-head{background:radial-gradient(ellipse at 77% 47%,rgba(20,155,184,.20),transparent 49%),linear-gradient(125deg,#080b10 12%,#101b24 68%,#102b35)}
+.scene-head svg{position:absolute;width:clamp(650px,78vw,1200px);height:auto;right:-12%;top:50%;transform:translateY(-50%);opacity:.8}
+.scene-head .vision-orbit{transform-origin:500px 400px;animation:vision-drift 36s linear infinite}
+@keyframes vision-drift{to{transform:rotate(360deg)}}
+@media(max-width:900px){.scene-head svg{width:145%;right:-22%;top:auto;bottom:-15%;transform:none;opacity:.65}}
+@media(prefers-reduced-motion:reduce){.scene-head .vision-orbit{animation:none}}
 </style>
-<div class="hero-scene scene-1" aria-hidden="true"></div><div class="hero-scene scene-2" aria-hidden="true"></div><div class="hero-scene scene-3" aria-hidden="true"></div><div class="hero-scene scene-4" aria-hidden="true"></div><div class="hero-scene scene-principal" aria-hidden="true"></div><div class="hero-scene scene-engineer" aria-hidden="true"></div>
+<div class="hero-scene scene-head" aria-hidden="true"><svg viewBox="0 0 1000 800" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="vision-halo"><stop stop-color="#20D1EE" stop-opacity=".14"/><stop offset="1" stop-color="#20D1EE" stop-opacity="0"/></radialGradient></defs><circle cx="500" cy="400" r="390" fill="url(#vision-halo)"/><g stroke="#79d9e8" stroke-opacity=".16"><circle cx="500" cy="400" r="140"/><circle cx="500" cy="400" r="205"/><circle cx="500" cy="400" r="270"/><circle cx="500" cy="400" r="335"/><circle cx="500" cy="400" r="395"/><path d="M500 5V795M105 400H895M221 121L779 679M221 679L779 121" stroke-opacity=".07"/></g><g class="vision-orbit" stroke="#20D1EE" stroke-width="1.5" stroke-opacity=".5"><circle cx="500" cy="400" r="270" stroke-dasharray="100 1597"/><circle cx="500" cy="400" r="335" stroke-dasharray="180 1925" stroke-dashoffset="-900"/><circle cx="500" cy="130" r="3" fill="#20D1EE"/></g></svg></div><div class="hero-scene scene-1" aria-hidden="true"></div><div class="hero-scene scene-2" aria-hidden="true"></div><div class="hero-scene scene-3" aria-hidden="true"></div><div class="hero-scene scene-4" aria-hidden="true"></div><div class="hero-scene scene-principal" aria-hidden="true"></div><div class="hero-scene scene-engineer" aria-hidden="true"></div>
 <img class="hero-photo" src="assets/portrait-head-of-design.png" data-th-head="assets/portrait-head-of-design.png" alt="Illustrated portrait of Matthew Cassella" tabindex="0" role="button" aria-label="Portrait of Matthew Cassella. Activate for a surprise.">
 <div class="hero-egg-label" id="egg-label" role="status" aria-live="polite"></div>
 
