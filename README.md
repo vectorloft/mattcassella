@@ -1,4 +1,17 @@
-# mattcassella.com: launch package
+# mattcassella.com
+
+## Deploy
+
+On GitHub, open **Actions > Deploy the website > Run workflow** and pick one:
+
+- **Practice run** lists what would be uploaded and changes nothing.
+- **Deploy to the live site** uploads the files that differ from the ones on the server, then clears Cloudflare's cache. It never deletes anything, so remove old files by hand.
+
+To send one folder only, type it in the **One folder only** box, such as `select`.
+
+It needs three [repository secrets](https://github.com/vectorloft/mattcassella/settings/secrets/actions): `FTP_SERVER`, `FTP_USERNAME` and `FTP_PASSWORD`. Add `CLOUDFLARE_ZONE_ID` and `CLOUDFLARE_API_TOKEN` (a token with Zone > Cache Purge permission) to clear the cache automatically. If the site sits in more than one folder on the server, add a repository variable `FTP_FOLDER` with the right one. If the host isn't Bluehost, set the variable `FTP_CERTIFICATE_NAME` to the name on its FTP certificate. The upload script is `.github/deploy/deploy.py` (same as Mindless Game Studio's).
+
+## Launch notes
 
 Two folders:
 
