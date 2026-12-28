@@ -26,3 +26,4 @@ _figma-exports/
 # Private content
 /site-private/
 /assets/epoch-impact-dashboard.html
+__pycache__/
